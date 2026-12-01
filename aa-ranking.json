@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T04:21:10.518Z",
+  "fetchedAt": "2026-12-01T11:57:40.859Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -51,84 +51,84 @@
       "rank": 6
     },
     {
+      "column": "StepFun",
+      "model": "Step 5",
+      "score": 40,
+      "estimated": false,
+      "aaRank": 15,
+      "rank": 7
+    },
+    {
       "column": "xAI",
       "model": "Grok 4.7 (xhigh)",
       "score": 35,
       "estimated": false,
-      "aaRank": 17,
-      "rank": 7
+      "aaRank": 18,
+      "rank": 8
     },
     {
       "column": "Tencent",
       "model": "Tencent Hy4",
       "score": 35,
       "estimated": false,
-      "aaRank": 18,
-      "rank": 7
+      "aaRank": 19,
+      "rank": 8
     },
     {
       "column": "DeepSeek",
       "model": "DeepSeek V4.1 Flash 1017 (max)",
       "score": 32,
       "estimated": false,
-      "aaRank": 19,
-      "rank": 9
+      "aaRank": 20,
+      "rank": 10
     },
     {
       "column": "GLM-Z.ai",
       "model": "GLM-5.3 (max)",
       "score": 32,
       "estimated": false,
-      "aaRank": 20,
-      "rank": 9
+      "aaRank": 21,
+      "rank": 10
     },
     {
       "column": "Baidu",
       "model": "ERNIE 5.5 Flash Preview",
       "score": 31,
       "estimated": false,
-      "aaRank": 21,
-      "rank": 11
+      "aaRank": 22,
+      "rank": 12
     },
     {
       "column": "Thinking Machines Lab",
       "model": "Inkling 2 Small",
       "score": 31,
       "estimated": false,
-      "aaRank": 22,
-      "rank": 11
+      "aaRank": 23,
+      "rank": 12
     },
     {
       "column": "Xiaomi",
       "model": "MiMo-V2.6-Pro",
       "score": 30,
       "estimated": false,
-      "aaRank": 23,
-      "rank": 13
+      "aaRank": 24,
+      "rank": 14
     },
     {
       "column": "Ant-Group",
       "model": "Ling 3.1 Flash 1019",
       "score": 30,
       "estimated": false,
-      "aaRank": 24,
-      "rank": 13
+      "aaRank": 25,
+      "rank": 14
     },
     {
       "column": "MiniMax",
       "model": "MiniMax-M3.1-Flash",
       "score": 29,
       "estimated": false,
-      "aaRank": 25,
-      "rank": 15
-    },
-    {
-      "column": "StepFun",
-      "model": "Step 5 Preview",
-      "score": 29,
-      "estimated": false,
       "aaRank": 26,
-      "rank": 15
+      "rank": 16
     },
     {
       "column": "Mistral",
@@ -275,5 +275,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-11-30T04:21:10.601Z"
+  "generatedAt": "2026-12-01T11:57:40.966Z"
 }

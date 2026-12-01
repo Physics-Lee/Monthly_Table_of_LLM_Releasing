@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-30T04:21:10.518Z",
-  "lastChangedAt": "2026-11-30T04:21:10.518Z",
+  "fetchedAt": "2026-12-01T11:57:40.859Z",
+  "lastChangedAt": "2026-12-01T11:57:40.859Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -104,87 +104,87 @@
     },
     {
       "rank": 15,
+      "model": "Step 5",
+      "vendor": "StepFun",
+      "score": 40,
+      "slug": "step-5"
+    },
+    {
+      "rank": 16,
       "model": "Claude Haiku 5.5 (max)",
       "vendor": "Anthropic",
       "score": 37,
       "slug": "claude-haiku-5-5"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "model": "Muse Ember (max)",
       "vendor": "Meta",
       "score": 36,
       "slug": "muse-ember"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "model": "Grok 4.7 (xhigh)",
       "vendor": "SpaceXAI",
       "score": 35,
       "slug": "grok-4-7"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "model": "Tencent Hy4",
       "vendor": "Tencent",
       "score": 35,
       "slug": "tencent-hy4"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model": "DeepSeek V4.1 Flash 1017 (max)",
       "vendor": "DeepSeek",
       "score": 32,
       "slug": "deepseek-v4-1-flash-1017"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "model": "GLM-5.3 (max)",
       "vendor": "Z AI",
       "score": 32,
       "slug": "glm-5-3"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "model": "ERNIE 5.5 Flash Preview",
       "vendor": "Baidu",
       "score": 31,
       "slug": "ernie-5-5-flash"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "model": "Inkling 2 Small",
       "vendor": "Thinking Machines",
       "score": 31,
       "slug": "inkling-2-small"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "model": "MiMo-V2.6-Pro",
       "vendor": "Xiaomi",
       "score": 30,
       "slug": "mimo-v2-6-pro"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "model": "Ling 3.1 Flash 1019",
       "vendor": "InclusionAI",
       "score": 30,
       "slug": "ling-3-1-flash"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "model": "MiniMax-M3.1-Flash",
       "vendor": "MiniMax",
       "score": 29,
       "slug": "minimax-m3-1-flash"
-    },
-    {
-      "rank": 26,
-      "model": "Step 5 Preview",
-      "vendor": "StepFun",
-      "score": 29,
-      "slug": "step-5-preview"
     },
     {
       "rank": 27,
