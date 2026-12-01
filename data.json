@@ -6,6 +6,7 @@
     "Meta",
     "Kimi-Moonshot",
     "Qwen-Alibaba",
+    "StepFun",
     "xAI",
     "Tencent",
     "DeepSeek",
@@ -15,7 +16,6 @@
     "Xiaomi",
     "Ant-Group",
     "MiniMax",
-    "StepFun",
     "Mistral",
     "Agnes-Sapiens",
     "Multiverse",
@@ -76,6 +76,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -85,7 +86,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -154,6 +154,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -163,7 +164,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -223,6 +223,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -232,7 +233,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -297,6 +297,7 @@
       ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -306,7 +307,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -389,6 +389,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -408,7 +409,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -498,6 +498,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -507,7 +508,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -577,6 +577,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -586,7 +587,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -651,6 +651,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -665,7 +666,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -768,6 +768,7 @@
       ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -782,7 +783,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -870,6 +870,7 @@
           "url": "https://github.com/QwenLM/Qwen-VL"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -889,7 +890,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -974,6 +974,7 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [
         {
@@ -988,7 +989,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral 7B",
@@ -1068,6 +1068,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -1092,7 +1093,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1179,6 +1179,7 @@
           "url": "https://huggingface.co/Qwen/Qwen-Audio"
         }
       ],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok-1",
@@ -1212,7 +1213,6 @@
           "url": "https://www.scmp.com/tech/big-tech/article/3240828/"
         }
       ],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1322,6 +1322,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -1341,7 +1342,6 @@
           "url": "https://www.reuters.com/technology/chinese-startup-minimax-launches-abab55-2023-12-05/"
         }
       ],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mixtral 8x7B",
@@ -1458,6 +1458,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -1477,7 +1478,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1597,6 +1597,7 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -1611,7 +1612,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral Large",
@@ -1718,6 +1718,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok-1.5",
@@ -1741,7 +1742,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1850,6 +1850,7 @@
           "url": "https://qwenlm.github.io/blog/codeqwen1.5/"
         }
       ],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok-1.5V",
@@ -1869,7 +1870,6 @@
           "url": "https://www.minimax.io/news/abab65-series"
         }
       ],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mixtral 8x22B",
@@ -1968,6 +1968,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -1987,7 +1988,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Codestral",
@@ -2116,6 +2116,12 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
+      "StepFun": [
+        {
+          "name": "Step-1V",
+          "url": "https://hub.baai.ac.cn/view/38402"
+        }
+      ],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -2125,12 +2131,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [
-        {
-          "name": "Step-1V",
-          "url": "https://hub.baai.ac.cn/view/38402"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2220,6 +2220,12 @@
           "url": "https://huggingface.co/Qwen/Qwen2-Audio"
         }
       ],
+      "StepFun": [
+        {
+          "name": "Step-2",
+          "url": "https://hub.baai.ac.cn/view/38402"
+        }
+      ],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -2234,12 +2240,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [
-        {
-          "name": "Step-2",
-          "url": "https://hub.baai.ac.cn/view/38402"
-        }
-      ],
       "Mistral": [
         {
           "name": "Mistral Large 2",
@@ -2317,6 +2317,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok-2 beta",
@@ -2346,7 +2347,6 @@
           "url": "https://www.scmp.com/tech/big-tech/article/3264825/"
         }
       ],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2470,6 +2470,7 @@
           "url": "https://qwenlm.github.io/blog/qwen2-vl/"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -2489,7 +2490,6 @@
           "url": "https://www.minimax.io/news/video-01"
         }
       ],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Pixtral 12B",
@@ -2559,6 +2559,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [
         {
@@ -2583,7 +2584,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Ministral 8B",
@@ -2694,6 +2694,7 @@
           "url": "https://qwenlm.github.io/blog/qwq-32b-preview/"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -2703,7 +2704,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral Large 2.1",
@@ -2822,6 +2822,7 @@
       ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -2845,7 +2846,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2990,6 +2990,7 @@
           "url": "https://qwenlm.github.io/blog/qwen2.5-vl/"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -3013,7 +3014,6 @@
           "url": "https://github.com/MiniMax-AI/MiniMax-01"
         }
       ],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral Small 3",
@@ -3131,6 +3131,16 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [
+        {
+          "name": "Step-Video-T2V",
+          "url": "https://hub.baai.ac.cn/view/38402"
+        },
+        {
+          "name": "Step-Audio",
+          "url": "https://hub.baai.ac.cn/view/38402"
+        }
+      ],
       "xAI": [
         {
           "name": "Grok 3",
@@ -3150,16 +3160,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [
-        {
-          "name": "Step-Video-T2V",
-          "url": "https://hub.baai.ac.cn/view/38402"
-        },
-        {
-          "name": "Step-Audio",
-          "url": "https://hub.baai.ac.cn/view/38402"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3248,6 +3248,7 @@
           "url": "https://qwenlm.github.io/blog/qwen2.5-omni/"
         }
       ],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok-3 mini",
@@ -3290,7 +3291,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral Small 3.1",
@@ -3427,6 +3427,12 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
+      "StepFun": [
+        {
+          "name": "Step-R1-V-Mini",
+          "url": "https://hub.baai.ac.cn/view/38402"
+        }
+      ],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -3448,12 +3454,6 @@
         {
           "name": "Speech-02",
           "url": "https://www.minimax.io/news/minimax-speech-02"
-        }
-      ],
-      "StepFun": [
-        {
-          "name": "Step-R1-V-Mini",
-          "url": "https://hub.baai.ac.cn/view/38402"
         }
       ],
       "Mistral": [],
@@ -3574,6 +3574,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -3606,7 +3607,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral Medium 3",
@@ -3703,6 +3703,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [
         {
@@ -3727,7 +3728,6 @@
           "url": "https://github.com/MiniMax-AI/MiniMax-01"
         }
       ],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Magistral Small 1.0",
@@ -3852,6 +3852,12 @@
           "url": "https://qwenlm.github.io/blog/qwen-mt/"
         }
       ],
+      "StepFun": [
+        {
+          "name": "Step 3",
+          "url": "https://hub.baai.ac.cn/view/38402"
+        }
+      ],
       "xAI": [
         {
           "name": "Grok 4",
@@ -3886,12 +3892,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [
-        {
-          "name": "Step 3",
-          "url": "https://hub.baai.ac.cn/view/38402"
-        }
-      ],
       "Mistral": [
         {
           "name": "Devstral Medium",
@@ -4024,6 +4024,7 @@
           "url": "https://qoder.com/"
         }
       ],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok Code Fast 1",
@@ -4048,7 +4049,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4153,6 +4153,7 @@
           "url": "https://github.com/QwenLM/qwen-code"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [
         {
@@ -4177,7 +4178,6 @@
       "Xiaomi": [],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4275,6 +4275,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -4297,7 +4298,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4407,6 +4407,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok 4.1",
@@ -4453,7 +4454,6 @@
       ],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4543,6 +4543,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -4562,7 +4563,6 @@
       ],
       "Ant-Group": [],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral Large 3",
@@ -4721,6 +4721,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -4735,7 +4736,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
@@ -4897,6 +4897,12 @@
           "url": "https://huggingface.co/Qwen/Qwen3.5-27B"
         }
       ],
+      "StepFun": [
+        {
+          "name": "Step 3.5 Flash",
+          "url": "https://hub.baai.ac.cn/view/38402"
+        }
+      ],
       "xAI": [
         {
           "name": "Grok 4.2 Beta",
@@ -4940,12 +4946,6 @@
         {
           "name": "MiniMax-M2.5-Highspeed",
           "url": "https://www.minimax.io/models/text"
-        }
-      ],
-      "StepFun": [
-        {
-          "name": "Step 3.5 Flash",
-          "url": "https://hub.baai.ac.cn/view/38402"
         }
       ],
       "Mistral": [],
@@ -5094,6 +5094,7 @@
           "url": "https://qwen.ai/blog?id=qwen3.5-omni"
         }
       ],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok 4.2 Multi-Agent",
@@ -5140,7 +5141,6 @@
           "url": "https://www.minimaxi.com/models/text/m27"
         }
       ],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral Small 4",
@@ -5302,6 +5302,7 @@
           "url": "https://qwen.ai/blog?id=qwen3.6-27b"
         }
       ],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok 4.3 Beta",
@@ -5353,7 +5354,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -5492,6 +5492,12 @@
           "url": "https://www.alibabacloud.com/blog/qwen3-7-the-agent-frontier_603154"
         }
       ],
+      "StepFun": [
+        {
+          "name": "Step 3.7 Flash",
+          "url": "https://static.stepfun.com/blog/step-3.7-flash/"
+        }
+      ],
       "xAI": [
         {
           "name": "Grok Build 0.1",
@@ -5521,12 +5527,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [
-        {
-          "name": "Step 3.7 Flash",
-          "url": "https://static.stepfun.com/blog/step-3.7-flash/"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
@@ -5658,6 +5658,7 @@
           "url": "https://arxiv.org/abs/2606.19150"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -5677,7 +5678,6 @@
           "url": "https://www.minimax.io/models/text/m3"
         }
       ],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -5818,6 +5818,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok 4.5",
@@ -5851,7 +5852,6 @@
           "url": "https://www.minimax.io/blog/minimax-h3"
         }
       ],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -5996,6 +5996,7 @@
           "url": "https://qwen.ai/blog?id=qwen3.8-flash-next"
         }
       ],
+      "StepFun": [],
       "xAI": [
         {
           "name": "Grok 4.6",
@@ -6041,7 +6042,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -6209,6 +6209,12 @@
           "url": "https://artificialanalysis.ai/models/qwen3-8-max"
         }
       ],
+      "StepFun": [
+        {
+          "name": "Step 5 Preview",
+          "url": "https://artificialanalysis.ai/models/step-5"
+        }
+      ],
       "xAI": [
         {
           "name": "Grok 4.7",
@@ -6246,12 +6252,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [
-        {
-          "name": "Step 5 Preview",
-          "url": "https://artificialanalysis.ai/models/step-5"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -6403,6 +6403,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -6431,7 +6432,6 @@
           "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash"
         }
       ],
-      "StepFun": [],
       "Mistral": [
         {
           "name": "Mistral Large 4 Preview",
@@ -6556,6 +6556,7 @@
           "url": "https://artificialanalysis.ai/models/qwen4-max"
         }
       ],
+      "StepFun": [],
       "xAI": [],
       "Tencent": [
         {
@@ -6593,7 +6594,6 @@
         }
       ],
       "MiniMax": [],
-      "StepFun": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
