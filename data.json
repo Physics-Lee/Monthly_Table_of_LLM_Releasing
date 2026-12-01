@@ -6556,7 +6556,12 @@
           "url": "https://artificialanalysis.ai/models/qwen4-max"
         }
       ],
-      "StepFun": [],
+      "StepFun": [
+        {
+          "name": "Step 5",
+          "url": "https://artificialanalysis.ai/models/step-5"
+        }
+      ],
       "xAI": [],
       "Tencent": [
         {
