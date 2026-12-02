@@ -7,6 +7,7 @@
     "Kimi-Moonshot",
     "Qwen-Alibaba",
     "StepFun",
+    "Amazon",
     "xAI",
     "Tencent",
     "DeepSeek",
@@ -37,7 +38,6 @@
     "Kuaishou-Kling",
     "LongCat",
     "Doubao-ByteDance",
-    "Amazon",
     "ModelBest-OpenBMB",
     "Inception",
     "Prime-Intellect",
@@ -77,6 +77,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -107,7 +108,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -155,6 +155,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -185,7 +186,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -224,6 +224,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -254,7 +255,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -298,6 +298,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -328,7 +329,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -390,6 +390,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -430,7 +431,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -499,6 +499,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -529,7 +530,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -578,6 +578,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -608,7 +609,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -652,6 +652,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -687,7 +688,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -769,6 +769,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -809,7 +810,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -871,6 +871,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -916,7 +917,6 @@
           "url": "https://baike.baidu.com/en/item/Doubao%20Large%20Model/1469492"
         }
       ],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -975,6 +975,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [
         {
@@ -1015,7 +1016,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -1069,6 +1069,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -1114,7 +1115,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -1180,6 +1180,16 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [
+        {
+          "name": "Titan Text Express",
+          "url": "https://aws.amazon.com/bedrock/titan/"
+        },
+        {
+          "name": "Titan Text Lite",
+          "url": "https://aws.amazon.com/bedrock/titan/"
+        }
+      ],
       "xAI": [
         {
           "name": "Grok-1",
@@ -1243,16 +1253,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [
-        {
-          "name": "Titan Text Express",
-          "url": "https://aws.amazon.com/bedrock/titan/"
-        },
-        {
-          "name": "Titan Text Lite",
-          "url": "https://aws.amazon.com/bedrock/titan/"
-        }
-      ],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -1323,6 +1323,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -1377,7 +1378,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -1459,6 +1459,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -1499,7 +1500,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -1598,6 +1598,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -1652,7 +1653,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [
         {
           "name": "MiniCPM",
@@ -1719,6 +1719,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok-1.5",
@@ -1768,7 +1769,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -1851,6 +1851,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok-1.5V",
@@ -1901,7 +1902,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -1969,6 +1969,12 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [
+        {
+          "name": "Titan Text Premier",
+          "url": "https://aws.amazon.com/bedrock/titan/"
+        }
+      ],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -2024,12 +2030,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [
-        {
-          "name": "Titan Text Premier",
-          "url": "https://aws.amazon.com/bedrock/titan/"
-        }
-      ],
       "ModelBest-OpenBMB": [
         {
           "name": "MiniCPM 2.0",
@@ -2122,6 +2122,7 @@
           "url": "https://hub.baai.ac.cn/view/38402"
         }
       ],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -2162,7 +2163,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -2226,6 +2226,7 @@
           "url": "https://hub.baai.ac.cn/view/38402"
         }
       ],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -2270,7 +2271,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -2318,6 +2318,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok-2 beta",
@@ -2378,7 +2379,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -2471,6 +2471,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -2516,7 +2517,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -2560,6 +2560,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [
         {
@@ -2633,7 +2634,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -2695,6 +2695,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -2739,7 +2740,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [
@@ -2823,6 +2823,28 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [
+        {
+          "name": "Nova Micro",
+          "url": "https://aws.amazon.com/nova/"
+        },
+        {
+          "name": "Nova Lite",
+          "url": "https://aws.amazon.com/nova/"
+        },
+        {
+          "name": "Nova Pro",
+          "url": "https://aws.amazon.com/nova/"
+        },
+        {
+          "name": "Nova Canvas",
+          "url": "https://aws.amazon.com/nova/"
+        },
+        {
+          "name": "Nova Reel",
+          "url": "https://aws.amazon.com/nova/"
+        }
+      ],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -2892,28 +2914,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [
-        {
-          "name": "Nova Micro",
-          "url": "https://aws.amazon.com/nova/"
-        },
-        {
-          "name": "Nova Lite",
-          "url": "https://aws.amazon.com/nova/"
-        },
-        {
-          "name": "Nova Pro",
-          "url": "https://aws.amazon.com/nova/"
-        },
-        {
-          "name": "Nova Canvas",
-          "url": "https://aws.amazon.com/nova/"
-        },
-        {
-          "name": "Nova Reel",
-          "url": "https://aws.amazon.com/nova/"
-        }
-      ],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -2991,6 +2991,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -3054,7 +3055,6 @@
           "url": "https://baike.baidu.com/en/item/Doubao%20Large%20Model/1469492"
         }
       ],
-      "Amazon": [],
       "ModelBest-OpenBMB": [
         {
           "name": "MiniCPM-o 2.6",
@@ -3141,6 +3141,7 @@
           "url": "https://hub.baai.ac.cn/view/38402"
         }
       ],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 3",
@@ -3186,7 +3187,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [
         {
@@ -3249,6 +3249,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok-3 mini",
@@ -3331,7 +3332,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -3433,6 +3433,12 @@
           "url": "https://hub.baai.ac.cn/view/38402"
         }
       ],
+      "Amazon": [
+        {
+          "name": "Nova Premier",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-premier-complex-tasks-model-distillation/"
+        }
+      ],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -3490,12 +3496,6 @@
         {
           "name": "Doubao 1.5 Thinking",
           "url": "https://baike.baidu.com/en/item/Doubao%20Large%20Model/1469492"
-        }
-      ],
-      "Amazon": [
-        {
-          "name": "Nova Premier",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-premier-complex-tasks-model-distillation/"
         }
       ],
       "ModelBest-OpenBMB": [],
@@ -3575,6 +3575,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -3642,7 +3643,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [
@@ -3704,6 +3704,7 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [
         {
@@ -3771,7 +3772,6 @@
           "url": "https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available"
         }
       ],
-      "Amazon": [],
       "ModelBest-OpenBMB": [
         {
           "name": "MiniCPM 4.0",
@@ -3858,6 +3858,7 @@
           "url": "https://hub.baai.ac.cn/view/38402"
         }
       ],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 4",
@@ -3952,7 +3953,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -4025,6 +4025,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok Code Fast 1",
@@ -4090,7 +4091,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -4154,6 +4154,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [
         {
@@ -4213,7 +4214,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -4276,6 +4276,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -4339,7 +4340,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [
         {
           "name": "MiniCPM-V 4.5",
@@ -4408,6 +4408,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 4.1",
@@ -4490,7 +4491,6 @@
           "url": "https://skywork.ai/blog/llm/doubao-seed-code-official-release-2025/"
         }
       ],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [
@@ -4544,6 +4544,20 @@
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [
+        {
+          "name": "Nova 2 Lite",
+          "url": "https://aws.amazon.com/nova/"
+        },
+        {
+          "name": "Nova 2 Pro",
+          "url": "https://aws.amazon.com/nova/"
+        },
+        {
+          "name": "Nova 2 Sonic",
+          "url": "https://aws.amazon.com/nova/"
+        }
+      ],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -4637,20 +4651,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [
-        {
-          "name": "Nova 2 Lite",
-          "url": "https://aws.amazon.com/nova/"
-        },
-        {
-          "name": "Nova 2 Pro",
-          "url": "https://aws.amazon.com/nova/"
-        },
-        {
-          "name": "Nova 2 Sonic",
-          "url": "https://aws.amazon.com/nova/"
-        }
-      ],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -4722,6 +4722,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -4791,7 +4792,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [
         {
           "name": "MiniCPM-o 4.5",
@@ -4903,6 +4903,7 @@
           "url": "https://hub.baai.ac.cn/view/38402"
         }
       ],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 4.2 Beta",
@@ -4993,7 +4994,6 @@
           "url": "https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0"
         }
       ],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [
         {
@@ -5095,6 +5095,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 4.2 Multi-Agent",
@@ -5192,7 +5193,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -5303,6 +5303,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 4.3 Beta",
@@ -5405,7 +5406,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [
         {
           "name": "VoxCPM 2",
@@ -5498,6 +5498,7 @@
           "url": "https://static.stepfun.com/blog/step-3.7-flash/"
         }
       ],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok Build 0.1",
@@ -5558,7 +5559,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [
         {
           "name": "MiniCPM-V 4.6 1.3B",
@@ -5659,6 +5659,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
@@ -5733,7 +5734,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -5819,6 +5819,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 4.5",
@@ -5917,7 +5918,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -5997,6 +5997,7 @@
         }
       ],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 4.6",
@@ -6112,7 +6113,6 @@
           "url": "https://seed.bytedance.com/zh/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5"
         }
       ],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [
         {
@@ -6215,6 +6215,7 @@
           "url": "https://artificialanalysis.ai/models/step-5"
         }
       ],
+      "Amazon": [],
       "xAI": [
         {
           "name": "Grok 4.7",
@@ -6309,7 +6310,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [
         {
           "name": "MiniCPM5-2B",
@@ -6404,6 +6404,7 @@
       ],
       "Qwen-Alibaba": [],
       "StepFun": [],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [
@@ -6490,7 +6491,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
@@ -6562,6 +6562,7 @@
           "url": "https://artificialanalysis.ai/models/step-5"
         }
       ],
+      "Amazon": [],
       "xAI": [],
       "Tencent": [
         {
@@ -6625,7 +6626,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "Amazon": [],
       "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
