@@ -721,11 +721,13 @@
   "Qwen4 Max": "https://artificialanalysis.ai/models/qwen4-max",
   "Step 5": "https://artificialanalysis.ai/models/step-5",
   "Hy4": "https://artificialanalysis.ai/models/hunyuan-dev1030-aa",
+  "Tencent Hy4 Flash": "https://artificialanalysis.ai/models/tencent-hy4-flash",
   "ERNIE 5.5 Flash Base": "https://ernie.baidu.com/release/ernie-5-5-flash-base",
   "ERNIE 5.5 Flash Preview": "https://artificialanalysis.ai/models/ernie-5-5-flash",
   "Inkling 2 Small": "https://artificialanalysis.ai/models/inkling-2-small",
   "Inkling 2 Mini": "https://artificialanalysis.ai/models/inkling-2-mini",
   "Ling-3.2-air": "https://artificialanalysis.ai/models/ling-3-2-air",
   "Agnes 2.5 Pro Theta": "https://artificialanalysis.ai/models/agnes-2-5-pro-theta",
-  "Amazon Ergo": "https://artificialanalysis.ai/models/amazon-ergo"
+  "Amazon Ergo": "https://artificialanalysis.ai/models/amazon-ergo",
+  "MiniCPM5-15B-A2.5B": "https://artificialanalysis.ai/models/minicpm5-15b-a2-5b"
 }

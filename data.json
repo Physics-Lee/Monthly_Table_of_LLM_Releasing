@@ -6568,6 +6568,10 @@
         {
           "name": "Hy4",
           "url": "https://artificialanalysis.ai/models/hunyuan-dev1030-aa"
+        },
+        {
+          "name": "Tencent Hy4 Flash",
+          "url": "https://artificialanalysis.ai/models/tencent-hy4-flash"
         }
       ],
       "DeepSeek": [],
@@ -6684,7 +6688,12 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
-      "ModelBest-OpenBMB": [],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM5-15B-A2.5B",
+          "url": "https://artificialanalysis.ai/models/minicpm5-15b-a2-5b"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
