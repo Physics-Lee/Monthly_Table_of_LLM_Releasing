@@ -27,6 +27,7 @@
     "Upstage",
     "Apodex-MiroMind",
     "NVIDIA",
+    "ModelBest-OpenBMB",
     "SK-Telecom",
     "EXAONE-LG",
     "Cohere",
@@ -38,7 +39,6 @@
     "Kuaishou-Kling",
     "LongCat",
     "Doubao-ByteDance",
-    "ModelBest-OpenBMB",
     "Inception",
     "Prime-Intellect",
     "Nous",
@@ -97,6 +97,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -108,7 +109,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -175,6 +175,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -186,7 +187,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -244,6 +244,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -255,7 +256,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -318,6 +318,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -329,7 +330,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -420,6 +420,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -431,7 +432,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -519,6 +519,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -530,7 +531,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -598,6 +598,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -609,7 +610,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -677,6 +677,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -688,7 +689,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -794,6 +794,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -810,7 +811,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [
@@ -901,6 +901,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -917,7 +918,6 @@
           "url": "https://baike.baidu.com/en/item/Doubao%20Large%20Model/1469492"
         }
       ],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -1005,6 +1005,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -1016,7 +1017,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -1104,6 +1104,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -1115,7 +1116,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -1233,6 +1233,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [
@@ -1253,7 +1254,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -1367,6 +1367,7 @@
       ],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -1378,7 +1379,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -1489,6 +1489,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -1500,7 +1501,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [
@@ -1637,6 +1637,12 @@
           "url": "https://arxiv.org/abs/2402.16819"
         }
       ],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM",
+          "url": "https://github.com/OpenBMB/MiniCPM"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [
@@ -1653,12 +1659,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "MiniCPM",
-          "url": "https://github.com/OpenBMB/MiniCPM"
-        }
-      ],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -1753,6 +1753,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [
@@ -1769,7 +1770,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [
@@ -1886,6 +1886,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [
@@ -1902,7 +1903,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -2009,6 +2009,12 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM 2.0",
+          "url": "https://github.com/OpenBMB/MiniCPM"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [
@@ -2030,12 +2036,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "MiniCPM 2.0",
-          "url": "https://github.com/OpenBMB/MiniCPM"
-        }
-      ],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -2147,6 +2147,7 @@
           "url": "https://arxiv.org/abs/2406.11704"
         }
       ],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -2163,7 +2164,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -2260,6 +2260,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -2271,7 +2272,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -2363,6 +2363,7 @@
           "url": "https://developer.nvidia.com/blog/leverage-our-latest-open-models-for-synthetic-data-generation-with-nvidia-nemotron-4-340b/"
         }
       ],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -2379,7 +2380,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [
@@ -2506,6 +2506,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -2517,7 +2518,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -2600,6 +2600,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [
@@ -2634,7 +2635,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -2729,6 +2729,7 @@
       ],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -2740,7 +2741,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [
         {
@@ -2878,6 +2878,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -2914,7 +2915,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -3039,6 +3039,12 @@
           "url": "https://blogs.nvidia.com/blog/nemotron-model-families"
         }
       ],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM-o 2.6",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -3053,12 +3059,6 @@
         {
           "name": "Doubao 1.5",
           "url": "https://baike.baidu.com/en/item/Doubao%20Large%20Model/1469492"
-        }
-      ],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "MiniCPM-o 2.6",
-          "url": "https://github.com/OpenBMB/MiniCPM-o"
         }
       ],
       "Inception": [],
@@ -3171,6 +3171,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -3187,7 +3188,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [
         {
           "name": "Mercury Coder",
@@ -3307,6 +3307,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -3332,7 +3333,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -3472,6 +3472,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -3498,7 +3499,6 @@
           "url": "https://baike.baidu.com/en/item/Doubao%20Large%20Model/1469492"
         }
       ],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -3627,6 +3627,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -3643,7 +3644,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [
         {
@@ -3752,6 +3752,12 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM 4.0",
+          "url": "https://github.com/openbmb/minicpm"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -3770,12 +3776,6 @@
         {
           "name": "Seedance 1.0",
           "url": "https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available"
-        }
-      ],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "MiniCPM 4.0",
-          "url": "https://github.com/openbmb/minicpm"
         }
       ],
       "Inception": [
@@ -3922,6 +3922,7 @@
       ],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [
         {
           "name": "A.X 4.0",
@@ -3953,7 +3954,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -4065,6 +4065,7 @@
         }
       ],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -4091,7 +4092,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [
@@ -4189,6 +4189,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -4214,7 +4215,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -4314,6 +4314,12 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM-V 4.5",
+          "url": "https://huggingface.co/openbmb/MiniCPM-V-4_5"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -4340,12 +4346,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "MiniCPM-V 4.5",
-          "url": "https://huggingface.co/openbmb/MiniCPM-V-4_5"
-        }
-      ],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -4470,6 +4470,7 @@
         }
       ],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -4491,7 +4492,6 @@
           "url": "https://skywork.ai/blog/llm/doubao-seed-code-official-release-2025/"
         }
       ],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [
         {
@@ -4616,6 +4616,7 @@
           "url": "https://blogs.nvidia.com/blog/nemotron-model-families"
         }
       ],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [
         {
           "name": "A.X K1",
@@ -4651,7 +4652,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -4762,6 +4762,16 @@
         }
       ],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM-o 4.5",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "name": "AgentCPM-Explore",
+          "url": "https://github.com/OpenBMB/AgentCPM-Explore"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -4792,16 +4802,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "MiniCPM-o 4.5",
-          "url": "https://github.com/OpenBMB/MiniCPM-o"
-        },
-        {
-          "name": "AgentCPM-Explore",
-          "url": "https://github.com/OpenBMB/AgentCPM-Explore"
-        }
-      ],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -4964,6 +4964,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -4994,7 +4995,6 @@
           "url": "https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0"
         }
       ],
-      "ModelBest-OpenBMB": [],
       "Inception": [
         {
           "name": "Mercury 2",
@@ -5167,6 +5167,7 @@
           "url": "https://blogs.nvidia.com/blog/nemotron-model-families"
         }
       ],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -5193,7 +5194,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -5375,6 +5375,12 @@
       ],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "VoxCPM 2",
+          "url": "https://github.com/OpenBMB/VoxCPM"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -5406,12 +5412,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "VoxCPM 2",
-          "url": "https://github.com/OpenBMB/VoxCPM"
-        }
-      ],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -5543,6 +5543,12 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM-V 4.6 1.3B",
+          "url": "https://huggingface.co/openbmb/MiniCPM-V-4_6-1.3B"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -5559,12 +5565,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "MiniCPM-V 4.6 1.3B",
-          "url": "https://huggingface.co/openbmb/MiniCPM-V-4_6-1.3B"
-        }
-      ],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -5708,6 +5708,7 @@
           "url": "https://research.nvidia.com/labs/nemotron/Nemotron-3-Ultra/"
         }
       ],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [
@@ -5734,7 +5735,6 @@
         }
       ],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -5877,6 +5877,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [
         {
           "name": "A.X-K2",
@@ -5918,7 +5919,6 @@
       ],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -6077,6 +6077,7 @@
           "url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/"
         }
       ],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -6113,7 +6114,6 @@
           "url": "https://seed.bytedance.com/zh/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5"
         }
       ],
-      "ModelBest-OpenBMB": [],
       "Inception": [
         {
           "name": "Mercury 2 for Search",
@@ -6299,6 +6299,12 @@
       ],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [
+        {
+          "name": "MiniCPM5-2B",
+          "url": "https://artificialanalysis.ai/models/minicpm5-2b"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -6310,12 +6316,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [
-        {
-          "name": "MiniCPM5-2B",
-          "url": "https://artificialanalysis.ai/models/minicpm5-2b"
-        }
-      ],
       "Inception": [
         {
           "name": "Mercury 2.5",
@@ -6471,6 +6471,7 @@
           "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-74b-a9b"
         }
       ],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -6491,7 +6492,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -6615,6 +6615,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -6626,7 +6627,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
@@ -6684,6 +6684,7 @@
       "Upstage": [],
       "Apodex-MiroMind": [],
       "NVIDIA": [],
+      "ModelBest-OpenBMB": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Cohere": [],
@@ -6695,7 +6696,6 @@
       "Kuaishou-Kling": [],
       "LongCat": [],
       "Doubao-ByteDance": [],
-      "ModelBest-OpenBMB": [],
       "Inception": [],
       "Prime-Intellect": [],
       "Nous": [],
