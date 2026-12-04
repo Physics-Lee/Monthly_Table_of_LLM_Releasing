@@ -6,12 +6,12 @@
     "Meta",
     "Kimi-Moonshot",
     "Qwen-Alibaba",
+    "GLM-Z.ai",
     "StepFun",
     "Amazon",
     "xAI",
     "Tencent",
     "DeepSeek",
-    "GLM-Z.ai",
     "Baidu",
     "Thinking Machines Lab",
     "Xiaomi",
@@ -76,12 +76,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -154,12 +154,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -223,12 +223,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -297,12 +297,12 @@
       ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -389,17 +389,17 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "StepFun": [],
-      "Amazon": [],
-      "xAI": [],
-      "Tencent": [],
-      "DeepSeek": [],
       "GLM-Z.ai": [
         {
           "name": "ChatGLM",
           "url": "https://github.com/THUDM/ChatGLM"
         }
       ],
+      "StepFun": [],
+      "Amazon": [],
+      "xAI": [],
+      "Tencent": [],
+      "DeepSeek": [],
       "Baidu": [
         {
           "name": "ERNIE Bot",
@@ -498,12 +498,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -577,12 +577,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -651,17 +651,17 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "StepFun": [],
-      "Amazon": [],
-      "xAI": [],
-      "Tencent": [],
-      "DeepSeek": [],
       "GLM-Z.ai": [
         {
           "name": "ChatGLM2",
           "url": "https://github.com/THUDM/ChatGLM2-6B"
         }
       ],
+      "StepFun": [],
+      "Amazon": [],
+      "xAI": [],
+      "Tencent": [],
+      "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -768,12 +768,12 @@
       ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [
         {
           "name": "ERNIE 3.5",
@@ -870,12 +870,12 @@
           "url": "https://github.com/QwenLM/Qwen-VL"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -974,6 +974,7 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -984,7 +985,6 @@
         }
       ],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1068,17 +1068,17 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "StepFun": [],
-      "Amazon": [],
-      "xAI": [],
-      "Tencent": [],
-      "DeepSeek": [],
       "GLM-Z.ai": [
         {
           "name": "ChatGLM3",
           "url": "https://github.com/THUDM/ChatGLM3"
         }
       ],
+      "StepFun": [],
+      "Amazon": [],
+      "xAI": [],
+      "Tencent": [],
+      "DeepSeek": [],
       "Baidu": [
         {
           "name": "ERNIE 4.0",
@@ -1179,6 +1179,7 @@
           "url": "https://huggingface.co/Qwen/Qwen-Audio"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [
         {
@@ -1212,7 +1213,6 @@
           "url": "https://github.com/deepseek-ai/DeepSeek-Coder"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1322,12 +1322,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1458,6 +1458,12 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-4",
+          "url": "https://github.com/THUDM/GLM-4"
+        }
+      ],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -1466,12 +1472,6 @@
         {
           "name": "DeepSeek-MoE",
           "url": "https://github.com/deepseek-ai/DeepSeek-MoE"
-        }
-      ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-4",
-          "url": "https://github.com/THUDM/GLM-4"
         }
       ],
       "Baidu": [],
@@ -1597,6 +1597,7 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -1607,7 +1608,6 @@
           "url": "https://github.com/deepseek-ai/DeepSeek-Math"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1718,6 +1718,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -1737,7 +1738,6 @@
           "url": "https://github.com/deepseek-ai/DeepSeek-VL"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1850,6 +1850,7 @@
           "url": "https://qwenlm.github.io/blog/codeqwen1.5/"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -1860,7 +1861,6 @@
       ],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1968,6 +1968,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [
+        {
+          "name": "CogVLM2",
+          "url": "https://github.com/THUDM/CogVLM2"
+        }
+      ],
       "StepFun": [],
       "Amazon": [
         {
@@ -1981,12 +1987,6 @@
         {
           "name": "DeepSeek-V2",
           "url": "https://github.com/deepseek-ai/DeepSeek-V2/releases"
-        }
-      ],
-      "GLM-Z.ai": [
-        {
-          "name": "CogVLM2",
-          "url": "https://github.com/THUDM/CogVLM2"
         }
       ],
       "Baidu": [],
@@ -2116,6 +2116,7 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [
         {
           "name": "Step-1V",
@@ -2126,7 +2127,6 @@
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2220,6 +2220,7 @@
           "url": "https://huggingface.co/Qwen/Qwen2-Audio"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [
         {
           "name": "Step-2",
@@ -2235,7 +2236,6 @@
           "url": "https://github.com/deepseek-ai/DeepSeek-Coder"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2317,6 +2317,12 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-4-Plus",
+          "url": "https://www.aibase.com/news/11400"
+        }
+      ],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -2327,12 +2333,6 @@
       ],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-4-Plus",
-          "url": "https://www.aibase.com/news/11400"
-        }
-      ],
       "Baidu": [
         {
           "name": "ERNIE 4.0 Turbo",
@@ -2470,12 +2470,12 @@
           "url": "https://qwenlm.github.io/blog/qwen2-vl/"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2559,6 +2559,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [
+        {
+          "name": "AutoGLM",
+          "url": "https://github.com/zai-org/Open-AutoGLM"
+        }
+      ],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -2569,12 +2575,6 @@
         }
       ],
       "DeepSeek": [],
-      "GLM-Z.ai": [
-        {
-          "name": "AutoGLM",
-          "url": "https://github.com/zai-org/Open-AutoGLM"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2694,12 +2694,12 @@
           "url": "https://qwenlm.github.io/blog/qwq-32b-preview/"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2822,6 +2822,12 @@
       ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-Zero-Preview",
+          "url": "https://www.ctol.digital/news/zhipu-ai-glm-zero-preview-vs-openai-o1-ai-race/"
+        }
+      ],
       "StepFun": [],
       "Amazon": [
         {
@@ -2855,12 +2861,6 @@
         {
           "name": "DeepSeek-V2.5-1210",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V2.5-1210"
-        }
-      ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-Zero-Preview",
-          "url": "https://www.ctol.digital/news/zhipu-ai-glm-zero-preview-vs-openai-o1-ai-race/"
         }
       ],
       "Baidu": [],
@@ -2990,6 +2990,7 @@
           "url": "https://qwenlm.github.io/blog/qwen2.5-vl/"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -3000,7 +3001,6 @@
           "url": "https://github.com/deepseek-ai/DeepSeek-R1"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -3131,6 +3131,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [
         {
           "name": "Step-Video-T2V",
@@ -3155,7 +3156,6 @@
           "url": "https://github.com/deepseek-ai/Janus"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -3248,6 +3248,12 @@
           "url": "https://qwenlm.github.io/blog/qwen2.5-omni/"
         }
       ],
+      "GLM-Z.ai": [
+        {
+          "name": "AutoGLM Rumination",
+          "url": "https://github.com/zai-org/Open-AutoGLM"
+        }
+      ],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -3261,12 +3267,6 @@
         {
           "name": "DeepSeek-V3-0324",
           "url": "https://github.blog/changelog/2025-04-08-deepseek-v3-0324-is-now-generally-available-in-github-models/"
-        }
-      ],
-      "GLM-Z.ai": [
-        {
-          "name": "AutoGLM Rumination",
-          "url": "https://github.com/zai-org/Open-AutoGLM"
         }
       ],
       "Baidu": [
@@ -3427,6 +3427,7 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [
         {
           "name": "Step-R1-V-Mini",
@@ -3442,7 +3443,6 @@
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [
         {
           "name": "ERNIE 4.5 Turbo",
@@ -3574,6 +3574,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -3588,7 +3589,6 @@
           "url": "https://github.com/deepseek-ai/DeepSeek-Prover-V2"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -3703,6 +3703,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -3713,7 +3714,6 @@
         }
       ],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -3852,6 +3852,12 @@
           "url": "https://qwenlm.github.io/blog/qwen-mt/"
         }
       ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-4.5",
+          "url": "https://docs.z.ai/guides/llm/glm-4.5"
+        }
+      ],
       "StepFun": [
         {
           "name": "Step 3",
@@ -3872,12 +3878,6 @@
         }
       ],
       "DeepSeek": [],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-4.5",
-          "url": "https://docs.z.ai/guides/llm/glm-4.5"
-        }
-      ],
       "Baidu": [
         {
           "name": "ERNIE 4.5 Open",
@@ -4024,6 +4024,7 @@
           "url": "https://qoder.com/"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -4044,7 +4045,6 @@
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -4153,6 +4153,7 @@
           "url": "https://github.com/QwenLM/qwen-code"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -4168,7 +4169,6 @@
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [
         {
           "name": "ERNIE X1.1",
@@ -4275,12 +4275,12 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -4407,6 +4407,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -4435,7 +4436,6 @@
           "url": "https://github.com/deepseek-ai/DeepSeek-Math-V2"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [
         {
           "name": "ERNIE 5.0",
@@ -4543,6 +4543,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [
         {
@@ -4566,7 +4567,6 @@
           "url": "https://api-docs.deepseek.com/news/news251201"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -4721,12 +4721,12 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -4897,6 +4897,12 @@
           "url": "https://huggingface.co/Qwen/Qwen3.5-27B"
         }
       ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5",
+          "url": "https://www.reuters.com/technology/chinas-ai-startup-zhipu-releases-new-flagship-model-glm-5-2026-02-11/"
+        }
+      ],
       "StepFun": [
         {
           "name": "Step 3.5 Flash",
@@ -4912,12 +4918,6 @@
       ],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5",
-          "url": "https://www.reuters.com/technology/chinas-ai-startup-zhipu-releases-new-flagship-model-glm-5-2026-02-11/"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -5094,6 +5094,12 @@
           "url": "https://qwen.ai/blog?id=qwen3.5-omni"
         }
       ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5-Turbo",
+          "url": "https://www.aibase.com/zh/news/26283"
+        }
+      ],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -5104,12 +5110,6 @@
       ],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5-Turbo",
-          "url": "https://www.aibase.com/zh/news/26283"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -5302,6 +5302,12 @@
           "url": "https://qwen.ai/blog?id=qwen3.6-27b"
         }
       ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5.1",
+          "url": "https://z.ai/blog/glm-5.1"
+        }
+      ],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -5324,12 +5330,6 @@
         {
           "name": "V4-Flash",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
-        }
-      ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5.1",
-          "url": "https://z.ai/blog/glm-5.1"
         }
       ],
       "Baidu": [],
@@ -5492,6 +5492,7 @@
           "url": "https://www.alibabacloud.com/blog/qwen3-7-the-agent-frontier_603154"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [
         {
           "name": "Step 3.7 Flash",
@@ -5507,7 +5508,6 @@
       ],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [
         {
           "name": "ERNIE 5.1",
@@ -5658,17 +5658,17 @@
           "url": "https://arxiv.org/abs/2606.19150"
         }
       ],
-      "StepFun": [],
-      "Amazon": [],
-      "xAI": [],
-      "Tencent": [],
-      "DeepSeek": [],
       "GLM-Z.ai": [
         {
           "name": "GLM-5.2",
           "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview"
         }
       ],
+      "StepFun": [],
+      "Amazon": [],
+      "xAI": [],
+      "Tencent": [],
+      "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -5818,6 +5818,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -5833,7 +5834,6 @@
           "url": "https://www.guancha.cn/economy/2026_07_31_825764.shtml"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [
         {
@@ -5996,6 +5996,16 @@
           "url": "https://qwen.ai/blog?id=qwen3.8-flash-next"
         }
       ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5.3",
+          "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+        },
+        {
+          "name": "GLM-5.3-Flash",
+          "url": "https://z.ai/blog/glm-5.3-flash"
+        }
+      ],
       "StepFun": [],
       "Amazon": [],
       "xAI": [
@@ -6017,16 +6027,6 @@
         {
           "name": "DeepSeek Harness",
           "url": "https://github.com/deepseek-ai/deepseek-harness"
-        }
-      ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5.3",
-          "url": "https://docs.bigmodel.cn/cn/update/new-releases"
-        },
-        {
-          "name": "GLM-5.3-Flash",
-          "url": "https://z.ai/blog/glm-5.3-flash"
         }
       ],
       "Baidu": [],
@@ -6209,6 +6209,7 @@
           "url": "https://artificialanalysis.ai/models/qwen3-8-max"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [
         {
           "name": "Step 5 Preview",
@@ -6229,7 +6230,6 @@
           "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -6403,6 +6403,7 @@
         }
       ],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [],
       "xAI": [],
@@ -6413,7 +6414,6 @@
           "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
         }
       ],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -6556,6 +6556,7 @@
           "url": "https://artificialanalysis.ai/models/qwen4-max"
         }
       ],
+      "GLM-Z.ai": [],
       "StepFun": [
         {
           "name": "Step 5",
@@ -6575,7 +6576,6 @@
         }
       ],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [
         {
           "name": "ERNIE 5.5 Flash Base",
@@ -6662,6 +6662,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
       "StepFun": [],
       "Amazon": [
         {
@@ -6672,7 +6673,6 @@
       "xAI": [],
       "Tencent": [],
       "DeepSeek": [],
-      "GLM-Z.ai": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
