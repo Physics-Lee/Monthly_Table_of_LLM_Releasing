@@ -6661,8 +6661,18 @@
       "Google": [],
       "Meta": [],
       "Kimi-Moonshot": [],
-      "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qwen4 35B A3B",
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+        }
+      ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5.4",
+          "url": "https://artificialanalysis.ai/models/glm-5-4"
+        }
+      ],
       "StepFun": [],
       "Amazon": [
         {
