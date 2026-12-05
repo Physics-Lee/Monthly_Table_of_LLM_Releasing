@@ -4,6 +4,7 @@
     "OpenAI",
     "Google",
     "Meta",
+    "MiniMax",
     "Kimi-Moonshot",
     "Qwen-Alibaba",
     "GLM-Z.ai",
@@ -16,7 +17,6 @@
     "Thinking Machines Lab",
     "Xiaomi",
     "Ant-Group",
-    "MiniMax",
     "Mistral",
     "Agnes-Sapiens",
     "Multiverse",
@@ -74,6 +74,7 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -86,7 +87,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -152,6 +152,7 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -164,7 +165,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -221,6 +221,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -233,7 +234,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -295,6 +295,7 @@
           "url": "https://github.com/facebookresearch/llama"
         }
       ],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -307,7 +308,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -387,6 +387,7 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -409,7 +410,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -496,6 +496,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -508,7 +509,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -575,6 +575,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -587,7 +588,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -649,6 +649,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -666,7 +667,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -766,6 +766,7 @@
           "url": "https://ai.meta.com/blog/meta-llama-2/"
         }
       ],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -783,7 +784,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -855,6 +855,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -890,7 +891,6 @@
           "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -967,6 +967,7 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -989,7 +990,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Mistral 7B",
@@ -1061,6 +1061,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi Chat",
@@ -1093,7 +1094,6 @@
           "url": "https://github.com/codefuse-ai"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1168,6 +1168,12 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [
+        {
+          "name": "abab5",
+          "url": "https://www.scmp.com/tech/big-tech/article/3240828/"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -1217,12 +1223,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [
-        {
-          "name": "abab5",
-          "url": "https://www.scmp.com/tech/big-tech/article/3240828/"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1320,6 +1320,12 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [
+        {
+          "name": "abab5.5",
+          "url": "https://www.reuters.com/technology/chinese-startup-minimax-launches-abab55-2023-12-05/"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -1335,12 +1341,6 @@
         {
           "name": "Bailing 2.0",
           "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
-        }
-      ],
-      "MiniMax": [
-        {
-          "name": "abab5.5",
-          "url": "https://www.reuters.com/technology/chinese-startup-minimax-launches-abab55-2023-12-05/"
         }
       ],
       "Mistral": [
@@ -1451,6 +1451,7 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "moonshot-v1",
@@ -1478,7 +1479,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1590,6 +1590,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -1612,7 +1613,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Mistral Large",
@@ -1716,6 +1716,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -1742,7 +1743,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1839,6 +1839,12 @@
           "url": "https://ai.meta.com/blog/meta-llama-3/"
         }
       ],
+      "MiniMax": [
+        {
+          "name": "ABAB 6.5",
+          "url": "https://www.minimax.io/news/abab65-series"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -1865,12 +1871,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [
-        {
-          "name": "ABAB 6.5",
-          "url": "https://www.minimax.io/news/abab65-series"
-        }
-      ],
       "Mistral": [
         {
           "name": "Mixtral 8x22B",
@@ -1966,6 +1966,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -1993,7 +1994,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Codestral",
@@ -2109,6 +2109,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -2131,7 +2132,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2213,6 +2213,7 @@
           "url": "https://ai.meta.com/blog/meta-llama-3-1/"
         }
       ],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -2240,7 +2241,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Mistral Large 2",
@@ -2310,6 +2310,12 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [
+        {
+          "name": "Hailuo AI",
+          "url": "https://www.scmp.com/tech/big-tech/article/3264825/"
+        }
+      ],
       "Kimi-Moonshot": [
         {
           "name": "moonshot-v1-auto",
@@ -2342,12 +2348,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [
-        {
-          "name": "Hailuo AI",
-          "url": "https://www.scmp.com/tech/big-tech/article/3264825/"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2451,6 +2451,12 @@
           "url": "https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/"
         }
       ],
+      "MiniMax": [
+        {
+          "name": "Video-01",
+          "url": "https://www.minimax.io/news/video-01"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -2483,12 +2489,6 @@
         {
           "name": "Zhixiaobao",
           "url": "https://www.businesswire.com/news/home/20240904932587/en/Ant-Group-Launches-AI-Powered-Mobile-App-Zhixiaobao-at-2024-INCLUSIONConference-on-the-Bund"
-        }
-      ],
-      "MiniMax": [
-        {
-          "name": "Video-01",
-          "url": "https://www.minimax.io/news/video-01"
         }
       ],
       "Mistral": [
@@ -2557,6 +2557,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -2584,7 +2585,6 @@
           "url": "https://github.com/codefuse-ai"
         }
       ],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Ministral 8B",
@@ -2683,6 +2683,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -2704,7 +2705,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Mistral Large 2.1",
@@ -2820,6 +2820,7 @@
           "url": "https://llama.meta.com/llama3_3/license/"
         }
       ],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -2867,7 +2868,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2974,6 +2974,16 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [
+        {
+          "name": "MiniMax-Text-01",
+          "url": "https://github.com/MiniMax-AI/MiniMax-01"
+        },
+        {
+          "name": "MiniMax-VL-01",
+          "url": "https://github.com/MiniMax-AI/MiniMax-01"
+        }
+      ],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K1.5",
@@ -3005,16 +3015,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [
-        {
-          "name": "MiniMax-Text-01",
-          "url": "https://github.com/MiniMax-AI/MiniMax-01"
-        },
-        {
-          "name": "MiniMax-VL-01",
-          "url": "https://github.com/MiniMax-AI/MiniMax-01"
-        }
-      ],
       "Mistral": [
         {
           "name": "Mistral Small 3",
@@ -3124,6 +3124,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "kimi-latest",
@@ -3160,7 +3161,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3241,6 +3241,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -3291,7 +3292,6 @@
           "url": "https://huggingface.co/inclusionAI"
         }
       ],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Mistral Small 3.1",
@@ -3420,6 +3420,12 @@
           "url": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
         }
       ],
+      "MiniMax": [
+        {
+          "name": "Speech-02",
+          "url": "https://www.minimax.io/news/minimax-speech-02"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -3456,12 +3462,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [
-        {
-          "name": "Speech-02",
-          "url": "https://www.minimax.io/news/minimax-speech-02"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3567,6 +3567,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "kimi-thinking-preview",
@@ -3607,7 +3608,6 @@
           "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
         }
       ],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Mistral Medium 3",
@@ -3701,6 +3701,12 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [
+        {
+          "name": "MiniMax-M1",
+          "url": "https://github.com/MiniMax-AI/MiniMax-01"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -3721,12 +3727,6 @@
         {
           "name": "Ring-lite",
           "url": "https://huggingface.co/inclusionAI/Ring-lite"
-        }
-      ],
-      "MiniMax": [
-        {
-          "name": "MiniMax-M1",
-          "url": "https://github.com/MiniMax-AI/MiniMax-01"
         }
       ],
       "Mistral": [
@@ -3836,6 +3836,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K2",
@@ -3892,7 +3893,6 @@
           "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
         }
       ],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Devstral Medium",
@@ -4012,6 +4012,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K2 Turbo Preview",
@@ -4049,7 +4050,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4141,6 +4141,7 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K2 0905",
@@ -4178,7 +4179,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4268,6 +4268,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi CLI",
@@ -4298,7 +4299,6 @@
           "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-2.0"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4400,6 +4400,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K2 Thinking",
@@ -4454,7 +4455,6 @@
         }
       ],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4541,6 +4541,7 @@
       ],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -4576,7 +4577,6 @@
         }
       ],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [
         {
           "name": "Mistral Large 3",
@@ -4714,6 +4714,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K2.5",
@@ -4736,7 +4737,6 @@
           "url": "https://huggingface.co/inclusionAI"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
@@ -4878,6 +4878,16 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [
+        {
+          "name": "MiniMax-M2.5",
+          "url": "https://www.minimax.io/news/minimax-m25"
+        },
+        {
+          "name": "MiniMax-M2.5-Highspeed",
+          "url": "https://www.minimax.io/models/text"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -4937,16 +4947,6 @@
         {
           "name": "LLaDA2.1",
           "url": "https://github.com/inclusionAI/LLaDA2.X"
-        }
-      ],
-      "MiniMax": [
-        {
-          "name": "MiniMax-M2.5",
-          "url": "https://www.minimax.io/news/minimax-m25"
-        },
-        {
-          "name": "MiniMax-M2.5-Highspeed",
-          "url": "https://www.minimax.io/models/text"
         }
       ],
       "Mistral": [],
@@ -5067,6 +5067,16 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [
+        {
+          "name": "MiniMax-M2.7",
+          "url": "https://www.minimax.io/news/minimax-m27-en"
+        },
+        {
+          "name": "MiniMax-2.7-Highspeed",
+          "url": "https://www.minimaxi.com/models/text/m27"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -5130,16 +5140,6 @@
         {
           "name": "AReaL-tau2",
           "url": "https://huggingface.co/inclusionAI"
-        }
-      ],
-      "MiniMax": [
-        {
-          "name": "MiniMax-M2.7",
-          "url": "https://www.minimax.io/news/minimax-m27-en"
-        },
-        {
-          "name": "MiniMax-2.7-Highspeed",
-          "url": "https://www.minimaxi.com/models/text/m27"
         }
       ],
       "Mistral": [
@@ -5278,6 +5278,7 @@
           "url": "https://ai.meta.com/blog/introducing-muse-spark-msl/"
         }
       ],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K2.6",
@@ -5354,7 +5355,6 @@
           "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-1t"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -5481,6 +5481,7 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -5527,7 +5528,6 @@
           "url": "https://m.ithome.com/html/948095.htm"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
@@ -5630,6 +5630,12 @@
         }
       ],
       "Meta": [],
+      "MiniMax": [
+        {
+          "name": "MiniMax M3",
+          "url": "https://www.minimax.io/models/text/m3"
+        }
+      ],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K2.7-Code",
@@ -5673,12 +5679,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [
-        {
-          "name": "MiniMax M3",
-          "url": "https://www.minimax.io/models/text/m3"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -5811,6 +5811,12 @@
           "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
         }
       ],
+      "MiniMax": [
+        {
+          "name": "MiniMax H3",
+          "url": "https://www.minimax.io/blog/minimax-h3"
+        }
+      ],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K3",
@@ -5847,12 +5853,6 @@
       ],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [
-        {
-          "name": "MiniMax H3",
-          "url": "https://www.minimax.io/blog/minimax-h3"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -5977,6 +5977,7 @@
           "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model"
         }
       ],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -6042,7 +6043,6 @@
           "url": "https://huggingface.co/inclusionAI"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -6197,6 +6197,7 @@
           "url": "https://artificialanalysis.ai/models/muse-spark-1-3"
         }
       ],
+      "MiniMax": [],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K2.8 Preview",
@@ -6252,7 +6253,6 @@
           "url": "https://artificialanalysis.ai/models/ling-3-0-flash-fin"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -6396,6 +6396,12 @@
           "url": "https://artificialanalysis.ai/models/muse-spark-open"
         }
       ],
+      "MiniMax": [
+        {
+          "name": "MiniMax-M3.1-Flash",
+          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash"
+        }
+      ],
       "Kimi-Moonshot": [
         {
           "name": "Kimi K3.1 Pro",
@@ -6425,12 +6431,6 @@
         {
           "name": "Ling 3.1 Flash 1019",
           "url": "https://artificialanalysis.ai/models/ling-3-1-flash-1019"
-        }
-      ],
-      "MiniMax": [
-        {
-          "name": "MiniMax-M3.1-Flash",
-          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash"
         }
       ],
       "Mistral": [
@@ -6549,6 +6549,7 @@
           "url": "https://artificialanalysis.ai/models/muse-ember"
         }
       ],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -6603,7 +6604,6 @@
           "url": "https://artificialanalysis.ai/models/ling-3-2-air"
         }
       ],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -6660,6 +6660,7 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
+      "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
@@ -6687,7 +6688,6 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Ant-Group": [],
-      "MiniMax": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
