@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T11:35:22.462Z",
+  "fetchedAt": "2026-12-05T04:33:04.591Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -35,11 +35,19 @@
       "rank": 4
     },
     {
+      "column": "MiniMax",
+      "model": "MiniMax-M4",
+      "score": 47,
+      "estimated": false,
+      "aaRank": 12,
+      "rank": 5
+    },
+    {
       "column": "Kimi-Moonshot",
       "model": "Kimi K3.1 Pro",
       "score": 47,
       "estimated": false,
-      "aaRank": 12,
+      "aaRank": 13,
       "rank": 5
     },
     {
@@ -47,56 +55,56 @@
       "model": "Qwen4 Max",
       "score": 43,
       "estimated": false,
-      "aaRank": 14,
-      "rank": 6
+      "aaRank": 15,
+      "rank": 7
     },
     {
       "column": "GLM-Z.ai",
       "model": "GLM-5.4 (max)",
       "score": 42,
       "estimated": false,
-      "aaRank": 15,
-      "rank": 7
+      "aaRank": 16,
+      "rank": 8
     },
     {
       "column": "StepFun",
       "model": "Step 5",
       "score": 40,
       "estimated": false,
-      "aaRank": 16,
-      "rank": 8
+      "aaRank": 17,
+      "rank": 9
     },
     {
       "column": "Amazon",
       "model": "Amazon Ergo",
       "score": 38,
       "estimated": false,
-      "aaRank": 17,
-      "rank": 9
+      "aaRank": 18,
+      "rank": 10
     },
     {
       "column": "xAI",
       "model": "Grok 4.7 (xhigh)",
       "score": 35,
       "estimated": false,
-      "aaRank": 20,
-      "rank": 10
+      "aaRank": 21,
+      "rank": 11
     },
     {
       "column": "Tencent",
       "model": "Tencent Hy4",
       "score": 35,
       "estimated": false,
-      "aaRank": 21,
-      "rank": 10
+      "aaRank": 22,
+      "rank": 11
     },
     {
       "column": "DeepSeek",
       "model": "DeepSeek V4.1 Flash 1017 (max)",
       "score": 32,
       "estimated": false,
-      "aaRank": 22,
-      "rank": 12
+      "aaRank": 23,
+      "rank": 13
     },
     {
       "column": "Baidu",
@@ -104,7 +112,7 @@
       "score": 31,
       "estimated": false,
       "aaRank": 24,
-      "rank": 13
+      "rank": 14
     },
     {
       "column": "Thinking Machines Lab",
@@ -112,7 +120,7 @@
       "score": 31,
       "estimated": false,
       "aaRank": 25,
-      "rank": 13
+      "rank": 14
     },
     {
       "column": "Xiaomi",
@@ -120,7 +128,7 @@
       "score": 30,
       "estimated": false,
       "aaRank": 26,
-      "rank": 15
+      "rank": 16
     },
     {
       "column": "Ant-Group",
@@ -128,15 +136,7 @@
       "score": 30,
       "estimated": false,
       "aaRank": 27,
-      "rank": 15
-    },
-    {
-      "column": "MiniMax",
-      "model": "MiniMax-M3.1-Flash",
-      "score": 29,
-      "estimated": false,
-      "aaRank": 28,
-      "rank": 17
+      "rank": 16
     },
     {
       "column": "Mistral",
@@ -175,7 +175,7 @@
       "model": "JT-4.1 Flash 236B A21B",
       "score": 19,
       "estimated": false,
-      "aaRank": 45,
+      "aaRank": 44,
       "rank": 22
     },
     {
@@ -183,7 +183,7 @@
       "model": "K2 Horizon 375B A23B",
       "score": 18,
       "estimated": false,
-      "aaRank": 46,
+      "aaRank": 45,
       "rank": 23
     },
     {
@@ -191,7 +191,7 @@
       "model": "Beam 1.0",
       "score": 18,
       "estimated": false,
-      "aaRank": 47,
+      "aaRank": 46,
       "rank": 23
     },
     {
@@ -199,7 +199,7 @@
       "model": "Solar Pro 4",
       "score": 14,
       "estimated": false,
-      "aaRank": 48,
+      "aaRank": 47,
       "rank": 25
     },
     {
@@ -207,7 +207,7 @@
       "model": "Apodex 1.1",
       "score": 14,
       "estimated": false,
-      "aaRank": 51,
+      "aaRank": 50,
       "rank": 25
     },
     {
@@ -215,7 +215,7 @@
       "model": "Nemotron 3.5 Super VL",
       "score": 14,
       "estimated": false,
-      "aaRank": 52,
+      "aaRank": 51,
       "rank": 25
     },
     {
@@ -223,7 +223,7 @@
       "model": "MiniCPM5-15B-A2.5B",
       "score": 11,
       "estimated": false,
-      "aaRank": 56,
+      "aaRank": 55,
       "rank": 28
     },
     {
@@ -231,7 +231,7 @@
       "model": "A.X-K2",
       "score": 9,
       "estimated": false,
-      "aaRank": 59,
+      "aaRank": 58,
       "rank": 29
     },
     {
@@ -239,7 +239,7 @@
       "model": "K-EXAONE 2.0",
       "score": 8,
       "estimated": false,
-      "aaRank": 61,
+      "aaRank": 60,
       "rank": 30
     },
     {
@@ -247,7 +247,7 @@
       "model": "Command A+",
       "score": 6,
       "estimated": false,
-      "aaRank": 63,
+      "aaRank": 62,
       "rank": 31
     },
     {
@@ -255,7 +255,7 @@
       "model": "LFM3-1.7B",
       "score": 6,
       "estimated": false,
-      "aaRank": 64,
+      "aaRank": 63,
       "rank": 31
     }
   ],
@@ -291,5 +291,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-04T11:35:22.542Z"
+  "generatedAt": "2026-12-05T04:33:04.699Z"
 }
