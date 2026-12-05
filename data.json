@@ -6660,7 +6660,12 @@
       "OpenAI": [],
       "Google": [],
       "Meta": [],
-      "MiniMax": [],
+      "MiniMax": [
+        {
+          "name": "MiniMax-M4",
+          "url": "https://artificialanalysis.ai/models/minimax-m4"
+        }
+      ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [
         {
