@@ -12,11 +12,11 @@
     "Amazon",
     "xAI",
     "Tencent",
+    "Ant-Group",
     "DeepSeek",
     "Baidu",
     "Thinking Machines Lab",
     "Xiaomi",
-    "Ant-Group",
     "Mistral",
     "Agnes-Sapiens",
     "Multiverse",
@@ -82,11 +82,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -160,11 +160,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -229,11 +229,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -303,11 +303,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -400,6 +400,7 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [
         {
@@ -409,7 +410,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -504,11 +504,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -583,11 +583,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -662,11 +662,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -774,6 +774,7 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [
         {
@@ -783,7 +784,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -876,6 +876,12 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [
+        {
+          "name": "Bailing",
+          "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
+        }
+      ],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -883,12 +889,6 @@
         {
           "name": "MiLM-6B",
           "url": "https://github.com/XiaoMi/MiLM-6B"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "Bailing",
-          "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
         }
       ],
       "Mistral": [],
@@ -985,11 +985,11 @@
           "url": "https://cloud.tencent.com.cn/document/product/1729/97765"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [
         {
           "name": "Mistral 7B",
@@ -1079,6 +1079,12 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [
+        {
+          "name": "CodeFuse",
+          "url": "https://github.com/codefuse-ai"
+        }
+      ],
       "DeepSeek": [],
       "Baidu": [
         {
@@ -1088,12 +1094,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [
-        {
-          "name": "CodeFuse",
-          "url": "https://github.com/codefuse-ai"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1209,6 +1209,7 @@
           "url": "https://cloud.tencent.com.cn/document/product/1729/97765"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-LLM",
@@ -1222,7 +1223,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1333,16 +1333,16 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "DeepSeek": [],
-      "Baidu": [],
-      "Thinking Machines Lab": [],
-      "Xiaomi": [],
       "Ant-Group": [
         {
           "name": "Bailing 2.0",
           "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
         }
       ],
+      "DeepSeek": [],
+      "Baidu": [],
+      "Thinking Machines Lab": [],
+      "Xiaomi": [],
       "Mistral": [
         {
           "name": "Mixtral 8x7B",
@@ -1469,6 +1469,7 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-MoE",
@@ -1478,7 +1479,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1603,6 +1603,7 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Math",
@@ -1612,7 +1613,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [
         {
           "name": "Mistral Large",
@@ -1733,6 +1733,7 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-VL",
@@ -1742,7 +1743,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1866,11 +1866,11 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [
         {
           "name": "Mixtral 8x22B",
@@ -1984,6 +1984,7 @@
       ],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V2",
@@ -1993,7 +1994,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [
         {
           "name": "Codestral",
@@ -2127,11 +2127,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2231,6 +2231,7 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Coder-V2",
@@ -2240,7 +2241,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [
         {
           "name": "Mistral Large 2",
@@ -2338,6 +2338,7 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [
         {
@@ -2347,7 +2348,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2481,16 +2481,16 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "DeepSeek": [],
-      "Baidu": [],
-      "Thinking Machines Lab": [],
-      "Xiaomi": [],
       "Ant-Group": [
         {
           "name": "Zhixiaobao",
           "url": "https://www.businesswire.com/news/home/20240904932587/en/Ant-Group-Launches-AI-Powered-Mobile-App-Zhixiaobao-at-2024-INCLUSIONConference-on-the-Bund"
         }
       ],
+      "DeepSeek": [],
+      "Baidu": [],
+      "Thinking Machines Lab": [],
+      "Xiaomi": [],
       "Mistral": [
         {
           "name": "Pixtral 12B",
@@ -2575,16 +2575,16 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
-      "DeepSeek": [],
-      "Baidu": [],
-      "Thinking Machines Lab": [],
-      "Xiaomi": [],
       "Ant-Group": [
         {
           "name": "CodeFuse-CGM",
           "url": "https://github.com/codefuse-ai"
         }
       ],
+      "DeepSeek": [],
+      "Baidu": [],
+      "Thinking Machines Lab": [],
+      "Xiaomi": [],
       "Mistral": [
         {
           "name": "Ministral 8B",
@@ -2700,11 +2700,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [
         {
           "name": "Mistral Large 2.1",
@@ -2854,6 +2854,7 @@
       ],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3",
@@ -2867,7 +2868,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3005,6 +3005,7 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-R1",
@@ -3014,7 +3015,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [
         {
           "name": "Mistral Small 3",
@@ -3151,6 +3151,7 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "Janus-Pro",
@@ -3160,7 +3161,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3264,6 +3264,16 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-Plus",
+          "url": "https://huggingface.co/inclusionAI"
+        },
+        {
+          "name": "Ling-Lite",
+          "url": "https://huggingface.co/inclusionAI"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3-0324",
@@ -3282,16 +3292,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [
-        {
-          "name": "Ling-Plus",
-          "url": "https://huggingface.co/inclusionAI"
-        },
-        {
-          "name": "Ling-Lite",
-          "url": "https://huggingface.co/inclusionAI"
-        }
-      ],
       "Mistral": [
         {
           "name": "Mistral Small 3.1",
@@ -3448,6 +3448,7 @@
       ],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [
         {
@@ -3461,7 +3462,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3580,6 +3580,16 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-lite-1.5",
+          "url": "https://huggingface.co/inclusionAI/Ling-lite-1.5"
+        },
+        {
+          "name": "Ming-Lite-Omni",
+          "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-R1-0528",
@@ -3596,16 +3606,6 @@
         {
           "name": "MiMo-7B",
           "url": "https://arxiv.org/abs/2505.07608"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "Ling-lite-1.5",
-          "url": "https://huggingface.co/inclusionAI/Ling-lite-1.5"
-        },
-        {
-          "name": "Ming-Lite-Omni",
-          "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
         }
       ],
       "Mistral": [
@@ -3719,16 +3719,16 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
-      "DeepSeek": [],
-      "Baidu": [],
-      "Thinking Machines Lab": [],
-      "Xiaomi": [],
       "Ant-Group": [
         {
           "name": "Ring-lite",
           "url": "https://huggingface.co/inclusionAI/Ring-lite"
         }
       ],
+      "DeepSeek": [],
+      "Baidu": [],
+      "Thinking Machines Lab": [],
+      "Xiaomi": [],
       "Mistral": [
         {
           "name": "Magistral Small 1.0",
@@ -3878,6 +3878,12 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Ming-Lite-Omni-1.5",
+          "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
+        }
+      ],
       "DeepSeek": [],
       "Baidu": [
         {
@@ -3887,12 +3893,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [
-        {
-          "name": "Ming-Lite-Omni-1.5",
-          "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
-        }
-      ],
       "Mistral": [
         {
           "name": "Devstral Medium",
@@ -4040,6 +4040,7 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.1",
@@ -4049,7 +4050,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4164,6 +4164,7 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.1-Terminus",
@@ -4178,7 +4179,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4281,10 +4281,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "DeepSeek": [],
-      "Baidu": [],
-      "Thinking Machines Lab": [],
-      "Xiaomi": [],
       "Ant-Group": [
         {
           "name": "Ling-1T",
@@ -4299,6 +4295,10 @@
           "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-2.0"
         }
       ],
+      "DeepSeek": [],
+      "Baidu": [],
+      "Thinking Machines Lab": [],
+      "Xiaomi": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4431,6 +4431,7 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Math-V2",
@@ -4454,7 +4455,6 @@
           "url": "https://huggingface.co/XiaomiMiMo/MiMo-Embodied-7B"
         }
       ],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4562,6 +4562,7 @@
       ],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.2",
@@ -4576,7 +4577,6 @@
           "url": "https://github.com/XiaomiMiMo/MiMo-V2-Flash"
         }
       ],
-      "Ant-Group": [],
       "Mistral": [
         {
           "name": "Mistral Large 3",
@@ -4727,16 +4727,16 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "DeepSeek": [],
-      "Baidu": [],
-      "Thinking Machines Lab": [],
-      "Xiaomi": [],
       "Ant-Group": [
         {
           "name": "AReaL-SEA",
           "url": "https://huggingface.co/inclusionAI"
         }
       ],
+      "DeepSeek": [],
+      "Baidu": [],
+      "Thinking Machines Lab": [],
+      "Xiaomi": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
@@ -4927,10 +4927,6 @@
         }
       ],
       "Tencent": [],
-      "DeepSeek": [],
-      "Baidu": [],
-      "Thinking Machines Lab": [],
-      "Xiaomi": [],
       "Ant-Group": [
         {
           "name": "Ring-2.5-1T",
@@ -4949,6 +4945,10 @@
           "url": "https://github.com/inclusionAI/LLaDA2.X"
         }
       ],
+      "DeepSeek": [],
+      "Baidu": [],
+      "Thinking Machines Lab": [],
+      "Xiaomi": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -5119,6 +5119,12 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [
+        {
+          "name": "AReaL-tau2",
+          "url": "https://huggingface.co/inclusionAI"
+        }
+      ],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -5134,12 +5140,6 @@
         {
           "name": "MiMo-V2-TTS",
           "url": "https://mimo.xiaomi.com"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "AReaL-tau2",
-          "url": "https://huggingface.co/inclusionAI"
         }
       ],
       "Mistral": [
@@ -5323,6 +5323,16 @@
           "url": "https://huggingface.co/tencent/Hy3-preview"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Ling-2.6-flash",
+          "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-flash"
+        },
+        {
+          "name": "Ling-2.6-1T",
+          "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-1t"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "V4-Pro",
@@ -5343,16 +5353,6 @@
         {
           "name": "MiMo-V2.5-Pro",
           "url": "https://mimo.xiaomi.com/mimo-v2-5-pro/"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "Ling-2.6-flash",
-          "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-flash"
-        },
-        {
-          "name": "Ling-2.6-1T",
-          "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-1t"
         }
       ],
       "Mistral": [],
@@ -5508,6 +5508,12 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [
+        {
+          "name": "Ring-2.6-1T",
+          "url": "https://m.ithome.com/html/948095.htm"
+        }
+      ],
       "DeepSeek": [],
       "Baidu": [
         {
@@ -5522,12 +5528,6 @@
         }
       ],
       "Xiaomi": [],
-      "Ant-Group": [
-        {
-          "name": "Ring-2.6-1T",
-          "url": "https://m.ithome.com/html/948095.htm"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
@@ -5674,11 +5674,11 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -5834,6 +5834,7 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "V4-Flash-0731",
@@ -5852,7 +5853,6 @@
         }
       ],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -6016,6 +6016,16 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-3.0-Flash",
+          "url": "https://huggingface.co/inclusionAI"
+        },
+        {
+          "name": "Ling-3.0-Tiny",
+          "url": "https://huggingface.co/inclusionAI"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "V4-Pro-0813",
@@ -6033,16 +6043,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [
-        {
-          "name": "Ling-3.0-Flash",
-          "url": "https://huggingface.co/inclusionAI"
-        },
-        {
-          "name": "Ling-3.0-Tiny",
-          "url": "https://huggingface.co/inclusionAI"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -6225,6 +6225,16 @@
         }
       ],
       "Tencent": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-3.0-flash-VL",
+          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-vl"
+        },
+        {
+          "name": "Ling-3.0-flash-Fin",
+          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-fin"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash",
@@ -6241,16 +6251,6 @@
         {
           "name": "MiMo-V2.6-Flash",
           "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "Ling-3.0-flash-VL",
-          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-vl"
-        },
-        {
-          "name": "Ling-3.0-flash-Fin",
-          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-fin"
         }
       ],
       "Mistral": [],
@@ -6414,15 +6414,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "DeepSeek": [
-        {
-          "name": "DeepSeek V4.1 Flash 1017",
-          "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
-        }
-      ],
-      "Baidu": [],
-      "Thinking Machines Lab": [],
-      "Xiaomi": [],
       "Ant-Group": [
         {
           "name": "Ling 3.1 Flash",
@@ -6433,6 +6424,15 @@
           "url": "https://artificialanalysis.ai/models/ling-3-1-flash-1019"
         }
       ],
+      "DeepSeek": [
+        {
+          "name": "DeepSeek V4.1 Flash 1017",
+          "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
+        }
+      ],
+      "Baidu": [],
+      "Thinking Machines Lab": [],
+      "Xiaomi": [],
       "Mistral": [
         {
           "name": "Mistral Large 4 Preview",
@@ -6576,6 +6576,12 @@
           "url": "https://artificialanalysis.ai/models/tencent-hy4-flash"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Ling-3.2-air",
+          "url": "https://artificialanalysis.ai/models/ling-3-2-air"
+        }
+      ],
       "DeepSeek": [],
       "Baidu": [
         {
@@ -6598,12 +6604,6 @@
         }
       ],
       "Xiaomi": [],
-      "Ant-Group": [
-        {
-          "name": "Ling-3.2-air",
-          "url": "https://artificialanalysis.ai/models/ling-3-2-air"
-        }
-      ],
       "Mistral": [],
       "Agnes-Sapiens": [
         {
@@ -6688,11 +6688,11 @@
       ],
       "xAI": [],
       "Tencent": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "Ant-Group": [],
       "Mistral": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
