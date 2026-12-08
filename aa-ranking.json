@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T04:22:25.098Z",
+  "fetchedAt": "2026-12-08T08:21:28.700Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "column": "MiniMax",
-      "model": "MiniMax-M4",
+      "model": "MiniMax-M4 (max)",
       "score": 47,
       "estimated": false,
       "aaRank": 12,
@@ -291,5 +291,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-07T04:22:25.182Z"
+  "generatedAt": "2026-12-08T08:21:28.785Z"
 }

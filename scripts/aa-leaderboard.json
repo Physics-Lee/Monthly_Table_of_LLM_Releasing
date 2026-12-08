@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-07T04:22:25.098Z",
-  "lastChangedAt": "2026-12-07T04:22:25.098Z",
+  "fetchedAt": "2026-12-08T08:21:28.700Z",
+  "lastChangedAt": "2026-12-08T08:21:28.700Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -83,7 +83,7 @@
     },
     {
       "rank": 12,
-      "model": "MiniMax-M4",
+      "model": "MiniMax-M4 (max)",
       "vendor": "MiniMax",
       "score": 47,
       "slug": "minimax-m4"
