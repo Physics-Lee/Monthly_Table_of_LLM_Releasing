@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T08:21:28.700Z",
+  "fetchedAt": "2026-12-09T07:45:52.080Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -71,7 +71,7 @@
       "model": "Step 5",
       "score": 40,
       "estimated": false,
-      "aaRank": 17,
+      "aaRank": 18,
       "rank": 9
     },
     {
@@ -79,7 +79,7 @@
       "model": "Amazon Ergo",
       "score": 38,
       "estimated": false,
-      "aaRank": 18,
+      "aaRank": 19,
       "rank": 10
     },
     {
@@ -143,8 +143,16 @@
       "model": "Mistral Large 4 (high)",
       "score": 26,
       "estimated": false,
-      "aaRank": 35,
+      "aaRank": 34,
       "rank": 18
+    },
+    {
+      "column": "Upstage",
+      "model": "Solar Mini 4.5",
+      "score": 24,
+      "estimated": false,
+      "aaRank": 37,
+      "rank": 19
     },
     {
       "column": "Agnes-Sapiens",
@@ -160,7 +168,7 @@
       "score": 23,
       "estimated": false,
       "aaRank": 41,
-      "rank": 20
+      "rank": 21
     },
     {
       "column": "Boss-Nanbeige",
@@ -168,7 +176,7 @@
       "score": 20,
       "estimated": false,
       "aaRank": 43,
-      "rank": 21
+      "rank": 22
     },
     {
       "column": "China-Mobile",
@@ -176,7 +184,7 @@
       "score": 19,
       "estimated": false,
       "aaRank": 45,
-      "rank": 22
+      "rank": 23
     },
     {
       "column": "MBZUAI",
@@ -184,7 +192,7 @@
       "score": 18,
       "estimated": false,
       "aaRank": 46,
-      "rank": 23
+      "rank": 24
     },
     {
       "column": "Reflection",
@@ -192,15 +200,7 @@
       "score": 18,
       "estimated": false,
       "aaRank": 47,
-      "rank": 23
-    },
-    {
-      "column": "Upstage",
-      "model": "Solar Pro 4",
-      "score": 14,
-      "estimated": false,
-      "aaRank": 48,
-      "rank": 25
+      "rank": 24
     },
     {
       "column": "Apodex-MiroMind",
@@ -208,7 +208,7 @@
       "score": 14,
       "estimated": false,
       "aaRank": 51,
-      "rank": 25
+      "rank": 26
     },
     {
       "column": "NVIDIA",
@@ -216,7 +216,7 @@
       "score": 14,
       "estimated": false,
       "aaRank": 52,
-      "rank": 25
+      "rank": 26
     },
     {
       "column": "ModelBest-OpenBMB",
@@ -291,5 +291,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-08T08:21:28.785Z"
+  "generatedAt": "2026-12-09T07:45:52.128Z"
 }

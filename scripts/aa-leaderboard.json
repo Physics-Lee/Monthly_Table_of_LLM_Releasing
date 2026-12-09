@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T08:21:28.700Z",
-  "lastChangedAt": "2026-12-08T08:21:28.700Z",
+  "fetchedAt": "2026-12-09T07:45:52.080Z",
+  "lastChangedAt": "2026-12-09T07:45:52.080Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -118,31 +118,31 @@
     },
     {
       "rank": 17,
+      "model": "Muse Ember 1.1 (max)",
+      "vendor": "Meta",
+      "score": 41,
+      "slug": "muse-ember-1-1"
+    },
+    {
+      "rank": 18,
       "model": "Step 5",
       "vendor": "StepFun",
       "score": 40,
       "slug": "step-5"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "model": "Amazon Ergo",
       "vendor": "Amazon",
       "score": 38,
       "slug": "amazon-ergo"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model": "Claude Haiku 5.5 (max)",
       "vendor": "Anthropic",
       "score": 37,
       "slug": "claude-haiku-5-5"
-    },
-    {
-      "rank": 20,
-      "model": "Muse Ember (max)",
-      "vendor": "Meta",
-      "score": 36,
-      "slug": "muse-ember"
     },
     {
       "rank": 21,
@@ -195,73 +195,73 @@
     },
     {
       "rank": 28,
-      "model": "Ling 3.1 Flash 1019",
-      "vendor": "InclusionAI",
-      "score": 30,
-      "slug": "ling-3-1-flash"
-    },
-    {
-      "rank": 29,
       "model": "MiniMax-M3.1-Flash",
       "vendor": "MiniMax",
       "score": 29,
       "slug": "minimax-m3-1-flash"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "model": "Qwen3.8-Flash-Next",
       "vendor": "Alibaba",
       "score": 28,
       "slug": "qwen3-8-flash-next"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "model": "JoyAI-VL-Preview",
       "vendor": "Joy Future Academy",
       "score": 28,
       "slug": "joyai-vl"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "model": "GPT-6 Luna (max)",
       "vendor": "OpenAI",
       "score": 28,
       "slug": "gpt-6-luna"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "model": "GLM-5.3-Flash (max)",
       "vendor": "Z AI",
       "score": 28,
       "slug": "glm-5-3-flash"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "model": "MiMo-V2.6-Flash",
       "vendor": "Xiaomi",
       "score": 27,
       "slug": "mimo-v2-6-flash"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "model": "Mistral Large 4 (high)",
       "vendor": "Mistral",
       "score": 26,
       "slug": "mistral-large-4"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "model": "Muse Spark Open (xhigh)",
       "vendor": "Meta",
       "score": 25,
       "slug": "muse-spark-open"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "model": "Qwen4 35B A3B (xhigh)",
       "vendor": "Alibaba",
       "score": 25,
       "slug": "qwen4-35b-a3b"
+    },
+    {
+      "rank": 37,
+      "model": "Solar Mini 4.5",
+      "vendor": "Upstage",
+      "score": 24,
+      "slug": "solar-mini-4-5"
     },
     {
       "rank": 38,
