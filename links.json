@@ -728,10 +728,12 @@
   "Inkling 2 Small": "https://artificialanalysis.ai/models/inkling-2-small",
   "Inkling 2 Mini": "https://artificialanalysis.ai/models/inkling-2-mini",
   "Agnes 2.5 Pro Theta": "https://artificialanalysis.ai/models/agnes-2-5-pro-theta",
+  "Muse Ember 1.1": "https://artificialanalysis.ai/models/muse-ember-1-1",
   "MiniMax-M4": "https://artificialanalysis.ai/models/minimax-m4",
   "Qwen4 35B A3B": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
   "GLM-5.4": "https://artificialanalysis.ai/models/glm-5-4",
   "Amazon Ergo": "https://artificialanalysis.ai/models/amazon-ergo",
   "Ling 3.2 Flash": "https://artificialanalysis.ai/models/ling-3-2-flash",
+  "Solar Mini 4.5": "https://artificialanalysis.ai/models/solar-mini-4-5",
   "MiniCPM5-15B-A2.5B": "https://artificialanalysis.ai/models/minicpm5-15b-a2-5b"
 }

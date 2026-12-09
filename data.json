@@ -6659,7 +6659,12 @@
       "Anthropic": [],
       "OpenAI": [],
       "Google": [],
-      "Meta": [],
+      "Meta": [
+        {
+          "name": "Muse Ember 1.1",
+          "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
+        }
+      ],
       "MiniMax": [
         {
           "name": "MiniMax-M4",
@@ -6699,7 +6704,12 @@
       "Thinking Machines Lab": [],
       "Xiaomi": [],
       "Mistral": [],
-      "Upstage": [],
+      "Upstage": [
+        {
+          "name": "Solar Mini 4.5",
+          "url": "https://artificialanalysis.ai/models/solar-mini-4-5"
+        }
+      ],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
