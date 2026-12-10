@@ -6712,7 +6712,12 @@
       ],
       "Agnes-Sapiens": [],
       "Multiverse": [],
-      "Boss-Nanbeige": [],
+      "Boss-Nanbeige": [
+        {
+          "name": "Nanbeige4.3-3B",
+          "url": "https://artificialanalysis.ai/models/nanbeige4-3-3b"
+        }
+      ],
       "China-Mobile": [],
       "MBZUAI": [],
       "Reflection": [],
