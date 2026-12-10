@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T07:45:52.080Z",
+  "fetchedAt": "2026-12-10T11:22:07.243Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -207,7 +207,7 @@
       "model": "Apodex 1.1",
       "score": 14,
       "estimated": false,
-      "aaRank": 51,
+      "aaRank": 52,
       "rank": 26
     },
     {
@@ -215,7 +215,7 @@
       "model": "Nemotron 3.5 Super VL",
       "score": 14,
       "estimated": false,
-      "aaRank": 52,
+      "aaRank": 53,
       "rank": 26
     },
     {
@@ -223,7 +223,7 @@
       "model": "MiniCPM5-15B-A2.5B",
       "score": 11,
       "estimated": false,
-      "aaRank": 56,
+      "aaRank": 57,
       "rank": 28
     },
     {
@@ -231,7 +231,7 @@
       "model": "A.X-K2",
       "score": 9,
       "estimated": false,
-      "aaRank": 59,
+      "aaRank": 60,
       "rank": 29
     },
     {
@@ -239,7 +239,7 @@
       "model": "K-EXAONE 2.0",
       "score": 8,
       "estimated": false,
-      "aaRank": 61,
+      "aaRank": 62,
       "rank": 30
     },
     {
@@ -247,7 +247,7 @@
       "model": "Command A+",
       "score": 6,
       "estimated": false,
-      "aaRank": 63,
+      "aaRank": 64,
       "rank": 31
     },
     {
@@ -255,7 +255,7 @@
       "model": "LFM3-1.7B",
       "score": 6,
       "estimated": false,
-      "aaRank": 64,
+      "aaRank": 65,
       "rank": 31
     }
   ],
@@ -291,5 +291,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-09T07:45:52.128Z"
+  "generatedAt": "2026-12-10T11:22:07.326Z"
 }
