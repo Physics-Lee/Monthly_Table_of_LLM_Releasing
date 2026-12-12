@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T12:09:08.251Z",
+  "fetchedAt": "2026-12-12T12:22:15.226Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -12,8 +12,8 @@
     },
     {
       "column": "OpenAI",
-      "model": "GPT-6.2 Astra (max)",
-      "score": 62,
+      "model": "GPT-6.3 Astra (max)",
+      "score": 64,
       "estimated": false,
       "aaRank": 2,
       "rank": 2
@@ -24,7 +24,7 @@
       "score": 62,
       "estimated": false,
       "aaRank": 3,
-      "rank": 2
+      "rank": 3
     },
     {
       "column": "Meta",
@@ -115,11 +115,19 @@
       "rank": 14
     },
     {
+      "column": "Reflection",
+      "model": "Beam 2.0 (Pre-RL Checkpoint)",
+      "score": 31,
+      "estimated": false,
+      "aaRank": 25,
+      "rank": 15
+    },
+    {
       "column": "Baidu",
       "model": "ERNIE 5.5 Flash Preview",
       "score": 31,
       "estimated": false,
-      "aaRank": 25,
+      "aaRank": 26,
       "rank": 15
     },
     {
@@ -127,7 +135,7 @@
       "model": "Inkling 2 Small",
       "score": 31,
       "estimated": false,
-      "aaRank": 26,
+      "aaRank": 27,
       "rank": 15
     },
     {
@@ -135,79 +143,71 @@
       "model": "MiMo-V2.6-Pro",
       "score": 30,
       "estimated": false,
-      "aaRank": 27,
-      "rank": 17
+      "aaRank": 29,
+      "rank": 18
     },
     {
       "column": "Mistral",
       "model": "Mistral Large 4 (high)",
       "score": 26,
       "estimated": false,
-      "aaRank": 34,
-      "rank": 18
+      "aaRank": 36,
+      "rank": 19
     },
     {
       "column": "Upstage",
       "model": "Solar Mini 4.5",
       "score": 24,
       "estimated": false,
-      "aaRank": 37,
-      "rank": 19
+      "aaRank": 39,
+      "rank": 20
     },
     {
       "column": "Agnes-Sapiens",
       "model": "Agnes 2.5 Pro Theta",
       "score": 24,
       "estimated": false,
-      "aaRank": 39,
-      "rank": 19
+      "aaRank": 41,
+      "rank": 20
     },
     {
       "column": "Multiverse",
       "model": "Quasar 1.2 358B (max, based on glm-5.3)",
       "score": 23,
       "estimated": false,
-      "aaRank": 41,
-      "rank": 21
+      "aaRank": 43,
+      "rank": 22
     },
     {
       "column": "Boss-Nanbeige",
       "model": "Nanbeige4.3-33B",
       "score": 20,
       "estimated": false,
-      "aaRank": 43,
-      "rank": 22
+      "aaRank": 45,
+      "rank": 23
     },
     {
       "column": "China-Mobile",
       "model": "JT-4.1 Flash 236B A21B",
       "score": 19,
       "estimated": false,
-      "aaRank": 45,
-      "rank": 23
+      "aaRank": 47,
+      "rank": 24
     },
     {
       "column": "MBZUAI",
       "model": "K2 Horizon 375B A23B",
       "score": 18,
       "estimated": false,
-      "aaRank": 46,
-      "rank": 24
-    },
-    {
-      "column": "Reflection",
-      "model": "Beam 1.0",
-      "score": 18,
-      "estimated": false,
-      "aaRank": 47,
-      "rank": 24
+      "aaRank": 48,
+      "rank": 25
     },
     {
       "column": "Apodex-MiroMind",
       "model": "Apodex 1.1",
       "score": 14,
       "estimated": false,
-      "aaRank": 52,
+      "aaRank": 54,
       "rank": 26
     },
     {
@@ -215,7 +215,7 @@
       "model": "Nemotron 3.5 Super VL",
       "score": 14,
       "estimated": false,
-      "aaRank": 53,
+      "aaRank": 55,
       "rank": 26
     },
     {
@@ -223,7 +223,7 @@
       "model": "MiniCPM5-15B-A2.5B",
       "score": 11,
       "estimated": false,
-      "aaRank": 57,
+      "aaRank": 59,
       "rank": 28
     },
     {
@@ -231,7 +231,7 @@
       "model": "A.X-K2",
       "score": 9,
       "estimated": false,
-      "aaRank": 60,
+      "aaRank": 62,
       "rank": 29
     },
     {
@@ -239,7 +239,7 @@
       "model": "K-EXAONE 2.0",
       "score": 8,
       "estimated": false,
-      "aaRank": 62,
+      "aaRank": 64,
       "rank": 30
     },
     {
@@ -247,7 +247,7 @@
       "model": "Command A+",
       "score": 6,
       "estimated": false,
-      "aaRank": 64,
+      "aaRank": 66,
       "rank": 31
     },
     {
@@ -255,11 +255,17 @@
       "model": "LFM3-1.7B",
       "score": 6,
       "estimated": false,
-      "aaRank": 65,
+      "aaRank": 67,
       "rank": 31
     }
   ],
   "missingVendors": [
+    {
+      "vendor": "MOSS AI",
+      "model": "Nex N3-Flash-Preview (max)",
+      "score": 30,
+      "estimated": false
+    },
     {
       "vendor": "Joy Future Academy",
       "model": "JoyAI-VL-Preview",
@@ -291,5 +297,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-11T12:09:08.355Z"
+  "generatedAt": "2026-12-12T12:22:15.315Z"
 }
