@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T12:22:15.226Z",
-  "lastChangedAt": "2026-12-12T12:22:15.226Z",
+  "fetchedAt": "2026-12-13T10:05:40.927Z",
+  "lastChangedAt": "2026-12-13T10:05:40.927Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -196,7 +196,7 @@
     {
       "rank": 28,
       "model": "Nex N3-Flash-Preview (max)",
-      "vendor": "MOSS AI",
+      "vendor": "Shanghai Innovation Institute",
       "score": 30,
       "slug": "nex-n3-flash-preview"
     },
