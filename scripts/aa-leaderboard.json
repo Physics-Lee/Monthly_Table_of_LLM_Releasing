@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-14T10:53:16.095Z",
-  "lastChangedAt": "2026-12-13T10:05:40.927Z",
+  "fetchedAt": "2026-12-15T16:53:17.325Z",
+  "lastChangedAt": "2026-12-15T16:53:17.325Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -524,27 +524,34 @@
     },
     {
       "rank": 75,
+      "model": "Gemma 4 12B (reasoning)",
+      "vendor": "Google",
+      "score": 3,
+      "slug": "gemma-4-12b"
+    },
+    {
+      "rank": 76,
       "model": "North Mini Code",
       "vendor": "Cohere",
       "score": 3,
       "slug": "north-mini-code"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "model": "K2 Horizon 0.9B",
       "vendor": "Institute of Foundation Models",
       "score": 3,
       "slug": "k2-horizon-0-9b"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "model": "NVIDIA Nemotron 3 Nano 4B",
       "vendor": "NVIDIA",
       "score": 2,
       "slug": "nvidia-nemotron-3-nano-4b"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "model": "LFM3-VL-2B",
       "vendor": "Liquid AI",
       "score": 2,

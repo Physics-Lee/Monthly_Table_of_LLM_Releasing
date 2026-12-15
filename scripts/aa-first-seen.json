@@ -196,6 +196,7 @@
   "Gemma 4 12B": "baseline",
   "Gemma 4 12B (Non-reasoning)": "baseline",
   "Gemma 4 12B (non-reasoning)": "2026-10-01",
+  "Gemma 4 12B (reasoning)": "2026-12-15",
   "Gemma 4 26B A4B": "baseline",
   "Gemma 4 26B A4B (Non-reasoning)": "baseline",
   "Gemma 4 26B A4B (non-reasoning)": "2026-10-01",
