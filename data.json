@@ -6689,7 +6689,12 @@
           "url": "https://artificialanalysis.ai/models/glm-5-4"
         }
       ],
-      "DeepSeek": [],
+      "DeepSeek": [
+        {
+          "name": "DeepSeek V4.1 Flash 1214",
+          "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+        }
+      ],
       "StepFun": [],
       "Amazon": [
         {

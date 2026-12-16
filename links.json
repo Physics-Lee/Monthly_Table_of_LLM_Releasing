@@ -733,6 +733,7 @@
   "MiniMax-M4": "https://artificialanalysis.ai/models/minimax-m4",
   "Qwen4 35B A3B": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
   "GLM-5.4": "https://artificialanalysis.ai/models/glm-5-4",
+  "DeepSeek V4.1 Flash 1214": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
   "Amazon Ergo": "https://artificialanalysis.ai/models/amazon-ergo",
   "Ling 3.2 Flash": "https://artificialanalysis.ai/models/ling-3-2-flash",
   "Beam 2.0 (Pre-RL Checkpoint)": "https://artificialanalysis.ai/models/reflection-beam-2-0-pre-rl-checkpoint",
