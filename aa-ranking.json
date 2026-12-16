@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T16:53:17.325Z",
+  "fetchedAt": "2026-12-16T10:14:08.158Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -67,49 +67,49 @@
       "rank": 8
     },
     {
+      "column": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash 1214 (max)",
+      "score": 41,
+      "estimated": false,
+      "aaRank": 18,
+      "rank": 9
+    },
+    {
       "column": "StepFun",
       "model": "Step 5",
       "score": 40,
       "estimated": false,
-      "aaRank": 18,
-      "rank": 9
+      "aaRank": 19,
+      "rank": 10
     },
     {
       "column": "Amazon",
       "model": "Amazon Ergo",
       "score": 38,
       "estimated": false,
-      "aaRank": 19,
-      "rank": 10
+      "aaRank": 20,
+      "rank": 11
     },
     {
       "column": "xAI",
       "model": "Grok 4.7 (xhigh)",
       "score": 35,
       "estimated": false,
-      "aaRank": 21,
-      "rank": 11
+      "aaRank": 22,
+      "rank": 12
     },
     {
       "column": "Tencent",
       "model": "Tencent Hy4",
       "score": 35,
       "estimated": false,
-      "aaRank": 22,
-      "rank": 11
+      "aaRank": 23,
+      "rank": 12
     },
     {
       "column": "Ant-Group",
       "model": "Ling 3.2 Flash",
       "score": 33,
-      "estimated": false,
-      "aaRank": 23,
-      "rank": 13
-    },
-    {
-      "column": "DeepSeek",
-      "model": "DeepSeek V4.1 Flash 1017 (max)",
-      "score": 32,
       "estimated": false,
       "aaRank": 24,
       "rank": 14
@@ -297,5 +297,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-15T16:53:17.412Z"
+  "generatedAt": "2026-12-16T10:14:08.261Z"
 }

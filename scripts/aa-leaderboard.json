@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-15T16:53:17.325Z",
-  "lastChangedAt": "2026-12-15T16:53:17.325Z",
+  "fetchedAt": "2026-12-16T10:14:08.158Z",
+  "lastChangedAt": "2026-12-16T10:14:08.158Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -125,52 +125,52 @@
     },
     {
       "rank": 18,
+      "model": "DeepSeek V4.1 Flash 1214 (max)",
+      "vendor": "DeepSeek",
+      "score": 41,
+      "slug": "deepseek-v4-1-flash"
+    },
+    {
+      "rank": 19,
       "model": "Step 5",
       "vendor": "StepFun",
       "score": 40,
       "slug": "step-5"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model": "Amazon Ergo",
       "vendor": "Amazon",
       "score": 38,
       "slug": "amazon-ergo"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "model": "Claude Haiku 5.5 (max)",
       "vendor": "Anthropic",
       "score": 37,
       "slug": "claude-haiku-5-5"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "model": "Grok 4.7 (xhigh)",
       "vendor": "SpaceXAI",
       "score": 35,
       "slug": "grok-4-7"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "model": "Tencent Hy4",
       "vendor": "Tencent",
       "score": 35,
       "slug": "tencent-hy4"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "model": "Ling 3.2 Flash",
       "vendor": "InclusionAI",
       "score": 33,
       "slug": "ling-3-2-flash"
-    },
-    {
-      "rank": 24,
-      "model": "DeepSeek V4.1 Flash 1017 (max)",
-      "vendor": "DeepSeek",
-      "score": 32,
-      "slug": "deepseek-v4-1-flash-1017"
     },
     {
       "rank": 25,
