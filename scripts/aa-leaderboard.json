@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T10:14:08.158Z",
-  "lastChangedAt": "2026-12-16T10:14:08.158Z",
+  "fetchedAt": "2026-12-17T03:21:49.249Z",
+  "lastChangedAt": "2026-12-17T03:21:49.249Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -112,7 +112,7 @@
     {
       "rank": 16,
       "model": "GLM-5.4 (max)",
-      "vendor": "Z AI",
+      "vendor": "Z.ai",
       "score": 42,
       "slug": "glm-5-4"
     },
@@ -238,7 +238,7 @@
     {
       "rank": 34,
       "model": "GLM-5.3-Flash (max)",
-      "vendor": "Z AI",
+      "vendor": "Z.ai",
       "score": 28,
       "slug": "glm-5-3-flash"
     },

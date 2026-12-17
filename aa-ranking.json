@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T10:14:08.158Z",
+  "fetchedAt": "2026-12-17T03:21:49.249Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -59,20 +59,12 @@
       "rank": 7
     },
     {
-      "column": "GLM-Z.ai",
-      "model": "GLM-5.4 (max)",
-      "score": 42,
-      "estimated": false,
-      "aaRank": 16,
-      "rank": 8
-    },
-    {
       "column": "DeepSeek",
       "model": "DeepSeek V4.1 Flash 1214 (max)",
       "score": 41,
       "estimated": false,
       "aaRank": 18,
-      "rank": 9
+      "rank": 8
     },
     {
       "column": "StepFun",
@@ -80,7 +72,7 @@
       "score": 40,
       "estimated": false,
       "aaRank": 19,
-      "rank": 10
+      "rank": 9
     },
     {
       "column": "Amazon",
@@ -88,7 +80,7 @@
       "score": 38,
       "estimated": false,
       "aaRank": 20,
-      "rank": 11
+      "rank": 10
     },
     {
       "column": "xAI",
@@ -96,7 +88,7 @@
       "score": 35,
       "estimated": false,
       "aaRank": 22,
-      "rank": 12
+      "rank": 11
     },
     {
       "column": "Tencent",
@@ -104,7 +96,7 @@
       "score": 35,
       "estimated": false,
       "aaRank": 23,
-      "rank": 12
+      "rank": 11
     },
     {
       "column": "Ant-Group",
@@ -112,7 +104,7 @@
       "score": 33,
       "estimated": false,
       "aaRank": 24,
-      "rank": 14
+      "rank": 13
     },
     {
       "column": "Reflection",
@@ -120,7 +112,7 @@
       "score": 31,
       "estimated": false,
       "aaRank": 25,
-      "rank": 15
+      "rank": 14
     },
     {
       "column": "Baidu",
@@ -128,7 +120,7 @@
       "score": 31,
       "estimated": false,
       "aaRank": 26,
-      "rank": 15
+      "rank": 14
     },
     {
       "column": "Thinking Machines Lab",
@@ -136,7 +128,7 @@
       "score": 31,
       "estimated": false,
       "aaRank": 27,
-      "rank": 15
+      "rank": 14
     },
     {
       "column": "Xiaomi",
@@ -144,7 +136,7 @@
       "score": 30,
       "estimated": false,
       "aaRank": 29,
-      "rank": 18
+      "rank": 17
     },
     {
       "column": "Mistral",
@@ -152,7 +144,7 @@
       "score": 26,
       "estimated": false,
       "aaRank": 36,
-      "rank": 19
+      "rank": 18
     },
     {
       "column": "Upstage",
@@ -160,7 +152,7 @@
       "score": 24,
       "estimated": false,
       "aaRank": 39,
-      "rank": 20
+      "rank": 19
     },
     {
       "column": "Agnes-Sapiens",
@@ -168,7 +160,7 @@
       "score": 24,
       "estimated": false,
       "aaRank": 41,
-      "rank": 20
+      "rank": 19
     },
     {
       "column": "Multiverse",
@@ -176,7 +168,7 @@
       "score": 23,
       "estimated": false,
       "aaRank": 43,
-      "rank": 22
+      "rank": 21
     },
     {
       "column": "Boss-Nanbeige",
@@ -184,7 +176,7 @@
       "score": 20,
       "estimated": false,
       "aaRank": 45,
-      "rank": 23
+      "rank": 22
     },
     {
       "column": "China-Mobile",
@@ -192,7 +184,7 @@
       "score": 19,
       "estimated": false,
       "aaRank": 47,
-      "rank": 24
+      "rank": 23
     },
     {
       "column": "MBZUAI",
@@ -200,7 +192,7 @@
       "score": 18,
       "estimated": false,
       "aaRank": 48,
-      "rank": 25
+      "rank": 24
     },
     {
       "column": "Apodex-MiroMind",
@@ -208,7 +200,7 @@
       "score": 14,
       "estimated": false,
       "aaRank": 54,
-      "rank": 26
+      "rank": 25
     },
     {
       "column": "NVIDIA",
@@ -216,7 +208,7 @@
       "score": 14,
       "estimated": false,
       "aaRank": 55,
-      "rank": 26
+      "rank": 25
     },
     {
       "column": "ModelBest-OpenBMB",
@@ -224,7 +216,7 @@
       "score": 11,
       "estimated": false,
       "aaRank": 59,
-      "rank": 28
+      "rank": 27
     },
     {
       "column": "SK-Telecom",
@@ -232,7 +224,7 @@
       "score": 9,
       "estimated": false,
       "aaRank": 62,
-      "rank": 29
+      "rank": 28
     },
     {
       "column": "EXAONE-LG",
@@ -240,7 +232,7 @@
       "score": 8,
       "estimated": false,
       "aaRank": 64,
-      "rank": 30
+      "rank": 29
     },
     {
       "column": "Cohere",
@@ -248,7 +240,7 @@
       "score": 6,
       "estimated": false,
       "aaRank": 66,
-      "rank": 31
+      "rank": 30
     },
     {
       "column": "Liquid AI",
@@ -256,10 +248,16 @@
       "score": 6,
       "estimated": false,
       "aaRank": 67,
-      "rank": 31
+      "rank": 30
     }
   ],
   "missingVendors": [
+    {
+      "vendor": "Z.ai",
+      "model": "GLM-5.4 (max)",
+      "score": 42,
+      "estimated": false
+    },
     {
       "vendor": "Shanghai Innovation Institute",
       "model": "Nex N3-Flash-Preview (max)",
@@ -297,5 +295,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-16T10:14:08.261Z"
+  "generatedAt": "2026-12-17T03:21:49.385Z"
 }
