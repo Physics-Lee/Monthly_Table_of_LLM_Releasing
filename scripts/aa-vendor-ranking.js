@@ -45,7 +45,7 @@ const VENDOR_TO_COLUMN = {
   'LG AI Research': 'EXAONE-LG',
   'Sapiens AI': 'Agnes-Sapiens',
   'Institute of Foundation Models': 'MBZUAI',
-  'Nex AGI': 'Nex-AGI',
+  'Shanghai Innovation Institute': 'Nex-AGI',
   'Multiverse Computing': 'Multiverse',
   'Upstage': 'Upstage',
   'China Mobile': 'China-Mobile',
@@ -56,7 +56,9 @@ const VENDOR_TO_COLUMN = {
   'Nous Research': 'Nous',
   'Inception': 'Inception',
   'Swiss AI Initiative': 'Swiss-AI-Initiative',
-  'Reflection': 'Reflection'
+  'Reflection': 'Reflection',
+  'Joy Future Academy': 'JoyAI-JD',
+  'Korea Telecom': 'Korea-Telecom'
 };
 
 // Columns that never appear on the text-model Intelligence Index leaderboard

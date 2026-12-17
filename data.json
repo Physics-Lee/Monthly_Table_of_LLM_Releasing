@@ -18,6 +18,7 @@
     "Baidu",
     "Thinking Machines Lab",
     "Xiaomi",
+    "JoyAI-JD",
     "Upstage",
     "Reflection",
     "NVIDIA",
@@ -29,6 +30,7 @@
     "MBZUAI",
     "Apodex-MiroMind",
     "ModelBest-OpenBMB",
+    "Korea-Telecom",
     "SK-Telecom",
     "EXAONE-LG",
     "Liquid AI",
@@ -88,6 +90,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -99,6 +102,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -166,6 +170,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -177,6 +182,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -235,6 +241,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -246,6 +253,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -309,6 +317,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -320,6 +329,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -411,6 +421,7 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -422,6 +433,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -510,6 +522,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -521,6 +534,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -589,6 +603,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -600,6 +615,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -668,6 +684,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -679,6 +696,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -711,7 +729,7 @@
       "Vidu": [],
       "Shanghai-AI-Lab": [
         {
-          "name": "InternLM-7B（书生·浦语）",
+          "name": "InternLM-7B",
           "url": "https://github.com/InternLM/InternLM"
         }
       ],
@@ -785,6 +803,12 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [
+        {
+          "name": "Yanxi LLM",
+          "url": "https://www.thepaper.cn/newsDetail_forward_23838122"
+        }
+      ],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -796,6 +820,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -892,6 +917,7 @@
           "url": "https://github.com/XiaoMi/MiLM-6B"
         }
       ],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -903,6 +929,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -996,6 +1023,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1007,6 +1035,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -1095,6 +1124,7 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1106,6 +1136,12 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [
+        {
+          "name": "Mi:dm",
+          "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202310310015"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -1224,6 +1260,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1244,6 +1281,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -1353,6 +1391,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar 10.7B",
@@ -1369,6 +1408,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -1396,7 +1436,7 @@
       "Vidu": [],
       "Shanghai-AI-Lab": [
         {
-          "name": "InternVL-14B（书生·万象）",
+          "name": "InternVL-14B",
           "url": "https://github.com/OpenGVLab/InternVL"
         }
       ],
@@ -1480,6 +1520,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1491,6 +1532,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -1623,6 +1665,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -1649,6 +1692,7 @@
           "url": "https://github.com/OpenBMB/MiniCPM"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -1744,6 +1788,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1760,6 +1805,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -1877,6 +1923,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1893,6 +1940,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -2000,6 +2048,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -2021,6 +2070,7 @@
           "url": "https://github.com/OpenBMB/MiniCPM"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -2133,6 +2183,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -2149,6 +2200,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -2251,6 +2303,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -2262,6 +2315,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -2349,6 +2403,7 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -2365,6 +2420,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -2497,6 +2553,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -2508,6 +2565,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -2591,6 +2649,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -2607,6 +2666,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [
@@ -2715,6 +2775,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Pro",
@@ -2731,6 +2792,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -2869,6 +2931,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -2885,6 +2948,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -3025,6 +3089,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -3046,6 +3111,7 @@
           "url": "https://github.com/OpenBMB/MiniCPM-o"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -3162,6 +3228,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -3173,6 +3240,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -3298,6 +3366,7 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -3318,6 +3387,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -3463,6 +3533,7 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -3474,6 +3545,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -3618,6 +3690,7 @@
           "url": "https://arxiv.org/abs/2505.07608"
         }
       ],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -3629,6 +3702,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -3743,6 +3817,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -3759,6 +3834,7 @@
           "url": "https://github.com/openbmb/minicpm"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -3903,6 +3979,7 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Pro 2",
@@ -3922,13 +3999,19 @@
       "Boss-Nanbeige": [],
       "China-Mobile": [
         {
-          "name": "九天基础大模型 3.0",
+          "name": "JT Foundation Model 3.0",
           "url": "https://www.10086.cn/aboutus/news/groupnews/index_detail_53246.html"
         }
       ],
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [
+        {
+          "name": "Mi:dm 2.0",
+          "url": "https://huggingface.co/K-intelligence/Midm-2.0-Base-Instruct"
+        }
+      ],
       "SK-Telecom": [
         {
           "name": "A.X 4.0",
@@ -4051,6 +4134,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -4067,6 +4151,7 @@
         }
       ],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -4180,6 +4265,7 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -4191,6 +4277,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -4300,6 +4387,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -4321,6 +4409,7 @@
           "url": "https://huggingface.co/openbmb/MiniCPM-V-4_5"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -4456,6 +4545,7 @@
           "url": "https://huggingface.co/XiaomiMiMo/MiMo-Embodied-7B"
         }
       ],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -4472,6 +4562,7 @@
         }
       ],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -4587,6 +4678,7 @@
           "url": "https://github.com/XiaomiMiMo/MiMo-V2-Flash"
         }
       ],
+      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Open 100B",
@@ -4618,6 +4710,12 @@
       ],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [
+        {
+          "name": "Mi:dm K 2.5 Pro",
+          "url": "https://artificialanalysis.ai/models/mi-dm-k-2-5-pro-dec28"
+        }
+      ],
       "SK-Telecom": [
         {
           "name": "A.X K1",
@@ -4738,6 +4836,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -4773,6 +4872,7 @@
           "url": "https://github.com/OpenBMB/AgentCPM-Explore"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [
@@ -4950,6 +5050,12 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [
+        {
+          "name": "JoyAI-LLM-Flash",
+          "url": "https://huggingface.co/jdopensource/JoyAI-LLM-Flash"
+        }
+      ],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -4966,6 +5072,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [
@@ -5148,6 +5255,7 @@
           "url": "https://mimo.xiaomi.com"
         }
       ],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -5169,6 +5277,7 @@
         }
       ],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [
@@ -5356,6 +5465,12 @@
           "url": "https://mimo.xiaomi.com/mimo-v2-5-pro/"
         }
       ],
+      "JoyAI-JD": [
+        {
+          "name": "JoyAI-Image-Edit",
+          "url": "https://huggingface.co/jdopensource/JoyAI-Image-Edit"
+        }
+      ],
       "Upstage": [
         {
           "name": "Solar Pro 3",
@@ -5370,7 +5485,7 @@
       "Boss-Nanbeige": [],
       "China-Mobile": [
         {
-          "name": "九天 JT4.0",
+          "name": "JT4.0",
           "url": "https://finance.sina.com.cn/tech/roll/2026-04-29/doc-inhwefve6705653.shtml"
         }
       ],
@@ -5382,6 +5497,7 @@
           "url": "https://github.com/OpenBMB/VoxCPM"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [
         {
@@ -5529,6 +5645,7 @@
         }
       ],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -5550,6 +5667,7 @@
           "url": "https://huggingface.co/openbmb/MiniCPM-V-4_6-1.3B"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [
@@ -5680,6 +5798,16 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [
+        {
+          "name": "JoyAI-Echo",
+          "url": "https://huggingface.co/jdopensource/JoyAI-Echo"
+        },
+        {
+          "name": "JoyAI-VL-Interaction",
+          "url": "https://github.com/jd-opensource/JoyAI-VL-Interaction"
+        }
+      ],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -5715,6 +5843,7 @@
         }
       ],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -5854,6 +5983,7 @@
         }
       ],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -5872,13 +6002,14 @@
       "Boss-Nanbeige": [],
       "China-Mobile": [
         {
-          "name": "九天 JT4.1",
+          "name": "JT4.1",
           "url": "https://m.c114.com.cn/w16-1314195.html"
         }
       ],
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [
         {
           "name": "A.X-K2",
@@ -6044,6 +6175,12 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [
+        {
+          "name": "JoyAI-Video-Edit",
+          "url": "https://huggingface.co/jdopensource/JoyAI-Video-Edit"
+        }
+      ],
       "Upstage": [
         {
           "name": "Solar Open2 250B",
@@ -6079,6 +6216,7 @@
         }
       ],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [
@@ -6254,6 +6392,7 @@
           "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash"
         }
       ],
+      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Mini 4",
@@ -6306,6 +6445,7 @@
           "url": "https://artificialanalysis.ai/models/minicpm5-2b"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -6443,6 +6583,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [
         {
@@ -6473,6 +6614,7 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [
@@ -6605,6 +6747,12 @@
         }
       ],
       "Xiaomi": [],
+      "JoyAI-JD": [
+        {
+          "name": "JoyAI-VL-Preview",
+          "url": "https://artificialanalysis.ai/models/joyai-vl"
+        }
+      ],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -6621,6 +6769,12 @@
       "MBZUAI": [],
       "Apodex-MiroMind": [],
       "ModelBest-OpenBMB": [],
+      "Korea-Telecom": [
+        {
+          "name": "Mi:dm K 3.0 Pro",
+          "url": "https://artificialanalysis.ai/models/midm-k-3-0-pro"
+        }
+      ],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
@@ -6746,6 +6900,7 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Mini 4.5",
@@ -6777,12 +6932,18 @@
           "url": "https://artificialanalysis.ai/models/minicpm5-15b-a2-5b"
         }
       ],
+      "Korea-Telecom": [],
       "SK-Telecom": [],
       "EXAONE-LG": [],
       "Liquid AI": [],
       "IBM": [],
       "Motif": [],
-      "Nex-AGI": [],
+      "Nex-AGI": [
+        {
+          "name": "Nex N3-Flash-Preview",
+          "url": "https://artificialanalysis.ai/models/nex-n3-flash-preview"
+        }
+      ],
       "AI9Stars": [],
       "Kuaishou-Kling": [],
       "LongCat": [],
