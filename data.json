@@ -7,7 +7,6 @@
     "MiniMax",
     "Kimi-Moonshot",
     "Qwen-Alibaba",
-    "GLM-Z.ai",
     "DeepSeek",
     "StepFun",
     "Amazon",
@@ -32,6 +31,7 @@
     "EXAONE-LG",
     "Cohere",
     "Liquid AI",
+    "GLM-Z.ai",
     "IBM",
     "Motif",
     "Nex-AGI",
@@ -77,7 +77,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -102,6 +101,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -155,7 +155,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -180,6 +179,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -224,7 +224,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -249,6 +248,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -298,7 +298,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -323,6 +322,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -390,12 +390,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [
-        {
-          "name": "ChatGLM",
-          "url": "https://github.com/THUDM/ChatGLM"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -425,6 +419,12 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "ChatGLM",
+          "url": "https://github.com/THUDM/ChatGLM"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -499,7 +499,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -524,6 +523,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -578,7 +578,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -603,6 +602,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -652,12 +652,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [
-        {
-          "name": "ChatGLM2",
-          "url": "https://github.com/THUDM/ChatGLM2-6B"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -682,6 +676,12 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "ChatGLM2",
+          "url": "https://github.com/THUDM/ChatGLM2-6B"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -769,7 +769,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -804,6 +803,7 @@
       ],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -871,7 +871,6 @@
           "url": "https://github.com/QwenLM/Qwen-VL"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -906,6 +905,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -975,7 +975,6 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -1010,6 +1009,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -1069,12 +1069,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [
-        {
-          "name": "ChatGLM3",
-          "url": "https://github.com/THUDM/ChatGLM3"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -1109,6 +1103,12 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "ChatGLM3",
+          "url": "https://github.com/THUDM/ChatGLM3"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -1185,7 +1185,6 @@
           "url": "https://huggingface.co/Qwen/Qwen-Audio"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-LLM",
@@ -1247,6 +1246,7 @@
         }
       ],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -1328,7 +1328,6 @@
       ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -1372,6 +1371,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -1459,12 +1459,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-4",
-          "url": "https://github.com/THUDM/GLM-4"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-MoE",
@@ -1494,6 +1488,12 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-4",
+          "url": "https://github.com/THUDM/GLM-4"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -1598,7 +1598,6 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Math",
@@ -1652,6 +1651,7 @@
         }
       ],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -1719,7 +1719,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-VL",
@@ -1763,6 +1762,7 @@
         }
       ],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -1856,7 +1856,6 @@
           "url": "https://qwenlm.github.io/blog/codeqwen1.5/"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -1896,6 +1895,7 @@
         }
       ],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -1969,12 +1969,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [
-        {
-          "name": "CogVLM2",
-          "url": "https://github.com/THUDM/CogVLM2"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-V2",
@@ -2024,6 +2018,12 @@
         }
       ],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "CogVLM2",
+          "url": "https://github.com/THUDM/CogVLM2"
+        }
+      ],
       "IBM": [
         {
           "name": "Granite Code 34B",
@@ -2117,7 +2117,6 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [
         {
@@ -2152,6 +2151,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -2221,7 +2221,6 @@
           "url": "https://huggingface.co/Qwen/Qwen2-Audio"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Coder-V2",
@@ -2265,6 +2264,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -2323,12 +2323,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-4-Plus",
-          "url": "https://www.aibase.com/news/11400"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -2373,6 +2367,12 @@
       ],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-4-Plus",
+          "url": "https://www.aibase.com/news/11400"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -2476,7 +2476,6 @@
           "url": "https://qwenlm.github.io/blog/qwen2-vl/"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -2511,6 +2510,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -2560,12 +2560,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [
-        {
-          "name": "AutoGLM",
-          "url": "https://github.com/zai-org/Open-AutoGLM"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -2621,6 +2615,12 @@
         {
           "name": "LFM-40B",
           "url": "https://www.liquid.ai/liquid-foundation-models"
+        }
+      ],
+      "GLM-Z.ai": [
+        {
+          "name": "AutoGLM",
+          "url": "https://github.com/zai-org/Open-AutoGLM"
         }
       ],
       "IBM": [
@@ -2695,7 +2695,6 @@
           "url": "https://qwenlm.github.io/blog/qwq-32b-preview/"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -2734,6 +2733,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -2823,12 +2823,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-Zero-Preview",
-          "url": "https://www.ctol.digital/news/zhipu-ai-glm-zero-preview-vs-openai-o1-ai-race/"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3",
@@ -2893,6 +2887,12 @@
         }
       ],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-Zero-Preview",
+          "url": "https://www.ctol.digital/news/zhipu-ai-glm-zero-preview-vs-openai-o1-ai-race/"
+        }
+      ],
       "IBM": [
         {
           "name": "Granite 3.1 8B",
@@ -3000,7 +3000,6 @@
           "url": "https://qwenlm.github.io/blog/qwen2.5-vl/"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-R1",
@@ -3049,6 +3048,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -3132,7 +3132,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "Janus-Pro",
@@ -3176,6 +3175,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [
         {
           "name": "Granite 3.2 8B",
@@ -3249,12 +3249,6 @@
           "url": "https://qwenlm.github.io/blog/qwen2.5-omni/"
         }
       ],
-      "GLM-Z.ai": [
-        {
-          "name": "AutoGLM Rumination",
-          "url": "https://github.com/zai-org/Open-AutoGLM"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3-0324",
@@ -3326,6 +3320,12 @@
         }
       ],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "AutoGLM Rumination",
+          "url": "https://github.com/zai-org/Open-AutoGLM"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -3433,7 +3433,6 @@
           "url": "https://huggingface.co/Qwen"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [
         {
@@ -3477,6 +3476,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [
         {
           "name": "Granite 3.3 8B",
@@ -3575,7 +3575,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-R1-0528",
@@ -3632,6 +3631,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -3709,7 +3709,6 @@
       ],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -3762,6 +3761,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -3853,12 +3853,6 @@
           "url": "https://qwenlm.github.io/blog/qwen-mt/"
         }
       ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-4.5",
-          "url": "https://docs.z.ai/guides/llm/glm-4.5"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [
         {
@@ -3947,6 +3941,12 @@
           "url": "https://www.liquid.ai/press/liquid-ai-releases-worlds-fastest-and-best-performing-open-source-small-foundation-models"
         }
       ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-4.5",
+          "url": "https://docs.z.ai/guides/llm/glm-4.5"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -4025,7 +4025,6 @@
           "url": "https://qoder.com/"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.1",
@@ -4070,6 +4069,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [
         {
@@ -4154,7 +4154,6 @@
           "url": "https://github.com/QwenLM/qwen-code"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.1-Terminus",
@@ -4194,6 +4193,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -4276,7 +4276,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -4324,6 +4323,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [
         {
           "name": "Granite 4.0 H Small",
@@ -4408,7 +4408,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Math-V2",
@@ -4475,6 +4474,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [
         {
@@ -4544,7 +4544,6 @@
       "MiniMax": [],
       "Kimi-Moonshot": [],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.2",
@@ -4631,6 +4630,7 @@
       ],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [
         {
@@ -4722,7 +4722,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -4785,6 +4784,7 @@
           "url": "https://www.liquid.ai/blog/lfm2-5-1-2b-thinking-on-device-reasoning-under-1gb"
         }
       ],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -4907,12 +4907,6 @@
           "url": "https://huggingface.co/Qwen/Qwen3.5-27B"
         }
       ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5",
-          "url": "https://www.reuters.com/technology/chinas-ai-startup-zhipu-releases-new-flagship-model-glm-5-2026-02-11/"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [
         {
@@ -4972,6 +4966,12 @@
         {
           "name": "LFM2-24B-A2B",
           "url": "https://www.liquid.ai/blog/lfm2-24b-a2b-from-cloud-to-ai-pc"
+        }
+      ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5",
+          "url": "https://www.reuters.com/technology/chinas-ai-startup-zhipu-releases-new-flagship-model-glm-5-2026-02-11/"
         }
       ],
       "IBM": [],
@@ -5104,12 +5104,6 @@
           "url": "https://qwen.ai/blog?id=qwen3.5-omni"
         }
       ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5-Turbo",
-          "url": "https://www.aibase.com/zh/news/26283"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -5175,6 +5169,12 @@
         {
           "name": "LFM2.5-350M",
           "url": "https://www.liquid.ai/blog/lfm2-5-350m-no-size-left-behind"
+        }
+      ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5-Turbo",
+          "url": "https://www.aibase.com/zh/news/26283"
         }
       ],
       "IBM": [],
@@ -5303,12 +5303,6 @@
           "url": "https://qwen.ai/blog?id=qwen3.6-27b"
         }
       ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5.1",
-          "url": "https://z.ai/blog/glm-5.1"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "V4-Pro",
@@ -5393,6 +5387,12 @@
         {
           "name": "LFM2.5-VL-450M",
           "url": "https://liquid.ai/blog/lfm2-5-vl-450m"
+        }
+      ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5.1",
+          "url": "https://z.ai/blog/glm-5.1"
         }
       ],
       "IBM": [
@@ -5493,7 +5493,6 @@
           "url": "https://www.alibabacloud.com/blog/qwen3-7-the-agent-frontier_603154"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [
         {
@@ -5558,6 +5557,7 @@
           "url": "https://www.liquid.ai/blog/lfm2-5-8b-a1b"
         }
       ],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -5664,12 +5664,6 @@
           "url": "https://arxiv.org/abs/2606.19150"
         }
       ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5.2",
-          "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview"
-        }
-      ],
       "DeepSeek": [],
       "StepFun": [],
       "Amazon": [],
@@ -5718,6 +5712,12 @@
         }
       ],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5.2",
+          "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [
@@ -5824,7 +5824,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "V4-Flash-0731",
@@ -5897,6 +5896,7 @@
           "url": "https://www.opensourceforu.com/2026/08/liquid-ai-launches-lfm2-5-encoders/"
         }
       ],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [
         {
@@ -5997,16 +5997,6 @@
           "url": "https://qwen.ai/blog?id=qwen3.8-flash-next"
         }
       ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5.3",
-          "url": "https://docs.bigmodel.cn/cn/update/new-releases"
-        },
-        {
-          "name": "GLM-5.3-Flash",
-          "url": "https://z.ai/blog/glm-5.3-flash"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "V4-Pro-0813",
@@ -6085,6 +6075,16 @@
         {
           "name": "LFM2.5-2.6B",
           "url": "https://huggingface.co/blog/LiquidAI/lfm2-5-2-6b"
+        }
+      ],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5.3",
+          "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+        },
+        {
+          "name": "GLM-5.3-Flash",
+          "url": "https://z.ai/blog/glm-5.3-flash"
         }
       ],
       "IBM": [
@@ -6210,7 +6210,6 @@
           "url": "https://artificialanalysis.ai/models/qwen3-8-max"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash",
@@ -6309,6 +6308,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -6409,7 +6409,6 @@
         }
       ],
       "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash 1017",
@@ -6485,6 +6484,7 @@
           "url": "https://artificialanalysis.ai/models/lfm3-vl-2b"
         }
       ],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -6557,7 +6557,6 @@
           "url": "https://artificialanalysis.ai/models/qwen4-max"
         }
       ],
-      "GLM-Z.ai": [],
       "DeepSeek": [],
       "StepFun": [
         {
@@ -6624,6 +6623,7 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
@@ -6681,12 +6681,6 @@
         {
           "name": "Qwen4 35B A3B",
           "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
-        }
-      ],
-      "GLM-Z.ai": [
-        {
-          "name": "GLM-5.4",
-          "url": "https://artificialanalysis.ai/models/glm-5-4"
         }
       ],
       "DeepSeek": [
@@ -6748,6 +6742,12 @@
       "EXAONE-LG": [],
       "Cohere": [],
       "Liquid AI": [],
+      "GLM-Z.ai": [
+        {
+          "name": "GLM-5.4",
+          "url": "https://artificialanalysis.ai/models/glm-5-4"
+        }
+      ],
       "IBM": [],
       "Motif": [],
       "Nex-AGI": [],
