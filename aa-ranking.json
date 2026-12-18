@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T03:21:49.249Z",
+  "fetchedAt": "2026-12-18T02:31:18.337Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -75,75 +75,75 @@
       "rank": 9
     },
     {
+      "column": "Mistral",
+      "model": "Mistral 5 Flash (max)",
+      "score": 40,
+      "estimated": false,
+      "aaRank": 20,
+      "rank": 9
+    },
+    {
       "column": "Amazon",
       "model": "Amazon Ergo",
       "score": 38,
       "estimated": false,
-      "aaRank": 20,
-      "rank": 10
+      "aaRank": 21,
+      "rank": 11
     },
     {
       "column": "xAI",
       "model": "Grok 4.7 (xhigh)",
       "score": 35,
       "estimated": false,
-      "aaRank": 22,
-      "rank": 11
+      "aaRank": 24,
+      "rank": 12
     },
     {
       "column": "Tencent",
       "model": "Tencent Hy4",
       "score": 35,
       "estimated": false,
-      "aaRank": 23,
-      "rank": 11
+      "aaRank": 25,
+      "rank": 12
     },
     {
       "column": "Ant-Group",
       "model": "Ling 3.2 Flash",
       "score": 33,
       "estimated": false,
-      "aaRank": 24,
-      "rank": 13
+      "aaRank": 26,
+      "rank": 14
     },
     {
       "column": "Reflection",
       "model": "Beam 2.0 (Pre-RL Checkpoint)",
       "score": 31,
       "estimated": false,
-      "aaRank": 25,
-      "rank": 14
+      "aaRank": 27,
+      "rank": 15
     },
     {
       "column": "Baidu",
       "model": "ERNIE 5.5 Flash Preview",
       "score": 31,
       "estimated": false,
-      "aaRank": 26,
-      "rank": 14
+      "aaRank": 28,
+      "rank": 15
     },
     {
       "column": "Thinking Machines Lab",
       "model": "Inkling 2 Small",
       "score": 31,
       "estimated": false,
-      "aaRank": 27,
-      "rank": 14
+      "aaRank": 29,
+      "rank": 15
     },
     {
       "column": "Xiaomi",
       "model": "MiMo-V2.6-Pro",
       "score": 30,
       "estimated": false,
-      "aaRank": 29,
-      "rank": 17
-    },
-    {
-      "column": "Mistral",
-      "model": "Mistral Large 4 (high)",
-      "score": 26,
-      "estimated": false,
-      "aaRank": 36,
+      "aaRank": 31,
       "rank": 18
     },
     {
@@ -151,7 +151,7 @@
       "model": "Solar Mini 4.5",
       "score": 24,
       "estimated": false,
-      "aaRank": 39,
+      "aaRank": 41,
       "rank": 19
     },
     {
@@ -159,7 +159,7 @@
       "model": "Agnes 2.5 Pro Theta",
       "score": 24,
       "estimated": false,
-      "aaRank": 41,
+      "aaRank": 43,
       "rank": 19
     },
     {
@@ -167,7 +167,7 @@
       "model": "Quasar 1.2 358B (max, based on glm-5.3)",
       "score": 23,
       "estimated": false,
-      "aaRank": 43,
+      "aaRank": 45,
       "rank": 21
     },
     {
@@ -175,7 +175,7 @@
       "model": "Nanbeige4.3-33B",
       "score": 20,
       "estimated": false,
-      "aaRank": 45,
+      "aaRank": 47,
       "rank": 22
     },
     {
@@ -183,7 +183,7 @@
       "model": "JT-4.1 Flash 236B A21B",
       "score": 19,
       "estimated": false,
-      "aaRank": 47,
+      "aaRank": 49,
       "rank": 23
     },
     {
@@ -191,7 +191,7 @@
       "model": "K2 Horizon 375B A23B",
       "score": 18,
       "estimated": false,
-      "aaRank": 48,
+      "aaRank": 50,
       "rank": 24
     },
     {
@@ -199,7 +199,7 @@
       "model": "Apodex 1.1",
       "score": 14,
       "estimated": false,
-      "aaRank": 54,
+      "aaRank": 56,
       "rank": 25
     },
     {
@@ -207,7 +207,7 @@
       "model": "Nemotron 3.5 Super VL",
       "score": 14,
       "estimated": false,
-      "aaRank": 55,
+      "aaRank": 57,
       "rank": 25
     },
     {
@@ -215,7 +215,7 @@
       "model": "MiniCPM5-15B-A2.5B",
       "score": 11,
       "estimated": false,
-      "aaRank": 59,
+      "aaRank": 61,
       "rank": 27
     },
     {
@@ -223,7 +223,7 @@
       "model": "A.X-K2",
       "score": 9,
       "estimated": false,
-      "aaRank": 62,
+      "aaRank": 64,
       "rank": 28
     },
     {
@@ -231,7 +231,7 @@
       "model": "K-EXAONE 2.0",
       "score": 8,
       "estimated": false,
-      "aaRank": 64,
+      "aaRank": 66,
       "rank": 29
     },
     {
@@ -239,7 +239,7 @@
       "model": "Command A+",
       "score": 6,
       "estimated": false,
-      "aaRank": 66,
+      "aaRank": 68,
       "rank": 30
     },
     {
@@ -247,7 +247,7 @@
       "model": "LFM3-1.7B",
       "score": 6,
       "estimated": false,
-      "aaRank": 67,
+      "aaRank": 69,
       "rank": 30
     }
   ],
@@ -295,5 +295,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-17T03:21:49.385Z"
+  "generatedAt": "2026-12-18T02:31:18.413Z"
 }
