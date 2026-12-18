@@ -6690,7 +6690,16 @@
         }
       ],
       "StepFun": [],
-      "Mistral": [],
+      "Mistral": [
+        {
+          "name": "Mistral 5 Flash",
+          "url": "https://artificialanalysis.ai/models/mistral-5-0-flash"
+        },
+        {
+          "name": "Mistral 5 Nano",
+          "url": "https://artificialanalysis.ai/models/mistral-5-0-nano"
+        }
+      ],
       "Amazon": [
         {
           "name": "Amazon Ergo",
