@@ -35,10 +35,10 @@ const DEFAULT_URL = 'https://artificialanalysis.ai/leaderboards/models';
 const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 
 // Guardrail bounds for the parsed snapshot. The floor is temporarily low:
-// AA's Intelligence Index v5.0 rollout (2026-10-28) left only 77 of 273 listed
-// models scored ("--" for the rest), so the pre-v5.0 floor of 200 rejected
-// every daily run. Raise it back once AA backfills v5.0 scores for older models.
-const MIN_ENTRIES = 50;
+// AA's Intelligence Index v5.1 rollout (2026-12-19) left only 41 of 214 listed
+// models scored ("--" for the rest), so the v5.0-era floor of 50 rejected
+// every daily run. Raise it back once AA backfills v5.1 scores for older models.
+const MIN_ENTRIES = 30;
 const MAX_ENTRIES = 400;
 
 function parseArgs(argv) {
