@@ -6656,21 +6656,44 @@
     },
     {
       "Month": "26-Dec",
-      "Anthropic": [],
+      "Anthropic": [
+        {
+          "name": "Claude Opus 5.6",
+          "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
+        },
+        {
+          "name": "Claude Sonnet 5.6",
+          "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+        }
+      ],
       "OpenAI": [
         {
           "name": "GPT-6.3 Astra",
           "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
         }
       ],
-      "Google": [],
+      "Google": [
+        {
+          "name": "Gemini Helium",
+          "url": "https://artificialanalysis.ai/models/gemini-helium"
+        }
+      ],
       "Meta": [
         {
           "name": "Muse Ember 1.1",
           "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
+        },
+        {
+          "name": "Muse Glimmer 1.5",
+          "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
         }
       ],
-      "Kimi-Moonshot": [],
+      "Kimi-Moonshot": [
+        {
+          "name": "Kimi K3.2 Flash",
+          "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+        }
+      ],
       "MiniMax": [
         {
           "name": "MiniMax-M4",
