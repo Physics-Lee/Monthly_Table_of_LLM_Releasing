@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T03:59:47.473Z",
+  "fetchedAt": "2026-12-23T00:15:01.119Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -67,6 +67,14 @@
       "rank": 8
     },
     {
+      "column": "GLM-Z.ai",
+      "model": "GLM-5.4 (max)",
+      "score": 37,
+      "estimated": false,
+      "aaRank": 19,
+      "rank": 9
+    },
+    {
       "column": "Mistral",
       "model": "Mistral 5 Flash (max)",
       "score": 37,
@@ -80,7 +88,7 @@
       "score": 36,
       "estimated": false,
       "aaRank": 22,
-      "rank": 10
+      "rank": 11
     },
     {
       "column": "Amazon",
@@ -88,7 +96,7 @@
       "score": 35,
       "estimated": false,
       "aaRank": 23,
-      "rank": 11
+      "rank": 12
     },
     {
       "column": "xAI",
@@ -96,7 +104,7 @@
       "score": 34,
       "estimated": false,
       "aaRank": 25,
-      "rank": 12
+      "rank": 13
     },
     {
       "column": "Tencent",
@@ -104,7 +112,7 @@
       "score": 32,
       "estimated": false,
       "aaRank": 27,
-      "rank": 13
+      "rank": 14
     },
     {
       "column": "Ant-Group",
@@ -112,7 +120,7 @@
       "score": 29,
       "estimated": false,
       "aaRank": 29,
-      "rank": 14
+      "rank": 15
     },
     {
       "column": "Baidu",
@@ -120,7 +128,7 @@
       "score": 29,
       "estimated": false,
       "aaRank": 30,
-      "rank": 14
+      "rank": 15
     },
     {
       "column": "Thinking Machines Lab",
@@ -128,7 +136,7 @@
       "score": 28,
       "estimated": false,
       "aaRank": 31,
-      "rank": 16
+      "rank": 17
     },
     {
       "column": "Xiaomi",
@@ -136,7 +144,7 @@
       "score": 27,
       "estimated": false,
       "aaRank": 32,
-      "rank": 17
+      "rank": 18
     },
     {
       "column": "Upstage",
@@ -144,7 +152,7 @@
       "score": 23,
       "estimated": false,
       "aaRank": 37,
-      "rank": 18
+      "rank": 19
     },
     {
       "column": "Reflection",
@@ -152,7 +160,7 @@
       "score": 15,
       "estimated": false,
       "aaRank": 40,
-      "rank": 19
+      "rank": 20
     },
     {
       "column": "NVIDIA",
@@ -160,7 +168,7 @@
       "score": 13,
       "estimated": false,
       "aaRank": 41,
-      "rank": 20
+      "rank": 21
     },
     {
       "column": "Cohere",
@@ -168,19 +176,13 @@
       "score": 6,
       "estimated": false,
       "aaRank": 42,
-      "rank": 21
+      "rank": 22
     }
   ],
   "missingVendors": [
     {
       "vendor": "Subquadratic",
       "model": "SubQ Savant 1.5",
-      "score": 37,
-      "estimated": false
-    },
-    {
-      "vendor": "Z.ai",
-      "model": "GLM-5.4 (max)",
       "score": 37,
       "estimated": false
     }
@@ -203,5 +205,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-22T03:59:47.536Z"
+  "generatedAt": "2026-12-23T00:15:01.198Z"
 }
