@@ -18,11 +18,11 @@
     "Baidu",
     "Thinking Machines Lab",
     "Xiaomi",
-    "JoyAI-JD",
     "Upstage",
     "Reflection",
     "NVIDIA",
     "Cohere",
+    "JoyAI-JD",
     "Agnes-Sapiens",
     "Multiverse",
     "Boss-Nanbeige",
@@ -90,11 +90,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -170,11 +170,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -241,11 +241,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -317,11 +317,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -421,11 +421,11 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -522,11 +522,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -603,11 +603,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -684,11 +684,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -803,16 +803,16 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "Upstage": [],
+      "Reflection": [],
+      "NVIDIA": [],
+      "Cohere": [],
       "JoyAI-JD": [
         {
           "name": "Yanxi LLM",
           "url": "https://www.thepaper.cn/newsDetail_forward_23838122"
         }
       ],
-      "Upstage": [],
-      "Reflection": [],
-      "NVIDIA": [],
-      "Cohere": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -917,11 +917,11 @@
           "url": "https://github.com/XiaoMi/MiLM-6B"
         }
       ],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -1023,11 +1023,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -1124,11 +1124,11 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -1260,7 +1260,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1274,6 +1273,7 @@
           "url": "https://cohere.com/blog/rerank-3"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -1391,7 +1391,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar 10.7B",
@@ -1401,6 +1400,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -1520,11 +1520,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -1665,7 +1665,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -1680,6 +1679,7 @@
           "url": "https://cohere.com/research/aya"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -1788,7 +1788,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1798,6 +1797,7 @@
           "url": "https://cohere.com/research/command-r"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -1923,7 +1923,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -1933,6 +1932,7 @@
           "url": "https://cohere.com/research/command-r"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -2048,7 +2048,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -2058,6 +2057,7 @@
           "url": "https://cohere.com/research/aya"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -2183,7 +2183,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -2193,6 +2192,7 @@
         }
       ],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -2303,11 +2303,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -2403,7 +2403,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -2413,6 +2412,7 @@
         }
       ],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -2553,11 +2553,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -2649,7 +2649,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -2659,6 +2658,7 @@
           "url": "https://cohere.com/research/aya"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -2775,7 +2775,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Pro",
@@ -2785,6 +2784,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -2931,7 +2931,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -2941,6 +2940,7 @@
           "url": "https://cohere.com/research/command-r"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -3089,7 +3089,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -3099,6 +3098,7 @@
         }
       ],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -3228,11 +3228,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -3366,7 +3366,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
@@ -3380,6 +3379,7 @@
           "url": "https://cohere.com/blog/command-a"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -3533,11 +3533,11 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -3690,11 +3690,11 @@
           "url": "https://arxiv.org/abs/2505.07608"
         }
       ],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -3817,11 +3817,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -3979,7 +3979,6 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Pro 2",
@@ -3994,6 +3993,7 @@
           "url": "https://cohere.com/blog/command-a-vision"
         }
       ],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -4134,11 +4134,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -4265,11 +4265,11 @@
       ],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -4387,11 +4387,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [
@@ -4545,11 +4545,11 @@
           "url": "https://huggingface.co/XiaomiMiMo/MiMo-Embodied-7B"
         }
       ],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -4678,7 +4678,6 @@
           "url": "https://github.com/XiaomiMiMo/MiMo-V2-Flash"
         }
       ],
-      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Open 100B",
@@ -4693,6 +4692,7 @@
         }
       ],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [
@@ -4836,11 +4836,11 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
         {
@@ -5050,16 +5050,16 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
+      "Upstage": [],
+      "Reflection": [],
+      "NVIDIA": [],
+      "Cohere": [],
       "JoyAI-JD": [
         {
           "name": "JoyAI-LLM-Flash",
           "url": "https://huggingface.co/jdopensource/JoyAI-LLM-Flash"
         }
       ],
-      "Upstage": [],
-      "Reflection": [],
-      "NVIDIA": [],
-      "Cohere": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [
@@ -5255,7 +5255,6 @@
           "url": "https://mimo.xiaomi.com"
         }
       ],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -5265,6 +5264,7 @@
         }
       ],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -5465,12 +5465,6 @@
           "url": "https://mimo.xiaomi.com/mimo-v2-5-pro/"
         }
       ],
-      "JoyAI-JD": [
-        {
-          "name": "JoyAI-Image-Edit",
-          "url": "https://huggingface.co/jdopensource/JoyAI-Image-Edit"
-        }
-      ],
       "Upstage": [
         {
           "name": "Solar Pro 3",
@@ -5480,6 +5474,12 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [
+        {
+          "name": "JoyAI-Image-Edit",
+          "url": "https://huggingface.co/jdopensource/JoyAI-Image-Edit"
+        }
+      ],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [],
@@ -5645,11 +5645,11 @@
         }
       ],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
         {
@@ -5798,16 +5798,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [
-        {
-          "name": "JoyAI-Echo",
-          "url": "https://huggingface.co/jdopensource/JoyAI-Echo"
-        },
-        {
-          "name": "JoyAI-VL-Interaction",
-          "url": "https://github.com/jd-opensource/JoyAI-VL-Interaction"
-        }
-      ],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [
@@ -5824,6 +5814,16 @@
         {
           "name": "North Mini Code",
           "url": "https://cohere.com/blog/north-mini-code"
+        }
+      ],
+      "JoyAI-JD": [
+        {
+          "name": "JoyAI-Echo",
+          "url": "https://huggingface.co/jdopensource/JoyAI-Echo"
+        },
+        {
+          "name": "JoyAI-VL-Interaction",
+          "url": "https://github.com/jd-opensource/JoyAI-VL-Interaction"
         }
       ],
       "Agnes-Sapiens": [
@@ -5983,11 +5983,11 @@
         }
       ],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [
         {
           "name": "Agnes 2.5 Flash",
@@ -6175,12 +6175,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [
-        {
-          "name": "JoyAI-Video-Edit",
-          "url": "https://huggingface.co/jdopensource/JoyAI-Video-Edit"
-        }
-      ],
       "Upstage": [
         {
           "name": "Solar Open2 250B",
@@ -6199,6 +6193,12 @@
         }
       ],
       "Cohere": [],
+      "JoyAI-JD": [
+        {
+          "name": "JoyAI-Video-Edit",
+          "url": "https://huggingface.co/jdopensource/JoyAI-Video-Edit"
+        }
+      ],
       "Agnes-Sapiens": [
         {
           "name": "Agnes 2.5 Pro Beta",
@@ -6392,7 +6392,6 @@
           "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash"
         }
       ],
-      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Mini 4",
@@ -6402,6 +6401,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [
         {
           "name": "Agnes 3.0 Flash",
@@ -6583,7 +6583,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [],
       "Reflection": [
         {
@@ -6602,6 +6601,7 @@
         }
       ],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [
@@ -6747,16 +6747,16 @@
         }
       ],
       "Xiaomi": [],
+      "Upstage": [],
+      "Reflection": [],
+      "NVIDIA": [],
+      "Cohere": [],
       "JoyAI-JD": [
         {
           "name": "JoyAI-VL-Preview",
           "url": "https://artificialanalysis.ai/models/joyai-vl"
         }
       ],
-      "Upstage": [],
-      "Reflection": [],
-      "NVIDIA": [],
-      "Cohere": [],
       "Agnes-Sapiens": [
         {
           "name": "Agnes 2.5 Pro Theta",
@@ -6900,7 +6900,6 @@
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
-      "JoyAI-JD": [],
       "Upstage": [
         {
           "name": "Solar Mini 4.5",
@@ -6915,6 +6914,7 @@
       ],
       "NVIDIA": [],
       "Cohere": [],
+      "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
       "Boss-Nanbeige": [
