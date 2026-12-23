@@ -18,6 +18,7 @@ const VENDOR_TO_COLUMN = {
   'Google': 'Google',
   'DeepSeek': 'DeepSeek',
   'Z AI': 'GLM-Z.ai',
+  'Z.ai': 'GLM-Z.ai',
   'Motif Technologies': 'Motif',
   'MiniMax': 'MiniMax',
   'Xiaomi': 'Xiaomi',

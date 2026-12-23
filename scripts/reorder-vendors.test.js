@@ -56,6 +56,23 @@ function testComputeVendorOrder() {
   assert.deepEqual(order, ['Anthropic', 'GLM-Z.ai', 'DeepSeek', 'Open-Source', 'AI-Chips', 'iFlytek']);
 }
 
+// AA renamed the vendor "Z AI" -> "Z.ai" on 2026-12-17; an unmapped label drops
+// the column out of the ranking and leaves it at the tail.
+function testComputeVendorOrderZaiLabel() {
+  const vendors = ['Anthropic', 'DeepSeek', 'GLM-Z.ai', 'Open-Source'];
+  const leaderboard = {
+    entries: [
+      { rank: 1, model: 'Claude Opus 5', vendor: 'Anthropic', score: 63 },
+      { rank: 2, model: 'GLM-5.4 (max)', vendor: 'Z.ai', score: 60 },
+      { rank: 3, model: 'DeepSeek V4', vendor: 'DeepSeek', score: 50 }
+    ]
+  };
+
+  // GLM-Z.ai (60) must rank above DeepSeek (50), not stay behind it as unranked
+  const order = computeVendorOrder(vendors, leaderboard, { vendors, rows: [] });
+  assert.deepEqual(order, ['Anthropic', 'GLM-Z.ai', 'DeepSeek', 'Open-Source']);
+}
+
 function testReorderNoOpAndChange() {
   const vendors = ['Anthropic', 'GLM-Z.ai', 'Open-Source'];
   const ctx = makeWorkspace(vendors);
@@ -94,5 +111,6 @@ function testReorderNoOpAndChange() {
 }
 
 testComputeVendorOrder();
+testComputeVendorOrderZaiLabel();
 testReorderNoOpAndChange();
 console.log('reorder-vendors tests passed');
