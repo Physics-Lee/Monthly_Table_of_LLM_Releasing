@@ -6,8 +6,8 @@
     "Meta",
     "Kimi-Moonshot",
     "MiniMax",
-    "Qwen-Alibaba",
     "DeepSeek",
+    "Qwen-Alibaba",
     "GLM-Z.ai",
     "Mistral",
     "StepFun",
@@ -78,8 +78,8 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -158,8 +158,8 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -229,8 +229,8 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -305,8 +305,8 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -399,8 +399,8 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [
         {
           "name": "ChatGLM",
@@ -510,8 +510,8 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -591,8 +591,8 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -667,8 +667,8 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [
         {
           "name": "ChatGLM2",
@@ -786,8 +786,8 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -882,6 +882,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen-7B",
@@ -896,7 +897,6 @@
           "url": "https://github.com/QwenLM/Qwen-VL"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -996,13 +996,13 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen-14B",
           "url": "https://huggingface.co/Qwen"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -1097,8 +1097,8 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [
         {
           "name": "ChatGLM3",
@@ -1211,16 +1211,6 @@
           "url": "https://www.scmp.com/tech/big-tech/article/3240828/"
         }
       ],
-      "Qwen-Alibaba": [
-        {
-          "name": "Qwen-72B",
-          "url": "https://huggingface.co/Qwen"
-        },
-        {
-          "name": "Qwen-Audio",
-          "url": "https://huggingface.co/Qwen/Qwen-Audio"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-LLM",
@@ -1229,6 +1219,16 @@
         {
           "name": "DeepSeek-Coder",
           "url": "https://github.com/deepseek-ai/DeepSeek-Coder"
+        }
+      ],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qwen-72B",
+          "url": "https://huggingface.co/Qwen"
+        },
+        {
+          "name": "Qwen-Audio",
+          "url": "https://huggingface.co/Qwen/Qwen-Audio"
         }
       ],
       "GLM-Z.ai": [],
@@ -1365,8 +1365,8 @@
           "url": "https://www.reuters.com/technology/chinese-startup-minimax-launches-abab55-2023-12-05/"
         }
       ],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -1498,13 +1498,13 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-MoE",
           "url": "https://github.com/deepseek-ai/DeepSeek-MoE"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [
         {
           "name": "GLM-4",
@@ -1634,16 +1634,16 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [
-        {
-          "name": "Qwen1.5",
-          "url": "https://huggingface.co/Qwen"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-Math",
           "url": "https://github.com/deepseek-ai/DeepSeek-Math"
+        }
+      ],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qwen1.5",
+          "url": "https://huggingface.co/Qwen"
         }
       ],
       "GLM-Z.ai": [],
@@ -1762,13 +1762,13 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-VL",
           "url": "https://github.com/deepseek-ai/DeepSeek-VL"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -1892,6 +1892,7 @@
           "url": "https://www.minimax.io/news/abab65-series"
         }
       ],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen1.5-110B",
@@ -1902,7 +1903,6 @@
           "url": "https://qwenlm.github.io/blog/codeqwen1.5/"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -2016,13 +2016,13 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V2",
           "url": "https://github.com/deepseek-ai/DeepSeek-V2/releases"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [
         {
           "name": "CogVLM2",
@@ -2161,13 +2161,13 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen2",
           "url": "https://huggingface.co/Qwen"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [
@@ -2267,16 +2267,16 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [
-        {
-          "name": "Qwen2-Audio",
-          "url": "https://huggingface.co/Qwen/Qwen2-Audio"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-Coder-V2",
           "url": "https://github.com/deepseek-ai/DeepSeek-Coder"
+        }
+      ],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qwen2-Audio",
+          "url": "https://huggingface.co/Qwen/Qwen2-Audio"
         }
       ],
       "GLM-Z.ai": [],
@@ -2376,8 +2376,8 @@
           "url": "https://www.scmp.com/tech/big-tech/article/3264825/"
         }
       ],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [
         {
           "name": "GLM-4-Plus",
@@ -2514,6 +2514,7 @@
           "url": "https://www.minimax.io/news/video-01"
         }
       ],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen2.5",
@@ -2532,7 +2533,6 @@
           "url": "https://qwenlm.github.io/blog/qwen2-vl/"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -2617,8 +2617,8 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [
         {
           "name": "AutoGLM",
@@ -2745,6 +2745,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen2.5-Coder Family",
@@ -2755,7 +2756,6 @@
           "url": "https://qwenlm.github.io/blog/qwq-32b-preview/"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -2884,7 +2884,6 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3",
@@ -2895,6 +2894,7 @@
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V2.5-1210"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [
         {
           "name": "GLM-Zero-Preview",
@@ -3054,6 +3054,12 @@
           "url": "https://github.com/MiniMax-AI/MiniMax-01"
         }
       ],
+      "DeepSeek": [
+        {
+          "name": "DeepSeek-R1",
+          "url": "https://github.com/deepseek-ai/DeepSeek-R1"
+        }
+      ],
       "Qwen-Alibaba": [
         {
           "name": "Qwen2.5-Max",
@@ -3062,12 +3068,6 @@
         {
           "name": "Qwen2.5-VL",
           "url": "https://qwenlm.github.io/blog/qwen2.5-vl/"
-        }
-      ],
-      "DeepSeek": [
-        {
-          "name": "DeepSeek-R1",
-          "url": "https://github.com/deepseek-ai/DeepSeek-R1"
         }
       ],
       "GLM-Z.ai": [],
@@ -3197,13 +3197,13 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "Janus-Pro",
           "url": "https://github.com/deepseek-ai/Janus"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [
@@ -3311,16 +3311,16 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [
-        {
-          "name": "Qwen2.5-Omni",
-          "url": "https://qwenlm.github.io/blog/qwen2.5-omni/"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3-0324",
           "url": "https://github.blog/changelog/2025-04-08-deepseek-v3-0324-is-now-generally-available-in-github-models/"
+        }
+      ],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qwen2.5-Omni",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-omni/"
         }
       ],
       "GLM-Z.ai": [
@@ -3497,13 +3497,13 @@
           "url": "https://www.minimax.io/news/minimax-speech-02"
         }
       ],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen3",
           "url": "https://huggingface.co/Qwen"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [
@@ -3646,7 +3646,6 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-R1-0528",
@@ -3657,6 +3656,7 @@
           "url": "https://github.com/deepseek-ai/DeepSeek-Prover-V2"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -3782,8 +3782,8 @@
           "url": "https://github.com/MiniMax-AI/MiniMax-01"
         }
       ],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -3919,6 +3919,7 @@
         }
       ],
       "MiniMax": [],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen3-Coder",
@@ -3929,7 +3930,6 @@
           "url": "https://qwenlm.github.io/blog/qwen-mt/"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [
         {
           "name": "GLM-4.5",
@@ -4102,16 +4102,16 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [
-        {
-          "name": "Qoder",
-          "url": "https://qoder.com/"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.1",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1"
+        }
+      ],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qoder",
+          "url": "https://qoder.com/"
         }
       ],
       "GLM-Z.ai": [],
@@ -4233,16 +4233,16 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [
-        {
-          "name": "Qwen CLI",
-          "url": "https://github.com/QwenLM/qwen-code"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.1-Terminus",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus"
+        }
+      ],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qwen CLI",
+          "url": "https://github.com/QwenLM/qwen-code"
         }
       ],
       "GLM-Z.ai": [],
@@ -4362,8 +4362,8 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -4496,13 +4496,13 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Math-V2",
           "url": "https://github.com/deepseek-ai/DeepSeek-Math-V2"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -4634,13 +4634,13 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.2",
           "url": "https://api-docs.deepseek.com/news/news251201"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -4819,8 +4819,8 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [],
       "DeepSeek": [],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -4989,6 +4989,7 @@
           "url": "https://www.minimax.io/models/text"
         }
       ],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen3.5-397B-A17B",
@@ -5007,7 +5008,6 @@
           "url": "https://huggingface.co/Qwen/Qwen3.5-27B"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [
         {
           "name": "GLM-5",
@@ -5185,6 +5185,7 @@
           "url": "https://www.minimaxi.com/models/text/m27"
         }
       ],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "QoderWork",
@@ -5211,7 +5212,6 @@
           "url": "https://qwen.ai/blog?id=qwen3.5-omni"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [
         {
           "name": "GLM-5-Turbo",
@@ -5394,6 +5394,16 @@
         }
       ],
       "MiniMax": [],
+      "DeepSeek": [
+        {
+          "name": "V4-Pro",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+        },
+        {
+          "name": "V4-Flash",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+        }
+      ],
       "Qwen-Alibaba": [
         {
           "name": "Qwen3.6-Max-Preview",
@@ -5410,16 +5420,6 @@
         {
           "name": "Qwen3.6-27B",
           "url": "https://qwen.ai/blog?id=qwen3.6-27b"
-        }
-      ],
-      "DeepSeek": [
-        {
-          "name": "V4-Pro",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
-        },
-        {
-          "name": "V4-Flash",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
         }
       ],
       "GLM-Z.ai": [
@@ -5599,6 +5599,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen3.5-LiveTranslate-Flash",
@@ -5609,7 +5610,6 @@
           "url": "https://www.alibabacloud.com/blog/qwen3-7-the-agent-frontier_603154"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [
@@ -5760,6 +5760,7 @@
           "url": "https://www.minimax.io/models/text/m3"
         }
       ],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen-RobotManip",
@@ -5782,7 +5783,6 @@
           "url": "https://arxiv.org/abs/2606.19150"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [
         {
           "name": "GLM-5.2",
@@ -5952,13 +5952,13 @@
           "url": "https://www.minimax.io/blog/minimax-h3"
         }
       ],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "V4-Flash-0731",
           "url": "https://www.guancha.cn/economy/2026_07_31_825764.shtml"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [],
@@ -6110,6 +6110,20 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "DeepSeek": [
+        {
+          "name": "V4-Pro-0813",
+          "url": "https://www.ithome.com/0/988/998.htm"
+        },
+        {
+          "name": "V4-Flash-Vision-Exp",
+          "url": "https://api-docs.deepseek.com/news/news260821/"
+        },
+        {
+          "name": "DeepSeek Harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ],
       "Qwen-Alibaba": [
         {
           "name": "Qwen3.8-Max",
@@ -6126,20 +6140,6 @@
         {
           "name": "Qwen3.8-Flash-Next",
           "url": "https://qwen.ai/blog?id=qwen3.8-flash-next"
-        }
-      ],
-      "DeepSeek": [
-        {
-          "name": "V4-Pro-0813",
-          "url": "https://www.ithome.com/0/988/998.htm"
-        },
-        {
-          "name": "V4-Flash-Vision-Exp",
-          "url": "https://api-docs.deepseek.com/news/news260821/"
-        },
-        {
-          "name": "DeepSeek Harness",
-          "url": "https://github.com/deepseek-ai/deepseek-harness"
         }
       ],
       "GLM-Z.ai": [
@@ -6342,16 +6342,16 @@
         }
       ],
       "MiniMax": [],
-      "Qwen-Alibaba": [
-        {
-          "name": "Qwen3.8 Max (0902)",
-          "url": "https://artificialanalysis.ai/models/qwen3-8-max"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash",
           "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+        }
+      ],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qwen3.8 Max (0902)",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-max"
         }
       ],
       "GLM-Z.ai": [],
@@ -6548,13 +6548,13 @@
           "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash"
         }
       ],
-      "Qwen-Alibaba": [],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash 1017",
           "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
         }
       ],
+      "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
       "Mistral": [
         {
@@ -6693,13 +6693,13 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "DeepSeek": [],
       "Qwen-Alibaba": [
         {
           "name": "Qwen4 Max",
           "url": "https://artificialanalysis.ai/models/qwen4-max"
         }
       ],
-      "DeepSeek": [],
       "GLM-Z.ai": [],
       "Mistral": [],
       "StepFun": [
@@ -6854,16 +6854,16 @@
           "url": "https://artificialanalysis.ai/models/minimax-m4"
         }
       ],
-      "Qwen-Alibaba": [
-        {
-          "name": "Qwen4 35B A3B",
-          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
-        }
-      ],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash 1214",
           "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+        }
+      ],
+      "Qwen-Alibaba": [
+        {
+          "name": "Qwen4 35B A3B",
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
         }
       ],
       "GLM-Z.ai": [
