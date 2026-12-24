@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T03:27:29.043Z",
+  "fetchedAt": "2026-12-24T03:31:28.509Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -23,7 +23,7 @@
       "model": "Gemini 4 Neon (xhigh)",
       "score": 59,
       "estimated": false,
-      "aaRank": 5,
+      "aaRank": 4,
       "rank": 3
     },
     {
@@ -36,8 +36,8 @@
     },
     {
       "column": "Kimi-Moonshot",
-      "model": "Kimi K3.1 Pro (max)",
-      "score": 43,
+      "model": "Kimi K3.2 Flash (max)",
+      "score": 44,
       "estimated": false,
       "aaRank": 12,
       "rank": 5
@@ -47,21 +47,21 @@
       "model": "MiniMax-M4 (max)",
       "score": 43,
       "estimated": false,
-      "aaRank": 14,
-      "rank": 5
+      "aaRank": 13,
+      "rank": 6
     },
     {
-      "column": "Qwen-Alibaba",
-      "model": "Qwen4 Max",
-      "score": 39,
+      "column": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash 1214 (max)",
+      "score": 40,
       "estimated": false,
       "aaRank": 16,
       "rank": 7
     },
     {
-      "column": "DeepSeek",
-      "model": "DeepSeek V4.1 Flash 1214 (max)",
-      "score": 38,
+      "column": "Qwen-Alibaba",
+      "model": "Qwen4 Max",
+      "score": 39,
       "estimated": false,
       "aaRank": 17,
       "rank": 8
@@ -71,7 +71,7 @@
       "model": "GLM-5.4 (max)",
       "score": 37,
       "estimated": false,
-      "aaRank": 19,
+      "aaRank": 20,
       "rank": 9
     },
     {
@@ -85,10 +85,10 @@
     {
       "column": "StepFun",
       "model": "Step 5",
-      "score": 36,
+      "score": 37,
       "estimated": false,
       "aaRank": 22,
-      "rank": 11
+      "rank": 9
     },
     {
       "column": "Amazon",
@@ -103,7 +103,7 @@
       "model": "Grok 4.7 (xhigh)",
       "score": 34,
       "estimated": false,
-      "aaRank": 25,
+      "aaRank": 24,
       "rank": 13
     },
     {
@@ -117,7 +117,7 @@
     {
       "column": "Ant-Group",
       "model": "Ling 3.2 Flash",
-      "score": 29,
+      "score": 30,
       "estimated": false,
       "aaRank": 29,
       "rank": 15
@@ -128,7 +128,7 @@
       "score": 29,
       "estimated": false,
       "aaRank": 30,
-      "rank": 15
+      "rank": 16
     },
     {
       "column": "Thinking Machines Lab",
@@ -183,7 +183,7 @@
     {
       "vendor": "Subquadratic",
       "model": "SubQ Savant 1.5",
-      "score": 37,
+      "score": 38,
       "estimated": false
     }
   ],
@@ -205,5 +205,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-23T03:27:29.115Z"
+  "generatedAt": "2026-12-24T03:31:28.613Z"
 }

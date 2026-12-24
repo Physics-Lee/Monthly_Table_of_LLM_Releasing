@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T03:27:29.043Z",
-  "lastChangedAt": "2026-12-23T00:15:01.119Z",
+  "fetchedAt": "2026-12-24T03:31:28.509Z",
+  "lastChangedAt": "2026-12-24T03:31:28.509Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -27,17 +27,17 @@
     },
     {
       "rank": 4,
-      "model": "Claude Sonnet 5.6 (max, default fallback)",
-      "vendor": "Anthropic",
-      "score": 59,
-      "slug": "claude-sonnet-5-6"
-    },
-    {
-      "rank": 5,
       "model": "Gemini 4 Neon (xhigh)",
       "vendor": "Google",
       "score": 59,
       "slug": "gemini-4-neon"
+    },
+    {
+      "rank": 5,
+      "model": "Claude Sonnet 5.6 (max, default fallback)",
+      "vendor": "Anthropic",
+      "score": 59,
+      "slug": "claude-sonnet-5-6"
     },
     {
       "rank": 6,
@@ -64,7 +64,7 @@
       "rank": 9,
       "model": "Gemini 4 Hydrogen (xhigh)",
       "vendor": "Google",
-      "score": 50,
+      "score": 51,
       "slug": "gemini-4-hydrogen"
     },
     {
@@ -83,24 +83,24 @@
     },
     {
       "rank": 12,
-      "model": "Kimi K3.1 Pro (max)",
-      "vendor": "Kimi",
-      "score": 43,
-      "slug": "kimi-k3-1-pro"
-    },
-    {
-      "rank": 13,
       "model": "Kimi K3.2 Flash (max)",
       "vendor": "Kimi",
-      "score": 43,
+      "score": 44,
       "slug": "kimi-k3-2-flash"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "model": "MiniMax-M4 (max)",
       "vendor": "MiniMax",
       "score": 43,
       "slug": "minimax-m4"
+    },
+    {
+      "rank": 14,
+      "model": "Kimi K3.1 Pro (max)",
+      "vendor": "Kimi",
+      "score": 43,
+      "slug": "kimi-k3-1-pro"
     },
     {
       "rank": 15,
@@ -111,38 +111,38 @@
     },
     {
       "rank": 16,
+      "model": "DeepSeek V4.1 Flash 1214 (max)",
+      "vendor": "DeepSeek",
+      "score": 40,
+      "slug": "deepseek-v4-1-flash"
+    },
+    {
+      "rank": 17,
       "model": "Qwen4 Max",
       "vendor": "Alibaba",
       "score": 39,
       "slug": "qwen4-max"
     },
     {
-      "rank": 17,
-      "model": "DeepSeek V4.1 Flash 1214 (max)",
-      "vendor": "DeepSeek",
-      "score": 38,
-      "slug": "deepseek-v4-1-flash"
-    },
-    {
       "rank": 18,
       "model": "SubQ Savant 1.5",
       "vendor": "Subquadratic",
-      "score": 37,
+      "score": 38,
       "slug": "subq-savant-1-5"
     },
     {
       "rank": 19,
-      "model": "GLM-5.4 (max)",
-      "vendor": "Z.ai",
-      "score": 37,
-      "slug": "glm-5-4"
-    },
-    {
-      "rank": 20,
       "model": "Muse Ember 1.1 (max)",
       "vendor": "Meta",
       "score": 37,
       "slug": "muse-ember-1-1"
+    },
+    {
+      "rank": 20,
+      "model": "GLM-5.4 (max)",
+      "vendor": "Z.ai",
+      "score": 37,
+      "slug": "glm-5-4"
     },
     {
       "rank": 21,
@@ -155,7 +155,7 @@
       "rank": 22,
       "model": "Step 5",
       "vendor": "StepFun",
-      "score": 36,
+      "score": 37,
       "slug": "step-5"
     },
     {
@@ -167,23 +167,23 @@
     },
     {
       "rank": 24,
-      "model": "Claude Haiku 5.5 (max)",
-      "vendor": "Anthropic",
-      "score": 34,
-      "slug": "claude-haiku-5-5"
-    },
-    {
-      "rank": 25,
       "model": "Grok 4.7 (xhigh)",
       "vendor": "SpaceXAI",
       "score": 34,
       "slug": "grok-4-7"
     },
     {
+      "rank": 25,
+      "model": "Claude Haiku 5.5 (max)",
+      "vendor": "Anthropic",
+      "score": 34,
+      "slug": "claude-haiku-5-5"
+    },
+    {
       "rank": 26,
       "model": "Mistral 5 Nano (max)",
       "vendor": "Mistral",
-      "score": 33,
+      "score": 34,
       "slug": "mistral-5-0-nano"
     },
     {
@@ -204,7 +204,7 @@
       "rank": 29,
       "model": "Ling 3.2 Flash",
       "vendor": "InclusionAI",
-      "score": 29,
+      "score": 30,
       "slug": "ling-3-2-flash"
     },
     {
