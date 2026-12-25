@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>评测基准图谱：AA Index 与 2026-12 新模型基准 | LLM Release Timeline</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .back-link {
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+    .back-link a { color: var(--text-secondary); }
+    .toc-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .toc-nav a {
+      font-size: 13px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      background: var(--bg-secondary);
+      transition: all 0.15s;
+    }
+    .toc-nav a:hover {
+      color: var(--accent-primary);
+      border-color: var(--accent-primary);
+    }
+    .bench-section {
+      max-width: 1360px;
+      margin: 0 auto 32px;
+      scroll-margin-top: 16px;
+    }
+    .bench-section h2 {
+      font-size: 18px;
+      margin: 28px 0 8px;
+      color: var(--text-primary);
+    }
+    .bench-section h3 {
+      font-size: 15px;
+      margin: 20px 0 8px;
+      color: var(--text-primary);
+    }
+    .section-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin: 6px 0 14px;
+    }
+    .section-note {
+      font-size: 12px;
+      color: var(--text-tertiary);
+      line-height: 1.65;
+      margin-top: 10px;
+    }
+    /* 四大维度概览卡片 */
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 12px 0 16px;
+    }
+    .pillar-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 12px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .pillar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .pillar-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .pillar-weight {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-primary);
+    }
+    .pillar-list {
+      list-style: none;
+      font-size: 12px;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .pillar-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .pillar-subw {
+      color: var(--text-tertiary);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    /* 干净可读的表格排版：覆盖主表 1400px 宽度下限 */
+    .table-wrapper table { min-width: 0; }
+    .bench-section th,
+    .bench-section td {
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.5;
+      vertical-align: middle;
+    }
+    .bench-section th:first-child,
+    .bench-section td:first-child {
+      position: static;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+    td.nowrap { white-space: nowrap; }
+    td.num {
+      white-space: nowrap;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    td.muted {
+      white-space: nowrap;
+      color: var(--text-secondary);
+    }
+    .ref-bar {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 14px 18px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-top: 24px;
+    }
+    .trend-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .trend-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .trend-card h3 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      color: var(--text-primary);
+    }
+    .trend-card p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    @media (max-width: 960px) {
+      .pillar-grid { grid-template-columns: repeat(2, 1fr); }
+      .trend-list { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .pillar-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <h1>评测基准图谱</h1>
+        <span class="back-link">
+          <a href="./">← 返回时间线</a>　<a href="aa-ranking.html">列排名依据</a>　<a href="aa-editorial.html">AA 简史与争议</a>　<a href="aa-vendors.html">厂商名录</a>
+        </span>
+      </div>
+      <p class="subtitle">Artificial Analysis Intelligence Index 现役（v5.1）与历史基准，及 2026-12 新发布模型高频引用的前沿基准</p>
+      <p class="models">
+        截至 2026-12-25 · 所有基准名称均可点击跳转一手出处；如需检索全量基准与模型卡采用统计，可查阅
+        <a class="model-link" href="https://benchmark-radar.org/" target="_blank" rel="noopener">Benchmark Radar</a>。
+      </p>
+      <nav class="toc-nav" aria-label="页面导航">
+        <a href="#aa-current">一、AA 现役基准（v5.1）</a>
+        <a href="#aa-history">二、AA 历史退役基准</a>
+        <a href="#dec-2026-models">三、2026-12 新模型速览</a>
+        <a href="#dec-2026-benchmarks">四、2026-12 前沿基准（AA 外）</a>
+        <a href="#trends">五、演进主线</a>
+      </nav>
+    </header>
+
+    <!-- 一、AA Index 现役基准 -->
+    <section id="aa-current" class="bench-section">
+      <h2>一、AA Intelligence Index 现役基准（v5.1 / v5.1.1）</h2>
+      <p class="section-desc">
+        <a class="model-link" href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">AA Intelligence Index</a>
+        于 2026-12-19 升级至 <strong>v5.1</strong>（v5.1.1 将终端类统一切至 <code>mini-swe-agent 3.1.0</code>）。总分由 <strong>4 大等权维度 × 9 项基准</strong>构成，私有权重约 60%，全量按标准化“裸模型”口径评测。
+      </p>
+
+      <div class="pillar-grid">
+        <div class="pillar-card">
+          <div class="pillar-head"><span class="pillar-title">知识工作</span><span class="pillar-weight">25%</span></div>
+          <ul class="pillar-list">
+            <li><span>AA-Briefcase v1.1</span><span class="pillar-subw">15%</span></li>
+            <li><span>AutomationBench-AA v1.5</span><span class="pillar-subw">5%</span></li>
+            <li><span>GDP.pdf v1.1</span><span class="pillar-subw">5%</span></li>
+          </ul>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-head"><span class="pillar-title">编程</span><span class="pillar-weight">25%</span></div>
+          <ul class="pillar-list">
+            <li><span>FrontierCode-AA 2.0</span><span class="pillar-subw">15%</span></li>
+            <li><span>Terminal-Bench 4.1</span><span class="pillar-subw">10%</span></li>
+          </ul>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-head"><span class="pillar-title">科学</span><span class="pillar-weight">25%</span></div>
+          <ul class="pillar-list">
+            <li><span>Terminal-Bench-Science 0.1</span><span class="pillar-subw">15%</span></li>
+            <li><span>FrontierPhysics</span><span class="pillar-subw">10%</span></li>
+          </ul>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-head"><span class="pillar-title">通用</span><span class="pillar-weight">25%</span></div>
+          <ul class="pillar-list">
+            <li><span>AA-Omniscience v1.1</span><span class="pillar-subw">15%</span></li>
+            <li><span>HLE-Diamond</span><span class="pillar-subw">10%</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>基准</th>
+              <th>维度</th>
+              <th>权重</th>
+              <th>年份</th>
+              <th>发起机构</th>
+              <th>数据 · 盲测</th>
+              <th>核心指标</th>
+              <th>测什么</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations/aa-briefcase" target="_blank" rel="noopener">AA-Briefcase v1.1</a></td>
+              <td class="muted">知识工作</td>
+              <td class="num">15%</td>
+              <td class="muted">2026</td>
+              <td class="muted">Artificial Analysis</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">Elo / 排版 Elo</td>
+              <td>数周跨度职场项目与高管交付物</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations/automationbench-aa" target="_blank" rel="noopener">AutomationBench-AA v1.5</a></td>
+              <td class="muted">知识工作</td>
+              <td class="num">5%</td>
+              <td class="muted">2026</td>
+              <td class="muted">AutomationBench / AA</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">终态通过率</td>
+              <td>企业多应用 SaaS 与 API 跨系统流转</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations/gdp-pdf" target="_blank" rel="noopener">GDP.pdf v1.1</a></td>
+              <td class="muted">知识工作</td>
+              <td class="num">5%</td>
+              <td class="muted">2026</td>
+              <td class="muted">Surge AI / AA</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">Rubric 分</td>
+              <td>沙箱内多页财报、合同 PDF 图文推理</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations/frontiercode-2-0" target="_blank" rel="noopener">FrontierCode-AA 2.0</a></td>
+              <td class="muted">编程</td>
+              <td class="num">15%</td>
+              <td class="muted">2026</td>
+              <td class="muted">Cognition</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">可合并率</td>
+              <td>真实仓库可合并级 PR 与工程规范</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/harbor-framework/terminal-bench" target="_blank" rel="noopener">Terminal-Bench 4.1</a></td>
+              <td class="muted">编程</td>
+              <td class="num">10%</td>
+              <td class="muted">2026</td>
+              <td class="muted">Laude / Stanford</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">终态通过率</td>
+              <td>容器终端内长程开发、运维与排错</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/harbor-framework/terminal-bench-science" target="_blank" rel="noopener">Terminal-Bench-Science 0.1</a></td>
+              <td class="muted">科学</td>
+              <td class="num">15%</td>
+              <td class="muted">2026</td>
+              <td class="muted">Stanford 等</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">终态通过率</td>
+              <td>跨学科一线科研终端数据与计算管线</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations/frontierphysics" target="_blank" rel="noopener">FrontierPhysics</a></td>
+              <td class="muted">科学</td>
+              <td class="num">10%</td>
+              <td class="muted">2026</td>
+              <td class="muted">BenchFlow</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">Rubric 分</td>
+              <td>物理文献调研、数值仿真与手稿评审</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations/omniscience" target="_blank" rel="noopener">AA-Omniscience v1.1</a></td>
+              <td class="muted">通用</td>
+              <td class="num">15%</td>
+              <td class="muted">2026</td>
+              <td class="muted">Artificial Analysis</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">准确+无幻觉</td>
+              <td>跨领域事实问答，奖励拒答、重罚幻觉</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2501.14249" target="_blank" rel="noopener">HLE-Diamond</a></td>
+              <td class="muted">通用</td>
+              <td class="num">10%</td>
+              <td class="muted">2026</td>
+              <td class="muted">CAIS / Scale AI</td>
+              <td class="nowrap">精选 · 公开</td>
+              <td class="nowrap">准确率</td>
+              <td>HLE 千题精选（含图文）极难学术问答</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="section-note">
+        注：v5.1 与 v5.0 分数不可直比（AA 另设基于 IRT 的 Progress Index v1 追踪跨代演进）；主指数不含纯数学与写作，补充榜见<a href="aa-ranking.html#supplement-rankings">列排名依据</a>。
+      </p>
+    </section>
+
+    <!-- 二、AA Index 历史基准 -->
+    <section id="aa-history" class="bench-section">
+      <h2>二、AA Intelligence Index 版本沿革与历史退役基准</h2>
+      <p class="section-desc">
+        自 2024 年初代 Quality Index 至 2026-12 的 v5.1.1，AA 历经九次版本迭代（争议与背景详参<a href="aa-editorial.html">AA 简史与争议</a>）。
+      </p>
+
+      <h3>版本里程碑（v1.0 → v5.1.1）</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>版本</th>
+              <th>时期</th>
+              <th>新增基准</th>
+              <th>移除基准</th>
+              <th>结构变化</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>v1.0–1.3</td>
+              <td class="muted">2024-01 ~ 2025-02</td>
+              <td>MMLU、HumanEval、GPQA、MATH-500、AIME 24</td>
+              <td>—</td>
+              <td>公开学术基准加权平均</td>
+            </tr>
+            <tr>
+              <td>v2.0–2.2</td>
+              <td class="muted">2025-02 ~ 2025-09</td>
+              <td>MMLU-Pro、LiveCodeBench、SciCode、HLE、IFBench、AIME 25、AA-LCR</td>
+              <td>MATH-500、AIME 24</td>
+              <td>淘汰饱和旧题，引入长上下文</td>
+            </tr>
+            <tr>
+              <td>v3.0</td>
+              <td class="muted">2025-09 ~ 2025-12</td>
+              <td>Terminal-Bench Hard、τ²-Bench Telecom</td>
+              <td>—</td>
+              <td>首次纳入沙箱 Agent 评测</td>
+            </tr>
+            <tr>
+              <td>v4.0–4.1</td>
+              <td class="muted">2026-01 ~ 2026-09</td>
+              <td>GDPval-AA、AA-Omniscience、CritPt、τ³-Banking</td>
+              <td>MMLU-Pro、LiveCodeBench、AIME 25、IFBench</td>
+              <td>纯数学清零；四类 25%→Agent 34%</td>
+            </tr>
+            <tr>
+              <td>v4.2–4.3</td>
+              <td class="muted">2026-09 ~ 2026-10</td>
+              <td>AA-Briefcase、GDP.pdf、AutomationBench-AA</td>
+              <td>GPQA Diamond、τ³-Banking</td>
+              <td>GPT-6 风波后重标；私有占 45%</td>
+            </tr>
+            <tr>
+              <td>v5.0</td>
+              <td class="muted">2026-10 ~ 2026-12</td>
+              <td>FrontierCode 2.0、Terminal-Bench-Science、HLE-Diamond</td>
+              <td>GDPval-AA、SciCode、AA-LCR、原版 HLE</td>
+              <td>四类重回 25%；私有占 60%</td>
+            </tr>
+            <tr>
+              <td>v5.1 / 5.1.1</td>
+              <td class="muted">2026-12 至今</td>
+              <td>FrontierPhysics；升级 TB 4.1、AB 1.5、GDP 1.1</td>
+              <td>CritPt v2</td>
+              <td>终端切 mini-swe-agent 3.1</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>已退役 / 已被新版替代的基准（15 项）</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>基准</th>
+              <th>在榜版本</th>
+              <th>年份</th>
+              <th>领域</th>
+              <th>发起机构</th>
+              <th>数据 · 盲测</th>
+              <th>核心指标</th>
+              <th>退役去向</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2009.03300" target="_blank" rel="noopener">MMLU</a></td>
+              <td class="muted">v1.x</td>
+              <td class="muted">2020</td>
+              <td class="muted">综合知识</td>
+              <td class="muted">UC Berkeley</td>
+              <td class="nowrap">整合 · 公开</td>
+              <td class="nowrap">准确率</td>
+              <td>饱和 → MMLU-Pro</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2107.03374" target="_blank" rel="noopener">HumanEval</a></td>
+              <td class="muted">v1.x</td>
+              <td class="muted">2021</td>
+              <td class="muted">代码补全</td>
+              <td class="muted">OpenAI</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">pass@k</td>
+              <td>饱和 → LiveCodeBench</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://huggingface.co/datasets/HuggingFaceH4/MATH-500" target="_blank" rel="noopener">MATH-500</a></td>
+              <td class="muted">v1.0–2.0</td>
+              <td class="muted">2023</td>
+              <td class="muted">竞赛数学</td>
+              <td class="muted">OpenAI</td>
+              <td class="nowrap">精选 · 公开</td>
+              <td class="nowrap">准确率</td>
+              <td>饱和，v2.1 移除</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://maa.org/math-competitions/american-invitational-mathematics-examination-aime" target="_blank" rel="noopener">AIME 2024 / 2025</a></td>
+              <td class="muted">v1.0–3.0</td>
+              <td class="muted">2024</td>
+              <td class="muted">竞赛数学</td>
+              <td class="muted">MAA</td>
+              <td class="nowrap">竞赛 · 盲测</td>
+              <td class="nowrap">pass@1</td>
+              <td>v4.0 纯数学清零</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2406.01574" target="_blank" rel="noopener">MMLU-Pro</a></td>
+              <td class="muted">v2.x–3.0</td>
+              <td class="muted">2024</td>
+              <td class="muted">综合推理</td>
+              <td class="muted">滑铁卢大学等</td>
+              <td class="nowrap">整合 · 公开</td>
+              <td class="nowrap">准确率</td>
+              <td>→ AA-Omniscience</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/LiveCodeBench/LiveCodeBench" target="_blank" rel="noopener">LiveCodeBench</a></td>
+              <td class="muted">v2.x–3.0</td>
+              <td class="muted">2024</td>
+              <td class="muted">算法编程</td>
+              <td class="muted">UCB / MIT 等</td>
+              <td class="nowrap">动态 · 时间戳</td>
+              <td class="nowrap">pass@1</td>
+              <td>v4.0 转向工程 Agent</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/allenai/IFBench" target="_blank" rel="noopener">IFBench</a></td>
+              <td class="muted">v2.1–4.0</td>
+              <td class="muted">2025</td>
+              <td class="muted">指令遵循</td>
+              <td class="muted">AllenAI</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">约束满足率</td>
+              <td>v4.1 让位于 Agent</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2311.12022" target="_blank" rel="noopener">GPQA Diamond</a></td>
+              <td class="muted">v1.x–4.1</td>
+              <td class="muted">2023</td>
+              <td class="muted">科学问答</td>
+              <td class="muted">NYU 等</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">准确率</td>
+              <td>破 90% 饱和，v4.2 移除</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/sierra-research/tau2-bench" target="_blank" rel="noopener">τ²-Bench / τ³-Banking</a></td>
+              <td class="muted">v3.0–4.2</td>
+              <td class="muted">2024</td>
+              <td class="muted">对话工具</td>
+              <td class="muted">Sierra 等</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">Pass^k</td>
+              <td>→ AutomationBench-AA</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning" target="_blank" rel="noopener">AA-LCR</a></td>
+              <td class="muted">v2.2–4.3</td>
+              <td class="muted">2025</td>
+              <td class="muted">长上下文</td>
+              <td class="muted">Artificial Analysis</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">准确率</td>
+              <td>v5.0 退出，转 GDP.pdf</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations/gdpval" target="_blank" rel="noopener">GDPval-AA</a></td>
+              <td class="muted">v4.0–4.3</td>
+              <td class="muted">2025</td>
+              <td class="muted">知识工作</td>
+              <td class="muted">OpenAI / AA</td>
+              <td class="nowrap">新建 · 盲评</td>
+              <td class="nowrap">Elo</td>
+              <td>→ AA-Briefcase</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/scicode-bench/SciCode" target="_blank" rel="noopener">SciCode</a></td>
+              <td class="muted">v2.x–4.3</td>
+              <td class="muted">2024</td>
+              <td class="muted">科研编码</td>
+              <td class="muted">UIUC 等</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">单测通过率</td>
+              <td>→ Terminal-Bench-Science</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2501.14249" target="_blank" rel="noopener">HLE（原版）</a></td>
+              <td class="muted">v2.x–4.3</td>
+              <td class="muted">2025</td>
+              <td class="muted">前沿学术</td>
+              <td class="muted">CAIS / Scale AI</td>
+              <td class="nowrap">新建 · 公开+私有</td>
+              <td class="nowrap">准确率</td>
+              <td>→ HLE-Diamond</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2509.26574" target="_blank" rel="noopener">CritPt（v1 / v2）</a></td>
+              <td class="muted">v4.0–5.0</td>
+              <td class="muted">2025</td>
+              <td class="muted">物理推理</td>
+              <td class="muted">CritPt / AA</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">准确率</td>
+              <td>→ FrontierPhysics</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2601.11868" target="_blank" rel="noopener">Terminal-Bench（Hard–4.0）</a></td>
+              <td class="muted">v3.0–5.0</td>
+              <td class="muted">2025</td>
+              <td class="muted">终端编程</td>
+              <td class="muted">Laude / Stanford</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">终态通过率</td>
+              <td>原地升级至 4.1</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 三、2026-12 新发布模型基准速览 -->
+    <section id="dec-2026-models" class="bench-section">
+      <h2>三、2026-12 新发布模型引用基准速览</h2>
+      <p class="section-desc">
+        对应本仓库 <a href="./">主表</a> <code>26-Dec</code> 收录模型，列出各家公告、System Card 与同期测评中的重点基准。
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>模型（2026-12）</th>
+              <th>厂商</th>
+              <th>重合 AA 的基准</th>
+              <th>AA 外重点基准</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Claude Opus 5.6 / Sonnet 5.6</td>
+              <td class="muted">Anthropic</td>
+              <td>Terminal-Bench 4.1、FrontierCode 2.0、TB-Science 0.1</td>
+              <td>BenchCAD 2.1、OSWorld 2.1、DataAnalyticsBench</td>
+            </tr>
+            <tr>
+              <td>GPT-6.3 Astra</td>
+              <td class="muted">OpenAI</td>
+              <td>Terminal-Bench 4.1、TB-Science 0.1、FrontierCode 2.0</td>
+              <td>Vals Index、Vals Code Migration、Harvey Legal、Julius DeepFinance、DataAnalyticsBench</td>
+            </tr>
+            <tr>
+              <td>Gemini Helium</td>
+              <td class="muted">Google</td>
+              <td>AA-Briefcase、AutomationBench 1.5、TB 4.1、TB-Science、HLE-Diamond</td>
+              <td>Agents' Last Exam、SWE-sweep、GraphWalks、MKA、Video-MME-v2</td>
+            </tr>
+            <tr>
+              <td>Muse Ember 1.1 / Glimmer 1.5</td>
+              <td class="muted">Meta</td>
+              <td>AutomationBench-AA、Terminal-Bench 4.0</td>
+              <td>DeepSWE、Agents' Last Exam、Vals Index、Vibe Code Bench、BioTIER、DataAnalyticsBench</td>
+            </tr>
+            <tr>
+              <td>Kimi K3.2 Flash</td>
+              <td class="muted">Kimi-Moonshot</td>
+              <td>AutomationBench-AA、GDP.pdf 1.1</td>
+              <td>APEX-Agents、OSWorld 2.1、SWE-sweep、GPQA Diamond</td>
+            </tr>
+            <tr>
+              <td>MiniMax-M4</td>
+              <td class="muted">MiniMax</td>
+              <td>FrontierCode 2.0</td>
+              <td>Vals Index、DataAnalyticsBench、GPQA Diamond</td>
+            </tr>
+            <tr>
+              <td>GLM-5.4</td>
+              <td class="muted">GLM-Z.ai</td>
+              <td>Terminal-Bench 4.1</td>
+              <td>Arena WebDev、DataAnalyticsBench</td>
+            </tr>
+            <tr>
+              <td>DeepSeek V4.1 Flash 1214</td>
+              <td class="muted">DeepSeek</td>
+              <td>AA Index</td>
+              <td>Vals Index、Requesty Coding</td>
+            </tr>
+            <tr>
+              <td>Amazon Ergo</td>
+              <td class="muted">Amazon</td>
+              <td>Terminal-Bench 4.0</td>
+              <td>DeepSWE、FrontierSWE v2</td>
+            </tr>
+            <tr>
+              <td>Ling 3.2 Flash</td>
+              <td class="muted">Ant-Group</td>
+              <td>Terminal-Bench 4.1</td>
+              <td>OmniDocBench 1.5</td>
+            </tr>
+            <tr>
+              <td>Mistral 5 Flash / Qwen4 35B / Solar Mini 4.5</td>
+              <td class="muted">Mistral / Qwen / Upstage</td>
+              <td>AA Index</td>
+              <td>DataAnalyticsBench、Vals Index</td>
+            </tr>
+            <tr>
+              <td>Nanbeige4.3 / MiniCPM5</td>
+              <td class="muted">Boss-Nanbeige / OpenBMB</td>
+              <td>Terminal-Bench 4.0、AutomationBench</td>
+              <td>DeepSWE、SWE-bench Pro、SWE-bench Verified、LiveCodeBench v6、MATH-500、AIME</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 四、2026-12 高频前沿基准详解（AA 外） -->
+    <section id="dec-2026-benchmarks" class="bench-section">
+      <h2>四、2026-12 新模型高频前沿基准（AA Index 之外，20 项）</h2>
+      <p class="section-desc">
+        按「编程 → 经济与行业 → GUI/空间/多模态 → 长上下文与安全」排列，与表一保持同一字段格式。
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>基准</th>
+              <th>领域</th>
+              <th>年份</th>
+              <th>发起机构</th>
+              <th>数据 · 盲测</th>
+              <th>核心指标</th>
+              <th>测什么</th>
+              <th>2026-12 引用模型</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a class="model-link" href="https://github.com/datacurve-ai/deep-swe" target="_blank" rel="noopener">DeepSWE</a></td>
+              <td class="muted">软件工程</td>
+              <td class="muted">2026</td>
+              <td class="muted">Datacurve AI</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">pass@1</td>
+              <td>多语言原创仓库任务，规避历史 PR 污染</td>
+              <td>Muse Glimmer 1.5、Amazon Ergo、Nanbeige4.3</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://www.frontierswe.com" target="_blank" rel="noopener">FrontierSWE v2</a></td>
+              <td class="muted">系统工程</td>
+              <td class="muted">2026</td>
+              <td class="muted">Proximal / Epoch</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">性能达标率</td>
+              <td>最长 20h 预算的编译器与性能攻坚</td>
+              <td>Amazon Ergo</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/facebookresearch/swe-sweep" target="_blank" rel="noopener">SWE-sweep</a></td>
+              <td class="muted">漏洞发现</td>
+              <td class="muted">2026</td>
+              <td class="muted">Meta FAIR 等</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">修复通过率</td>
+              <td>无 Issue 提示下自主发现并修复 Bug</td>
+              <td>Gemini Helium、Kimi K3.2 Flash</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/ScaleAI/SWE-bench_Pro" target="_blank" rel="noopener">SWE-bench Pro</a></td>
+              <td class="muted">软件工程</td>
+              <td class="muted">2025</td>
+              <td class="muted">Scale AI</td>
+              <td class="nowrap">采集 · 公开+私有</td>
+              <td class="nowrap">% Resolved</td>
+              <td>商业与强开源协议仓库多文件修改</td>
+              <td>Nanbeige4.3</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://www.vals.ai/benchmarks" target="_blank" rel="noopener">Vals Code Migration</a></td>
+              <td class="muted">代码迁移</td>
+              <td class="muted">2026</td>
+              <td class="muted">Vals AI</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">通过率 + $/task</td>
+              <td>完整旧项目跨语言重写（含 COBOL）</td>
+              <td>GPT-6.3 Astra</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://www.vals.ai/benchmarks" target="_blank" rel="noopener">Vibe Code Bench</a></td>
+              <td class="muted">全栈建站</td>
+              <td class="muted">2026</td>
+              <td class="muted">Vals AI</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">端到端通过率</td>
+              <td>从零构建并多轮迭代可运行 Web 应用</td>
+              <td>Muse Ember 1.1</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://lmarena.ai/" target="_blank" rel="noopener">Arena WebDev</a></td>
+              <td class="muted">前端审美</td>
+              <td class="muted">2024</td>
+              <td class="muted">LMArena</td>
+              <td class="nowrap">众包 · 盲评</td>
+              <td class="nowrap">Elo</td>
+              <td>人类盲投对比实时渲染前端交互质量</td>
+              <td>GLM-5.4</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/rdi-berkeley/agents-last-exam" target="_blank" rel="noopener">Agents' Last Exam</a></td>
+              <td class="muted">数字劳动力</td>
+              <td class="muted">2026</td>
+              <td class="muted">UCB RDI / Snorkel</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">交付完成率</td>
+              <td>跨 55 行业虚拟机端到端职场交付验收</td>
+              <td>Gemini Helium、Muse Glimmer 1.5</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">APEX-Agents</a></td>
+              <td class="muted">专业服务</td>
+              <td class="muted">2026</td>
+              <td class="muted">Mercor</td>
+              <td class="nowrap">新建 · 公开+私有</td>
+              <td class="nowrap">任务得分</td>
+              <td>跨月多文件模拟办公环境长程协作</td>
+              <td>Kimi K3.2 Flash</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://www.vals.ai/benchmarks" target="_blank" rel="noopener">Vals Index</a></td>
+              <td class="muted">经济效用</td>
+              <td class="muted">2025</td>
+              <td class="muted">Vals AI</td>
+              <td class="nowrap">聚合 · 私有</td>
+              <td class="nowrap">加权分 + $/task</td>
+              <td>按美国 GDP 加权金融、编程、法律、税务</td>
+              <td>GPT-6.3 Astra、MiniMax-M4、DeepSeek V4.1、Mistral 5</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://www.harvey.ai/" target="_blank" rel="noopener">Harvey Legal Bench</a></td>
+              <td class="muted">法律实务</td>
+              <td class="muted">2026</td>
+              <td class="muted">Harvey</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">Rubric + $/task</td>
+              <td>律所多步案卷审查、起草与幻觉核查</td>
+              <td>GPT-6.3 Astra</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://juliusresearch.ai/" target="_blank" rel="noopener">Julius DeepFinance</a></td>
+              <td class="muted">投行金融</td>
+              <td class="muted">2026</td>
+              <td class="muted">Julius Research</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">综合分 + $/task</td>
+              <td>对标 20–30h 并购尽调与财务建模</td>
+              <td>GPT-6.3 Astra</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://plotly.com/" target="_blank" rel="noopener">DataAnalyticsBench</a></td>
+              <td class="muted">数据分析</td>
+              <td class="muted">2026</td>
+              <td class="muted">Plotly / Mila</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">答对题数 (/43)</td>
+              <td>脏数据清洗、SQL 纠错与统计陷阱</td>
+              <td>Claude 5.6、GPT-6.3、MiniMax-M4、GLM-5.4、Mistral 5 等</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/xlang-ai/OSWorld" target="_blank" rel="noopener">OSWorld v2.1</a></td>
+              <td class="muted">桌面 GUI</td>
+              <td class="muted">2024</td>
+              <td class="muted">Xlang AI 等</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">成功率 (strict)</td>
+              <td>真实操作系统桌面多应用键鼠操作</td>
+              <td>Claude 5.6、Kimi K3.2 Flash</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/BenchCAD/BenchCAD-main" target="_blank" rel="noopener">BenchCAD 2.1</a></td>
+              <td class="muted">3D 空间</td>
+              <td class="muted">2026</td>
+              <td class="muted">BenchCAD-org</td>
+              <td class="nowrap">新建 · 公开+私有</td>
+              <td class="nowrap">几何通过率</td>
+              <td>ISO/ASME 工业零件图像转 3D CadQuery</td>
+              <td>Claude Opus 5.6、Sonnet 5.6</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://artificialanalysis.ai/evaluations" target="_blank" rel="noopener">MKA</a></td>
+              <td class="muted">视觉文档</td>
+              <td class="muted">2026</td>
+              <td class="muted">AA / DeepMind</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">Climb WSR</td>
+              <td>建筑图纸、原理图与影像等密集视觉任务</td>
+              <td>Gemini Helium</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/MME-Benchmarks/Video-MME-v2" target="_blank" rel="noopener">Video-MME-v2</a></td>
+              <td class="muted">视频理解</td>
+              <td class="muted">2026</td>
+              <td class="muted">Video-MME</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">Group Score</td>
+              <td>三层递进时序视频理解与题组一致性</td>
+              <td>Gemini Helium</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/opendatalab/OmniDocBench" target="_blank" rel="noopener">OmniDocBench 1.5</a></td>
+              <td class="muted">文档解析</td>
+              <td class="muted">2024</td>
+              <td class="muted">OpenDataLab</td>
+              <td class="nowrap">新建 · 公开</td>
+              <td class="nowrap">综合解析分</td>
+              <td>多栏 PDF 正文、表格与公式精准还原</td>
+              <td>Ling 3.2 Flash</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://huggingface.co/datasets/openai/graphwalks" target="_blank" rel="noopener">GraphWalks</a></td>
+              <td class="muted">长上下文</td>
+              <td class="muted">2025</td>
+              <td class="muted">OpenAI</td>
+              <td class="nowrap">合成 · 公开</td>
+              <td class="nowrap">BFS F1</td>
+              <td>256K–1M 窗口有向图多跳路径推理</td>
+              <td>Gemini Helium</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://arxiv.org/abs/2607.14479" target="_blank" rel="noopener">BioTIER</a></td>
+              <td class="muted">生物安全</td>
+              <td class="muted">2026</td>
+              <td class="muted">SecureBio</td>
+              <td class="nowrap">新建 · 私有</td>
+              <td class="nowrap">高危拒答率</td>
+              <td>区分高危生物风险与良性科研边界</td>
+              <td>Muse Glimmer 1.5</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 五、演进主线小结 -->
+    <section id="trends" class="bench-section">
+      <h2>五、2024 → 2026-12 评测演进三条主线</h2>
+      <div class="trend-list">
+        <div class="trend-card">
+          <h3>1. 从静态刷题到沙箱干活</h3>
+          <p>MMLU / HumanEval / MATH-500 退居小模型基线；主战场转向终端（Terminal-Bench）、桌面 GUI（OSWorld）、企业 SaaS（AutomationBench）与多小时交付项目。</p>
+        </div>
+        <div class="trend-card">
+          <h3>2. 防污染与不可审计的博弈</h3>
+          <p>AA v5.1 私有权重达 60%，AA 外新基准也普遍采用私有集或原创任务防背题；但审计权随之集中于评测方，公信力平衡仍具争议（见<a href="aa-editorial.html">AA 简史与争议</a>）。</p>
+        </div>
+        <div class="trend-card">
+          <h3>3. 全面分科并开始精算成本</h3>
+          <p>2026-12 发布会普遍并行展示空间/多模态（BenchCAD、MKA）、垂直行业（Harvey、DeepFinance）与单任务花费（$/task），性价比与高分并重。</p>
+        </div>
+      </div>
+
+      <div class="ref-bar">
+        <strong>延伸检索参考：</strong>
+        本页只收录 AA 主线与 2026-12 重点基准。如需检索全量 AI 基准目录、arXiv 每日新发基准、各实验室模型卡采用率（Model Card Adoption）及饱和度趋势，推荐查阅开源项目
+        <a class="model-link" href="https://benchmark-radar.org/" target="_blank" rel="noopener">Benchmark Radar</a>
+        与
+        <a class="model-link" href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">Artificial Analysis 官方方法论</a>。
+      </div>
+    </section>
+
+    <div class="footer">
+      <span class="source">数据来源：Artificial Analysis、Benchmark Radar、各基准一手项目页及 2026-12 模型发布公告</span>
+      <span><a href="./" class="model-link">返回时间线主页</a></span>
+    </div>
+  </div>
+</body>
+</html>
