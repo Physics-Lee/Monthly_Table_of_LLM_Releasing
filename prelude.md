@@ -3,7 +3,7 @@
 > 仿《史记》体例：三代不可纪年，作世表；春秋战国纪年，作年表；秦楚之际事繁变众，特作月表。
 > 本表同理——Transformer 之前（1948–2016）以**世代**记；ChatGPT 之前（2017–2022）以**年**记；此后（2022-11 起）以**月**记。
 
-## 世表 · Pre-Transformer Era（1948–2016）
+## 世表 · Genealogical Table · Pre-Transformer Era (1948–2016)
 
 > 记世代、不记年份。表中仅列语言建模主线；语音、视觉等背景条目以〔旁支〕标注，不入主线。
 
@@ -15,7 +15,7 @@
 
 〔旁支〕视觉与算力奠基同期：[AlexNet](https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)（2012）引爆深度学习；[ResNet](https://arxiv.org/abs/1512.03385)（2015）残差连接为 Transformer 所承；GPU/CUDA 大规模训练普及。〔旁支〕语音识别同期先行神经化：[CTC](https://www.cs.toronto.edu/~graves/icml_2006.pdf)（Graves，2006）、[深度 LSTM 声学模型](https://arxiv.org/abs/1303.5778)（Graves，2013）、[Deep Speech](https://arxiv.org/abs/1412.5567)（百度，2014）——声学端已换深度网络，语言端解码仍用 5-gram，两代技术同堂。
 
-## 年表 · Pre-ChatGPT Era（2017–2022）
+## 年表 · Yearly Table · Pre-ChatGPT Era (2017–2022)
 
 | Year | OpenAI | Meta | GLM-Z.ai | Google | NVIDIA | Baidu | Microsoft | Huawei | Stability | Open-Source | LLM-Applications |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -28,4 +28,4 @@
 
 注：年表仅收录月表中已有对应列、且在 ChatGPT 前存在公开发布的厂商；公司成立事件（如 Anthropic 2021 年成立）不计入。多尺寸系列在名称后括注各档（GPT-3 的 davinci 引擎即 175B 档；Codex 参数未官宣，仅分 cushman / davinci 两档）。
 
-## 月表 · ChatGPT Era（2022-11 起）
+## 月表 · Monthly Table of LLM Releases since the Rise of ChatGPT (2022-11–)
