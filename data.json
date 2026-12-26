@@ -6,6 +6,7 @@
     "Meta",
     "Kimi-Moonshot",
     "MiniMax",
+    "Ant-Group",
     "DeepSeek",
     "Qwen-Alibaba",
     "GLM-Z.ai",
@@ -14,7 +15,6 @@
     "Amazon",
     "xAI",
     "Tencent",
-    "Ant-Group",
     "Baidu",
     "Thinking Machines Lab",
     "Xiaomi",
@@ -78,6 +78,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -86,7 +87,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -158,6 +158,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -166,7 +167,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -229,6 +229,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -237,7 +238,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -305,6 +305,7 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -313,7 +314,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -399,6 +399,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -412,7 +413,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [
         {
           "name": "ERNIE Bot",
@@ -510,6 +510,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -518,7 +519,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -591,6 +591,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -599,7 +600,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -667,6 +667,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -680,7 +681,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -786,6 +786,7 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -794,7 +795,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [
         {
           "name": "ERNIE 3.5",
@@ -882,6 +882,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Bailing",
+          "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -903,12 +909,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Bailing",
-          "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -996,6 +996,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -1019,7 +1020,6 @@
           "url": "https://cloud.tencent.com.cn/document/product/1729/97765"
         }
       ],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1097,6 +1097,12 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "CodeFuse",
+          "url": "https://github.com/codefuse-ai"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -1110,12 +1116,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "CodeFuse",
-          "url": "https://github.com/codefuse-ai"
-        }
-      ],
       "Baidu": [
         {
           "name": "ERNIE 4.0",
@@ -1211,6 +1211,7 @@
           "url": "https://www.scmp.com/tech/big-tech/article/3240828/"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-LLM",
@@ -1256,7 +1257,6 @@
           "url": "https://cloud.tencent.com.cn/document/product/1729/97765"
         }
       ],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1365,6 +1365,12 @@
           "url": "https://www.reuters.com/technology/chinese-startup-minimax-launches-abab55-2023-12-05/"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Bailing 2.0",
+          "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -1382,12 +1388,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Bailing 2.0",
-          "url": "https://www.reuters.com/technology/ant-group-launches-ai-model-bailing-2023-07-18/"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1498,6 +1498,7 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-MoE",
@@ -1516,7 +1517,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1634,6 +1634,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Math",
@@ -1661,7 +1662,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1762,6 +1762,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-VL",
@@ -1784,7 +1785,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -1892,6 +1892,7 @@
           "url": "https://www.minimax.io/news/abab65-series"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -1919,7 +1920,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2016,6 +2016,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V2",
@@ -2044,7 +2045,6 @@
       ],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2161,6 +2161,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -2179,7 +2180,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2267,6 +2267,7 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Coder-V2",
@@ -2299,7 +2300,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2376,6 +2376,7 @@
           "url": "https://www.scmp.com/tech/big-tech/article/3264825/"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -2394,7 +2395,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [
         {
           "name": "ERNIE 4.0 Turbo",
@@ -2514,6 +2514,12 @@
           "url": "https://www.minimax.io/news/video-01"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Zhixiaobao",
+          "url": "https://www.businesswire.com/news/home/20240904932587/en/Ant-Group-Launches-AI-Powered-Mobile-App-Zhixiaobao-at-2024-INCLUSIONConference-on-the-Bund"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -2544,12 +2550,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Zhixiaobao",
-          "url": "https://www.businesswire.com/news/home/20240904932587/en/Ant-Group-Launches-AI-Powered-Mobile-App-Zhixiaobao-at-2024-INCLUSIONConference-on-the-Bund"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2617,6 +2617,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "CodeFuse-CGM",
+          "url": "https://github.com/codefuse-ai"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [
@@ -2638,12 +2644,6 @@
         {
           "name": "Hunyuan-lite",
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "CodeFuse-CGM",
-          "url": "https://github.com/codefuse-ai"
         }
       ],
       "Baidu": [],
@@ -2745,6 +2745,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -2771,7 +2772,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -2884,6 +2884,7 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3",
@@ -2927,7 +2928,6 @@
       ],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -3054,6 +3054,7 @@
           "url": "https://github.com/MiniMax-AI/MiniMax-01"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-R1",
@@ -3085,7 +3086,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -3197,6 +3197,7 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "Janus-Pro",
@@ -3224,7 +3225,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -3311,6 +3311,16 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-Plus",
+          "url": "https://huggingface.co/inclusionAI"
+        },
+        {
+          "name": "Ling-Lite",
+          "url": "https://huggingface.co/inclusionAI"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3-0324",
@@ -3344,16 +3354,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Ling-Plus",
-          "url": "https://huggingface.co/inclusionAI"
-        },
-        {
-          "name": "Ling-Lite",
-          "url": "https://huggingface.co/inclusionAI"
-        }
-      ],
       "Baidu": [
         {
           "name": "ERNIE 4.5",
@@ -3497,6 +3497,7 @@
           "url": "https://www.minimax.io/news/minimax-speech-02"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -3520,7 +3521,6 @@
       ],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [
         {
           "name": "ERNIE 4.5 Turbo",
@@ -3646,6 +3646,16 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-lite-1.5",
+          "url": "https://huggingface.co/inclusionAI/Ling-lite-1.5"
+        },
+        {
+          "name": "Ming-Lite-Omni",
+          "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "DeepSeek-R1-0528",
@@ -3672,16 +3682,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Ling-lite-1.5",
-          "url": "https://huggingface.co/inclusionAI/Ling-lite-1.5"
-        },
-        {
-          "name": "Ming-Lite-Omni",
-          "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -3782,6 +3782,12 @@
           "url": "https://github.com/MiniMax-AI/MiniMax-01"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Ring-lite",
+          "url": "https://huggingface.co/inclusionAI/Ring-lite"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -3806,12 +3812,6 @@
         {
           "name": "Hunyuan-A13B",
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "Ring-lite",
-          "url": "https://huggingface.co/inclusionAI/Ring-lite"
         }
       ],
       "Baidu": [],
@@ -3919,6 +3919,12 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Ming-Lite-Omni-1.5",
+          "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -3963,12 +3969,6 @@
         {
           "name": "Hunyuan-TurboS",
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "Ming-Lite-Omni-1.5",
-          "url": "https://huggingface.co/inclusionAI/Ming-Lite-Omni"
         }
       ],
       "Baidu": [
@@ -4102,6 +4102,7 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.1",
@@ -4130,7 +4131,6 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -4233,6 +4233,7 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.1-Terminus",
@@ -4256,7 +4257,6 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
-      "Ant-Group": [],
       "Baidu": [
         {
           "name": "ERNIE X1.1",
@@ -4362,14 +4362,6 @@
         }
       ],
       "MiniMax": [],
-      "DeepSeek": [],
-      "Qwen-Alibaba": [],
-      "GLM-Z.ai": [],
-      "Mistral": [],
-      "StepFun": [],
-      "Amazon": [],
-      "xAI": [],
-      "Tencent": [],
       "Ant-Group": [
         {
           "name": "Ling-1T",
@@ -4384,6 +4376,14 @@
           "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-2.0"
         }
       ],
+      "DeepSeek": [],
+      "Qwen-Alibaba": [],
+      "GLM-Z.ai": [],
+      "Mistral": [],
+      "StepFun": [],
+      "Amazon": [],
+      "xAI": [],
+      "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -4496,6 +4496,7 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-Math-V2",
@@ -4527,7 +4528,6 @@
           "url": "https://cloud.tencent.cn/document/product/1729/104753"
         }
       ],
-      "Ant-Group": [],
       "Baidu": [
         {
           "name": "ERNIE 5.0",
@@ -4634,6 +4634,7 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "DeepSeek-V3.2",
@@ -4669,7 +4670,6 @@
       ],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -4819,6 +4819,12 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "AReaL-SEA",
+          "url": "https://huggingface.co/inclusionAI"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [],
       "GLM-Z.ai": [],
@@ -4827,12 +4833,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "AReaL-SEA",
-          "url": "https://huggingface.co/inclusionAI"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -4989,6 +4989,24 @@
           "url": "https://www.minimax.io/models/text"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Ring-2.5-1T",
+          "url": "https://huggingface.co/inclusionAI/Ring-2.5-1T"
+        },
+        {
+          "name": "Ling-2.5-1T",
+          "url": "https://huggingface.co/inclusionAI/Ling-2.5-1T"
+        },
+        {
+          "name": "Ming-flash-omni-2.0",
+          "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-2.0"
+        },
+        {
+          "name": "LLaDA2.1",
+          "url": "https://github.com/inclusionAI/LLaDA2.X"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -5029,24 +5047,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Ring-2.5-1T",
-          "url": "https://huggingface.co/inclusionAI/Ring-2.5-1T"
-        },
-        {
-          "name": "Ling-2.5-1T",
-          "url": "https://huggingface.co/inclusionAI/Ling-2.5-1T"
-        },
-        {
-          "name": "Ming-flash-omni-2.0",
-          "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-2.0"
-        },
-        {
-          "name": "LLaDA2.1",
-          "url": "https://github.com/inclusionAI/LLaDA2.X"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -5185,6 +5185,12 @@
           "url": "https://www.minimaxi.com/models/text/m27"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "AReaL-tau2",
+          "url": "https://huggingface.co/inclusionAI"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -5233,12 +5239,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "AReaL-tau2",
-          "url": "https://huggingface.co/inclusionAI"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -5394,6 +5394,16 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-2.6-flash",
+          "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-flash"
+        },
+        {
+          "name": "Ling-2.6-1T",
+          "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-1t"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "V4-Pro",
@@ -5441,16 +5451,6 @@
         {
           "name": "HY3-Preview",
           "url": "https://huggingface.co/tencent/Hy3-preview"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "Ling-2.6-flash",
-          "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-flash"
-        },
-        {
-          "name": "Ling-2.6-1T",
-          "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/#ling-26-1t"
         }
       ],
       "Baidu": [],
@@ -5599,6 +5599,12 @@
       "Meta": [],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Ring-2.6-1T",
+          "url": "https://m.ithome.com/html/948095.htm"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -5626,12 +5632,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Ring-2.6-1T",
-          "url": "https://m.ithome.com/html/948095.htm"
-        }
-      ],
       "Baidu": [
         {
           "name": "ERNIE 5.1",
@@ -5760,6 +5760,7 @@
           "url": "https://www.minimax.io/models/text/m3"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -5794,7 +5795,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -5952,6 +5952,7 @@
           "url": "https://www.minimax.io/blog/minimax-h3"
         }
       ],
+      "Ant-Group": [],
       "DeepSeek": [
         {
           "name": "V4-Flash-0731",
@@ -5970,7 +5971,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [],
       "Baidu": [],
       "Thinking Machines Lab": [
         {
@@ -6110,6 +6110,16 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-3.0-Flash",
+          "url": "https://huggingface.co/inclusionAI"
+        },
+        {
+          "name": "Ling-3.0-Tiny",
+          "url": "https://huggingface.co/inclusionAI"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "V4-Pro-0813",
@@ -6162,16 +6172,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Ling-3.0-Flash",
-          "url": "https://huggingface.co/inclusionAI"
-        },
-        {
-          "name": "Ling-3.0-Tiny",
-          "url": "https://huggingface.co/inclusionAI"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -6342,6 +6342,16 @@
         }
       ],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-3.0-flash-VL",
+          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-vl"
+        },
+        {
+          "name": "Ling-3.0-flash-Fin",
+          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-fin"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash",
@@ -6370,16 +6380,6 @@
         }
       ],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Ling-3.0-flash-VL",
-          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-vl"
-        },
-        {
-          "name": "Ling-3.0-flash-Fin",
-          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-fin"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [
@@ -6548,6 +6548,16 @@
           "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Ling 3.1 Flash",
+          "url": "https://artificialanalysis.ai/models/ling-3-1-flash"
+        },
+        {
+          "name": "Ling 3.1 Flash 1019",
+          "url": "https://artificialanalysis.ai/models/ling-3-1-flash-1019"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash 1017",
@@ -6570,16 +6580,6 @@
       "Amazon": [],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Ling 3.1 Flash",
-          "url": "https://artificialanalysis.ai/models/ling-3-1-flash"
-        },
-        {
-          "name": "Ling 3.1 Flash 1019",
-          "url": "https://artificialanalysis.ai/models/ling-3-1-flash-1019"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
@@ -6693,6 +6693,12 @@
       ],
       "Kimi-Moonshot": [],
       "MiniMax": [],
+      "Ant-Group": [
+        {
+          "name": "Ling-3.2-air",
+          "url": "https://artificialanalysis.ai/models/ling-3-2-air"
+        }
+      ],
       "DeepSeek": [],
       "Qwen-Alibaba": [
         {
@@ -6718,12 +6724,6 @@
         {
           "name": "Tencent Hy4 Flash",
           "url": "https://artificialanalysis.ai/models/tencent-hy4-flash"
-        }
-      ],
-      "Ant-Group": [
-        {
-          "name": "Ling-3.2-air",
-          "url": "https://artificialanalysis.ai/models/ling-3-2-air"
         }
       ],
       "Baidu": [
@@ -6854,6 +6854,12 @@
           "url": "https://artificialanalysis.ai/models/minimax-m4"
         }
       ],
+      "Ant-Group": [
+        {
+          "name": "Ling 3.2 Flash",
+          "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
+        }
+      ],
       "DeepSeek": [
         {
           "name": "DeepSeek V4.1 Flash 1214",
@@ -6891,12 +6897,6 @@
       ],
       "xAI": [],
       "Tencent": [],
-      "Ant-Group": [
-        {
-          "name": "Ling 3.2 Flash",
-          "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
-        }
-      ],
       "Baidu": [],
       "Thinking Machines Lab": [],
       "Xiaomi": [],
