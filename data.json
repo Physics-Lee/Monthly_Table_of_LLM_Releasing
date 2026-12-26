@@ -6858,6 +6858,10 @@
         {
           "name": "Ling 3.2 Flash",
           "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
+        },
+        {
+          "name": "Ling 3.3 Flash",
+          "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
         }
       ],
       "DeepSeek": [
