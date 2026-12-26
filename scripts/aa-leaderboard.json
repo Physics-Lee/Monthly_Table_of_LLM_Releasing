@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-25T03:14:44.259Z",
-  "lastChangedAt": "2026-12-24T03:31:28.509Z",
+  "fetchedAt": "2026-12-26T03:11:30.947Z",
+  "lastChangedAt": "2026-12-26T03:11:30.947Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -104,202 +104,209 @@
     },
     {
       "rank": 15,
+      "model": "Ling 3.3 Flash",
+      "vendor": "InclusionAI",
+      "score": 41,
+      "slug": "ling-3-3-flash"
+    },
+    {
+      "rank": 16,
       "model": "Muse Wonder (max)",
       "vendor": "Meta",
       "score": 40,
       "slug": "muse-wonder"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "model": "DeepSeek V4.1 Flash 1214 (max)",
       "vendor": "DeepSeek",
       "score": 40,
       "slug": "deepseek-v4-1-flash"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "model": "Qwen4 Max",
       "vendor": "Alibaba",
       "score": 39,
       "slug": "qwen4-max"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "model": "SubQ Savant 1.5",
       "vendor": "Subquadratic",
       "score": 38,
       "slug": "subq-savant-1-5"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model": "Muse Ember 1.1 (max)",
       "vendor": "Meta",
       "score": 37,
       "slug": "muse-ember-1-1"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "model": "GLM-5.4 (max)",
       "vendor": "Z.ai",
       "score": 37,
       "slug": "glm-5-4"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "model": "Mistral 5 Flash (max)",
       "vendor": "Mistral",
       "score": 37,
       "slug": "mistral-5-0-flash"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "model": "Step 5",
       "vendor": "StepFun",
       "score": 37,
       "slug": "step-5"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "model": "Amazon Ergo",
       "vendor": "Amazon",
       "score": 35,
       "slug": "amazon-ergo"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "model": "Grok 4.7 (xhigh)",
       "vendor": "SpaceXAI",
       "score": 34,
       "slug": "grok-4-7"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "model": "Claude Haiku 5.5 (max)",
       "vendor": "Anthropic",
       "score": 34,
       "slug": "claude-haiku-5-5"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "model": "Mistral 5 Nano (max)",
       "vendor": "Mistral",
       "score": 34,
       "slug": "mistral-5-0-nano"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "model": "Tencent Hy4",
       "vendor": "Tencent",
       "score": 32,
       "slug": "tencent-hy4"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "model": "Muse Glimmer 1.5 (xhigh)",
       "vendor": "Meta",
       "score": 31,
       "slug": "muse-glimmer-1-5"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "model": "Ling 3.2 Flash",
       "vendor": "InclusionAI",
       "score": 30,
       "slug": "ling-3-2-flash"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "model": "ERNIE 5.5 Flash Preview",
       "vendor": "Baidu",
       "score": 29,
       "slug": "ernie-5-5-flash"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "model": "Inkling 2 Small",
       "vendor": "Thinking Machines",
       "score": 28,
       "slug": "inkling-2-small"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "model": "MiMo-V2.6-Pro",
       "vendor": "Xiaomi",
       "score": 27,
       "slug": "mimo-v2-6-pro"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "model": "GLM-5.3-Flash (max)",
       "vendor": "Z.ai",
       "score": 26,
       "slug": "glm-5-3-flash"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "model": "Mistral Large 4 (high)",
       "vendor": "Mistral",
       "score": 24,
       "slug": "mistral-large-4"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "model": "GPT-6 Luna (max)",
       "vendor": "OpenAI",
       "score": 24,
       "slug": "gpt-6-luna"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "model": "Qwen4 35B A3B (xhigh)",
       "vendor": "Alibaba",
       "score": 24,
       "slug": "qwen4-35b-a3b"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "model": "Solar Mini 4.5",
       "vendor": "Upstage",
       "score": 23,
       "slug": "solar-mini-4-5"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "model": "Tencent Hy4 Flash",
       "vendor": "Tencent",
       "score": 22,
       "slug": "tencent-hy4-flash"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "model": "Inkling 2 Mini",
       "vendor": "Thinking Machines",
       "score": 19,
       "slug": "inkling-2-mini"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "model": "Beam 1.0",
       "vendor": "Reflection",
       "score": 15,
       "slug": "reflection-beam"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "model": "Nemotron 3.5 Super VL",
       "vendor": "NVIDIA",
       "score": 13,
       "slug": "nemotron-3-5-super-vl"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "model": "Command A+",
       "vendor": "Cohere",
       "score": 6,
       "slug": "command-a-plus"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "model": "North Mini Code",
       "vendor": "Cohere",
       "score": 3,
