@@ -80,6 +80,11 @@ const BENCHMARK_META = {
     label: 'Terminal-Bench 4.1',
     unit: '%',
     source: 'https://artificialanalysis.ai/evaluations/terminalbench-4-1'
+  },
+  'terminal-bench-science': {
+    label: 'Terminal-Bench-Science',
+    unit: '%',
+    source: 'https://artificialanalysis.ai/evaluations/terminal-bench-science'
   }
 };
 

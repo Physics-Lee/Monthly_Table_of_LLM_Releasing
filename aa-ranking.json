@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T07:38:53.427Z",
+  "fetchedAt": "2026-12-29T08:43:41.655Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -817,6 +817,301 @@
           "rank": 32
         }
       ]
+    },
+    "terminal-bench-science": {
+      "label": "Terminal-Bench-Science",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
+      "ranked": [
+        {
+          "column": "OpenAI",
+          "model": "GPT-6.3 Astra (Max)",
+          "score": 82.9,
+          "estimated": false,
+          "aaRank": 1,
+          "rank": 1
+        },
+        {
+          "column": "Anthropic",
+          "model": "Claude Opus 5.6 (Max, Default Fallback)",
+          "score": 80,
+          "estimated": false,
+          "aaRank": 3,
+          "rank": 2
+        },
+        {
+          "column": "Google",
+          "model": "Gemini 4 Neon (Xhigh)",
+          "score": 71.9,
+          "estimated": false,
+          "aaRank": 10,
+          "rank": 3
+        },
+        {
+          "column": "MiniMax",
+          "model": "MiniMax-M4 (Low)",
+          "score": 51,
+          "estimated": false,
+          "aaRank": 34,
+          "rank": 4
+        },
+        {
+          "column": "DeepSeek",
+          "model": "DeepSeek V4.1 Flash 1214 (Max)",
+          "score": 41.4,
+          "estimated": false,
+          "aaRank": 41,
+          "rank": 5
+        },
+        {
+          "column": "Ant-Group",
+          "model": "Ling 3.3 Flash",
+          "score": 39,
+          "estimated": false,
+          "aaRank": 45,
+          "rank": 6
+        },
+        {
+          "column": "Kimi-Moonshot",
+          "model": "Kimi K3.2 Flash (High)",
+          "score": 38.6,
+          "estimated": false,
+          "aaRank": 46,
+          "rank": 7
+        },
+        {
+          "column": "Meta",
+          "model": "Muse Wonder Full (Max)",
+          "score": 37.1,
+          "estimated": false,
+          "aaRank": 50,
+          "rank": 8
+        },
+        {
+          "column": "GLM-Z.ai",
+          "model": "GLM-5.4 (Max)",
+          "score": 24.8,
+          "estimated": false,
+          "aaRank": 65,
+          "rank": 9
+        },
+        {
+          "column": "Reflection",
+          "model": "Beam 2.0 (Pre-RL Checkpoint)",
+          "score": 23.3,
+          "estimated": false,
+          "aaRank": 68,
+          "rank": 10
+        },
+        {
+          "column": "Mistral",
+          "model": "Mistral 5 Flash (Max)",
+          "score": 23.3,
+          "estimated": false,
+          "aaRank": 70,
+          "rank": 10
+        },
+        {
+          "column": "Qwen-Alibaba",
+          "model": "Qwen4 Max",
+          "score": 23.3,
+          "estimated": false,
+          "aaRank": 71,
+          "rank": 10
+        },
+        {
+          "column": "StepFun",
+          "model": "Step 5",
+          "score": 22.9,
+          "estimated": false,
+          "aaRank": 72,
+          "rank": 13
+        },
+        {
+          "column": "Amazon",
+          "model": "Amazon Ergo",
+          "score": 20.5,
+          "estimated": false,
+          "aaRank": 73,
+          "rank": 14
+        },
+        {
+          "column": "Baidu",
+          "model": "ERNIE 5.5 Flash Preview",
+          "score": 13.3,
+          "estimated": false,
+          "aaRank": 82,
+          "rank": 15
+        },
+        {
+          "column": "xAI",
+          "model": "Grok 4.7 (Xhigh)",
+          "score": 13.3,
+          "estimated": false,
+          "aaRank": 83,
+          "rank": 15
+        },
+        {
+          "column": "Tencent",
+          "model": "Tencent Hy4",
+          "score": 12.9,
+          "estimated": false,
+          "aaRank": 84,
+          "rank": 17
+        },
+        {
+          "column": "Thinking Machines Lab",
+          "model": "Inkling 2 Small",
+          "score": 6.2,
+          "estimated": false,
+          "aaRank": 91,
+          "rank": 18
+        },
+        {
+          "column": "Nex-AGI",
+          "model": "Nex N3-Flash-Preview (max)",
+          "score": 6.2,
+          "estimated": false,
+          "aaRank": 92,
+          "rank": 18
+        },
+        {
+          "column": "Multiverse",
+          "model": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
+          "score": 6.2,
+          "estimated": false,
+          "aaRank": 93,
+          "rank": 18
+        },
+        {
+          "column": "Xiaomi",
+          "model": "MiMo-V2.6-Pro",
+          "score": 5.7,
+          "estimated": false,
+          "aaRank": 95,
+          "rank": 21
+        },
+        {
+          "column": "Agnes-Sapiens",
+          "model": "Agnes 2.5 Pro Theta",
+          "score": 3.8,
+          "estimated": false,
+          "aaRank": 103,
+          "rank": 22
+        },
+        {
+          "column": "JoyAI-JD",
+          "model": "JoyAI-VL-Preview",
+          "score": 3.8,
+          "estimated": false,
+          "aaRank": 104,
+          "rank": 22
+        },
+        {
+          "column": "Upstage",
+          "model": "Solar Mini 4.5",
+          "score": 3.3,
+          "estimated": false,
+          "aaRank": 108,
+          "rank": 24
+        },
+        {
+          "column": "Boss-Nanbeige",
+          "model": "Nanbeige4.3-33B",
+          "score": 1,
+          "estimated": false,
+          "aaRank": 122,
+          "rank": 25
+        },
+        {
+          "column": "Apodex-MiroMind",
+          "model": "Apodex 1.1",
+          "score": 0.5,
+          "estimated": false,
+          "aaRank": 123,
+          "rank": 26
+        },
+        {
+          "column": "SK-Telecom",
+          "model": "A.X-K2",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 126,
+          "rank": 27
+        },
+        {
+          "column": "Cohere",
+          "model": "Command A+",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 127,
+          "rank": 27
+        },
+        {
+          "column": "IBM",
+          "model": "Granite 4.2 30B",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 135,
+          "rank": 27
+        },
+        {
+          "column": "China-Mobile",
+          "model": "JT-4.1 Flash 236B A21B",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 140,
+          "rank": 27
+        },
+        {
+          "column": "EXAONE-LG",
+          "model": "K-EXAONE 2.0",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 141,
+          "rank": 27
+        },
+        {
+          "column": "MBZUAI",
+          "model": "K2 Horizon 0.9B",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 142,
+          "rank": 27
+        },
+        {
+          "column": "Liquid AI",
+          "model": "LFM3-1.7B",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 148,
+          "rank": 27
+        },
+        {
+          "column": "Korea-Telecom",
+          "model": "Mi:dm K 3.0 Pro",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 150,
+          "rank": 27
+        },
+        {
+          "column": "ModelBest-OpenBMB",
+          "model": "MiniCPM5-15B-A2.5B",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 151,
+          "rank": 27
+        },
+        {
+          "column": "NVIDIA",
+          "model": "Nemotron 3 Ultra 550B A55B (Reasoning)",
+          "score": 0,
+          "estimated": false,
+          "aaRank": 154,
+          "rank": 27
+        }
+      ]
     }
   },
   "missingVendors": [
@@ -845,5 +1140,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-29T07:38:53.510Z"
+  "generatedAt": "2026-12-29T08:43:41.734Z"
 }

@@ -35,7 +35,7 @@ const DEFAULT_URL = 'https://artificialanalysis.ai/leaderboards/models';
 const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 // Public single-benchmark score keys embedded in the leaderboard's Next.js RSC
 // payload (scores are 0..1 ratios on AA; stored here as 0..100 percentages).
-const BENCHMARK_KEYS = ['hle-diamond', 'terminalbench-4-1'];
+const BENCHMARK_KEYS = ['hle-diamond', 'terminalbench-4-1', 'terminal-bench-science'];
 
 // Guardrail bounds for the parsed snapshot. The floor is temporarily low:
 // AA's Intelligence Index v5.1 rollout (2026-12-19) left only 41 of 214 listed

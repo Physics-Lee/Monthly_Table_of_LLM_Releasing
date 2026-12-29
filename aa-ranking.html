@@ -29,6 +29,24 @@
       font-size: 12px;
       color: var(--text-tertiary);
       margin-top: 8px;
+      line-height: 1.65;
+    }
+    .rank-note a {
+      color: var(--text-secondary);
+      text-decoration: underline dotted;
+    }
+    .rank-note a:hover {
+      color: var(--accent-primary);
+    }
+    .rank-sources {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+    .rank-sources li {
+      margin: 2px 0;
+    }
+    .rank-sources strong {
+      color: var(--text-secondary);
     }
     .table-wrapper table { min-width: 0; }
     .rank-tabs {
@@ -117,7 +135,7 @@
           <tbody id="rankBody"></tbody>
         </table>
       </div>
-      <p class="rank-note" id="rankNote">同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。</p>
+      <div class="rank-note" id="rankNote">同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。</div>
     </div>
 
     <div class="rank-section">
@@ -216,10 +234,12 @@
       const benchmarks = data.benchmarks || {};
       const hle = benchmarks['hle-diamond'];
       const tb = benchmarks['terminalbench-4-1'];
+      const tbs = benchmarks['terminal-bench-science'];
 
       const indexByCol = new Map((data.ranked || []).map(item => [item.column, item]));
       const hleByCol = new Map((hle?.ranked || []).map(item => [item.column, item]));
       const tbByCol = new Map((tb?.ranked || []).map(item => [item.column, item]));
+      const tbsByCol = new Map((tbs?.ranked || []).map(item => [item.column, item]));
 
       const views = [
         {
@@ -231,10 +251,11 @@
           unit: '',
           compares: [
             ...(hle ? [{ header: 'HLE-Diamond', map: hleByCol, unit: '%' }] : []),
-            ...(tb ? [{ header: 'Terminal-Bench 4.1', map: tbByCol, unit: '%' }] : [])
+            ...(tb ? [{ header: 'Terminal-Bench 4.1', map: tbByCol, unit: '%' }] : []),
+            ...(tbs ? [{ header: 'TB-Science', map: tbsByCol, unit: '%' }] : [])
           ],
-          note: hle || tb
-            ? '主表厂商列顺序以此为准；同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。右侧并列两项公开单项均取该厂商在对应基准下的最高分模型（悬停分数可看具体模型，可能与综合最强模型不同）。'
+          note: hle || tb || tbs
+            ? '主表厂商列顺序以此为准；同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。右侧并列的公开单项均取该厂商在对应基准下的最高分模型（悬停分数可看具体模型，可能与综合最强模型不同）。'
             : '同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。'
         }
       ];
@@ -249,9 +270,15 @@
           unit: '%',
           compares: [
             { header: 'AA 综合分', map: indexByCol, unit: '' },
-            ...(tb ? [{ header: 'Terminal-Bench 4.1', map: tbByCol, unit: '%' }] : [])
+            ...(tb ? [{ header: 'Terminal-Bench 4.1', map: tbByCol, unit: '%' }] : []),
+            ...(tbs ? [{ header: 'TB-Science', map: tbsByCol, unit: '%' }] : [])
           ],
-          note: `仅作横向对比，不改变主表列顺序。公开学术题库（1,000 题 = 500 推理 + 500 知识，闭卷无工具）；其中 272 题含图片，纯文本模型仅看题干不看图但分母仍为 1,000。原页：<a href="${escapeHtml(hle.source)}" target="_blank" rel="noopener">AA · HLE-Diamond</a>。`
+          note: `仅作横向对比，不改变主表列顺序。公开学术题库（1,000 题 = 500 推理 + 500 知识）；其中 272 题含图片，纯文本模型仅看题干不看图但分母仍为 1,000。同题各榜口径对照：
+            <ul class="rank-sources">
+              <li><a href="${escapeHtml(hle.source)}" target="_blank" rel="noopener">Artificial Analysis（本表来源）</a>：<strong>裸模型（无工具）</strong>，统一官方 prompt 单轮作答 + LLM 判卷。</li>
+              <li><a href="https://lastexam.ai/" target="_blank" rel="noopener">lastexam.ai</a> / <a href="https://labs.scale.com/" target="_blank" rel="noopener">Scale Labs（CAIS/Scale 官方榜）</a>：分设 <strong>裸模型（无工具）</strong> 与 <strong>模型 + 工具（联网搜索 / 代码执行）</strong> 两条赛道。</li>
+              <li><a href="https://llm-stats.com/" target="_blank" rel="noopener">LLM Stats</a>：<strong>二手聚合</strong>（汇总官方榜、AA 及厂商自报，包含无工具与带工具多种口径）。</li>
+            </ul>`
         });
       }
 
@@ -265,9 +292,39 @@
           unit: '%',
           compares: [
             { header: 'AA 综合分', map: indexByCol, unit: '' },
-            ...(hle ? [{ header: 'HLE-Diamond', map: hleByCol, unit: '%' }] : [])
+            ...(hle ? [{ header: 'HLE-Diamond', map: hleByCol, unit: '%' }] : []),
+            ...(tbs ? [{ header: 'TB-Science', map: tbsByCol, unit: '%' }] : [])
           ],
-          note: `仅作横向对比，不改变主表列顺序。公开终端工程基准（66 项 Docker 沙箱任务，统一 <code>mini-swe-agent 3.1.0</code> 跑 3 轮取 pass@1 均值），侧重编程与 Agent 实操。原页：<a href="${escapeHtml(tb.source)}" target="_blank" rel="noopener">AA · Terminal-Bench 4.1</a>。`
+          note: `仅作横向对比，不改变主表列顺序。公开终端工程基准（66 项 Docker 沙箱任务，v4.1 强化验证器防作弊），侧重编程与 Agent 实操。同题各榜口径对照：
+            <ul class="rank-sources">
+              <li><a href="${escapeHtml(tb.source)}" target="_blank" rel="noopener">Artificial Analysis（本表来源）</a>：<strong>统一裸 harness</strong>（全员统一 <code>mini-swe-agent 3.1.0</code>，每题跑 3 轮取 pass@1 均值）。</li>
+              <li><a href="https://hub.harborframework.com/" target="_blank" rel="noopener">Harbor Hub</a> / <a href="https://www.tbench.ai/" target="_blank" rel="noopener">tbench.ai（官方榜）</a>：<strong>模型 + 自家 Agent 整车为主</strong>（如 Claude Code、Codex、GitHub Copilot、Antigravity CLI 等各自最优 harness，也收录统一 harness 提交）。</li>
+              <li><a href="https://www.vals.ai/benchmarks" target="_blank" rel="noopener">Vals AI</a>：<strong>统一裸 harness</strong>（同样采用极简 <code>mini-swe-agent</code> 仅提供 bash 工具，可与 AA 交叉印证）。</li>
+              <li><a href="https://llm-stats.com/" target="_blank" rel="noopener">LLM Stats</a>：<strong>二手聚合</strong>（主要转引 Harbor 官方榜与 AA 数据，整车与统一 harness 口径并存）。</li>
+            </ul>`
+        });
+      }
+
+      if (tbs && tbs.ranked?.length) {
+        views.push({
+          id: 'terminal-bench-science',
+          label: 'Terminal-Bench-Science（公开 · 科学）',
+          rows: tbs.ranked,
+          scoreHeader: 'TB-Science',
+          modelHeader: '该项最强模型',
+          unit: '%',
+          compares: [
+            { header: 'AA 综合分', map: indexByCol, unit: '' },
+            ...(hle ? [{ header: 'HLE-Diamond', map: hleByCol, unit: '%' }] : []),
+            ...(tb ? [{ header: 'Terminal-Bench 4.1', map: tbByCol, unit: '%' }] : [])
+          ],
+          note: `仅作横向对比，不改变主表列顺序。公开科研终端基准（70 项一线科学家编写的五大学科真实终端管线任务，Docker 沙箱脚本验终态）。同题各榜口径对照：
+            <ul class="rank-sources">
+              <li><a href="${escapeHtml(tbs.source)}" target="_blank" rel="noopener">Artificial Analysis（本表来源）</a>：<strong>统一裸 harness</strong>（全员统一 <code>mini-swe-agent 3.1.0</code>）。</li>
+              <li><a href="https://hub.harborframework.com/" target="_blank" rel="noopener">Harbor Hub（官方榜）</a>：<strong>模型 + 自家 Agent 整车为主</strong>（同模型搭配不同 CLI/Agent 单独排名）。</li>
+              <li><a href="https://www.vals.ai/benchmarks" target="_blank" rel="noopener">Vals AI</a>：<strong>统一裸 harness</strong>（统一 <code>mini-swe-agent</code>，与 AA 同属裸 harness 口径可互验）。</li>
+              <li><a href="https://llm-stats.com/" target="_blank" rel="noopener">LLM Stats</a>：<strong>二手聚合</strong>（汇总 AA 与官方榜结果）。</li>
+            </ul>`
         });
       }
 

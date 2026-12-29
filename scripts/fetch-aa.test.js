@@ -169,7 +169,7 @@ function testParseBenchmarks() {
       modelCreatorName: 'Anthropic',
       deprecated: false,
       release: { slug: 'claude-opus-5-6' },
-      scores: { 'hle-diamond': 0.759, 'terminalbench-4-1': 0.73737 }
+      scores: { 'hle-diamond': 0.759, 'terminalbench-4-1': 0.73737, 'terminal-bench-science': 0.8 }
     },
     {
       id: '3',
@@ -185,7 +185,7 @@ function testParseBenchmarks() {
       modelCreatorName: 'Kimi',
       deprecated: false,
       release: { slug: 'kimi-k3-1-pro' },
-      scores: { 'terminalbench-4-1': 0.692 }
+      scores: { 'terminalbench-4-1': 0.692, 'terminal-bench-science': 0.6143 }
     }
   ];
   const chunk = `prefix:${JSON.stringify(rscModels)}:suffix`;
@@ -200,6 +200,10 @@ function testParseBenchmarks() {
     { rank: 1, model: 'Claude Opus 5.6 (Max)', vendor: 'Anthropic', score: 73.7, slug: 'claude-opus-5-6' },
     { rank: 2, model: 'Kimi K3.1 Pro (Max)', vendor: 'Kimi', score: 69.2, slug: 'kimi-k3-1-pro' },
     { rank: 3, model: 'Claude Fable 5.2 (Max)', vendor: 'Anthropic', score: 65.1, slug: 'claude-fable-5-2' }
+  ]);
+  assert.deepEqual(benches['terminal-bench-science'], [
+    { rank: 1, model: 'Claude Opus 5.6 (Max)', vendor: 'Anthropic', score: 80, slug: 'claude-opus-5-6' },
+    { rank: 2, model: 'Kimi K3.1 Pro (Max)', vendor: 'Kimi', score: 61.4, slug: 'kimi-k3-1-pro' }
   ]);
 
   // HTML without RSC payload degrades cleanly to empty object

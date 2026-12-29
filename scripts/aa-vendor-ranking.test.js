@@ -22,6 +22,10 @@ function testBuildBenchmarkRankings() {
       'terminalbench-4-1': [
         { rank: 1, model: 'Claude Opus 5.6 (Max)', vendor: 'Anthropic', score: 73.7 },
         { rank: 2, model: 'Kimi K3.1 Pro (Max)', vendor: 'Kimi', score: 69.2 }
+      ],
+      'terminal-bench-science': [
+        { rank: 1, model: 'Claude Opus 5.6 (Max)', vendor: 'Anthropic', score: 80.0 },
+        { rank: 4, model: 'Kimi K3.1 Pro (Max)', vendor: 'Kimi', score: 61.4 }
       ]
     }
   };
@@ -37,6 +41,11 @@ function testBuildBenchmarkRankings() {
     { column: 'Anthropic', model: 'Claude Opus 5.6 (Max)', score: 73.7, estimated: false, aaRank: 1, rank: 1 },
     { column: 'Kimi-Moonshot', model: 'Kimi K3.1 Pro (Max)', score: 69.2, estimated: false, aaRank: 2, rank: 2 }
   ]);
+  assert.equal(result['terminal-bench-science'].label, 'Terminal-Bench-Science');
+  assert.deepEqual(result['terminal-bench-science'].ranked, [
+    { column: 'Anthropic', model: 'Claude Opus 5.6 (Max)', score: 80, estimated: false, aaRank: 1, rank: 1 },
+    { column: 'Kimi-Moonshot', model: 'Kimi K3.1 Pro (Max)', score: 61.4, estimated: false, aaRank: 4, rank: 2 }
+  ]);
 
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'aa-ranking-'));
   assert.equal(writeRankingArtifact(leaderboard, data, dir), true);
@@ -47,6 +56,7 @@ function testBuildBenchmarkRankings() {
   assert.equal(written.ranked.length, 1);
   assert.equal(written.benchmarks['hle-diamond'].ranked.length, 2);
   assert.equal(written.benchmarks['terminalbench-4-1'].ranked.length, 2);
+  assert.equal(written.benchmarks['terminal-bench-science'].ranked.length, 2);
 }
 
 testBuildBenchmarkRankings();
