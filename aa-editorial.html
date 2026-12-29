@@ -198,6 +198,58 @@
       </p>
     </section>
 
+    <section class="editorial-section" id="terminal-bench">
+      <h2>延伸：与 AA 相互成就的 Terminal-Bench</h2>
+      <p class="editorial-note">
+        回看上面的版本表，<strong><a href="https://www.tbench.ai/" target="_blank" rel="noopener">Terminal-Bench</a></strong> 是 2025-09（v3.0）起唯一一路留在榜上、陪着 AA 从 v3 升到 v5.1 的核心基准（<code>TB Hard → 2.1 → 4.0 → 4.1</code>）。Terminal-Bench 同样是命令行 Agent（Claude Code / Codex / OpenCode）起步后功成名就的：由 <strong>Laude Institute</strong> 与 <strong>Stanford</strong> 牵头维护，跑在开源的 <strong><a href="https://harborframework.com/" target="_blank" rel="noopener">Harbor</a></strong> 沙箱框架上，靠社区和机构重人工出题。因为背景中立、考法贴近真实终端干活，AA 绕开了污染严重的 SWE-bench（详见<a href="aa-benchmarks.html#why-no-swebench">评测基准图谱</a>）选了它，各大厂发新模型也普遍认它的成绩。
+      </p>
+      <p class="editorial-note">
+        它自身迭代极快，一年半连更 6 版——模型涨得快、终端沙箱题又容易被 Agent 钻测试空子，只能像软件一样持续砍老题、修判分脚本：
+      </p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>版本</th><th>发布日期</th><th>主要变化</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="score-cell">v1.0</td>
+              <td class="nowrap">2025-05-19</td>
+              <td>初版上线（AA 在 2025-09 用的 Terminal-Bench Hard 就是它的难题子集）。</td>
+            </tr>
+            <tr>
+              <td class="score-cell">v2.0</td>
+              <td class="nowrap">2025-11-07</td>
+              <td>伴随底层框架 Harbor 推出，精选核验 89 道难题。</td>
+            </tr>
+            <tr>
+              <td class="score-cell">v2.1</td>
+              <td class="nowrap">2026-05-06</td>
+              <td>批量修了 28 道题的 Bug。</td>
+            </tr>
+            <tr>
+              <td class="score-cell">v3.0</td>
+              <td class="nowrap">2026-07-30</td>
+              <td>大版本换血。</td>
+            </tr>
+            <tr>
+              <td class="score-cell">v4.0</td>
+              <td class="nowrap">2026-08-28</td>
+              <td>仅隔一个月就改语义化版本；删掉饱和/不稳定的题，精简为 66 道硬核题，调整沙箱资源和超时。</td>
+            </tr>
+            <tr>
+              <td class="score-cell">v4.1</td>
+              <td class="nowrap">2026-11-09</td>
+              <td>现役版本；保持 66 题不动，重点加固判分脚本——堵 Agent 钻测试空子（reward hacking），也修掉过严的误判。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="editorial-note">
+        同班底（Stanford + Laude + 全球一线科学家）还在 2026-08-26 推出了 <strong><a href="https://github.com/harbor-framework/terminal-bench-science" target="_blank" rel="noopener">Terminal-Bench-Science v0.1</a></strong>（70 道科研计算流水线题），目前也已入选 AA v5.0 / v5.1。
+      </p>
+    </section>
+
     <section class="editorial-section">
       <h2>一轩观察：优点和缺点</h2>
       <h3>优点</h3>
