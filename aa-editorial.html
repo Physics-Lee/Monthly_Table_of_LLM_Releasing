@@ -11,9 +11,31 @@
       color: var(--text-tertiary);
     }
     .back-link a { color: var(--text-secondary); }
+    .toc-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .toc-nav a {
+      font-size: 13px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 5px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      background: var(--bg-secondary);
+      transition: all 0.15s;
+    }
+    .toc-nav a:hover {
+      color: var(--accent-primary);
+      border-color: var(--accent-primary);
+    }
     .editorial-section {
       max-width: 980px;
       margin: 0 auto;
+      scroll-margin-top: 16px;
     }
     .editorial-section h2 {
       font-size: 16px;
@@ -61,10 +83,20 @@
         <span class="back-link"><a href="./">← 返回时间线</a>　<a href="aa-ranking.html">列排名依据</a>　<a href="aa-benchmarks.html">评测基准</a>　<a href="aa-vendors.html">厂商名录</a></span>
       </div>
       <p class="models">史实部分整理自公开资料，观点为编者个人看法，不代表 AA 官方。</p>
+      <nav class="toc-nav" aria-label="页面导航">
+        <a href="#aa-history">一、AA 的历史</a>
+        <a href="#aa-rise">二、AA 为什么走红</a>
+        <a href="#gpt-6-tie">三、GPT-6 首测同分风波</a>
+        <a href="#scoring-history">四、计分规则怎么变</a>
+        <a href="#terminal-bench">五、Terminal-Bench 版本史</a>
+        <a href="#aa-evaluation">六、AA 怎么测模型</a>
+        <a href="#mini-swe-agent">七、从 SWE-agent 到 mini-SWE-agent</a>
+        <a href="#editorial-review">八、一轩观察</a>
+      </nav>
     </header>
 
-    <section class="editorial-section">
-      <h2>AA 的历史</h2>
+    <section class="editorial-section" id="aa-history">
+      <h2>一、AA 的历史</h2>
       <p class="editorial-note">
         Artificial Analysis 创立于 2023 年，联合创始人兼 CEO 是 Micah Hill-Smith，日常对外露面最多的是 Sam Paech。起步时只拿了 AI Grant 的 25 万美元，后来据报道由 Lux Capital 领投融了 3000 万美元，估值约 3 亿美元。
       </p>
@@ -77,15 +109,15 @@
       </p>
     </section>
 
-    <section class="editorial-section">
-      <h2>为什么 AA 从 2025 年秋冬开始受到重视（编者观点）</h2>
+    <section class="editorial-section" id="aa-rise">
+      <h2>二、为什么 AA 从 2025 年秋冬开始受到重视（编者观点）</h2>
       <p class="editorial-note">
         个人认为关键在于<strong>淡化文风、数学、幻觉，强调智能体</strong>。2025 年秋冬，越来越多的人从聊天（chatgpt, copilot, cursor）转向智能体（claude code/codex/opencode），挑模型不再只看聊不聊得来、数学题做得对不对、幻觉多不多，更关心能不能让 Agent 直接干活。2025年9月，AA把Terminal-Bench Hard、τ²-Bench 这批 Agent 题加进总榜，2026年1月后，AIME25被移除，纯数学从此一分不给，编程和 Agent 占比高达50%（详见<a href="aa-benchmarks.html#supplement-rankings">补充排行榜参考</a>）；而其他老牌榜单还在考文学、数学、幻觉，AA 就顺势火了。
       </p>
     </section>
 
-    <section class="editorial-section">
-      <h2>翻车记录：GPT-6 首测同分风波（2026-09）</h2>
+    <section class="editorial-section" id="gpt-6-tie">
+      <h2>三、翻车记录：GPT-6 首测同分风波（2026-09）</h2>
       <p class="editorial-note">
         2026 年 9 月初 GPT-6 Astra 发布，AA 首测只给了 61 分，和上代 GPT-5.6 Sol (max) <strong>一分不差</strong>。新一代旗舰测出来和上代打平，完全不合体感，网上立刻炸锅——更尴尬的是，AA 自己同期文章还在夸
         <a href="https://artificialanalysis.ai/articles/benchmarking-gpt-6-astra" target="_blank" rel="noopener">Astra 在 Coding Agent Index 上进步明显</a>。
@@ -125,8 +157,8 @@
       </p>
     </section>
 
-    <section class="editorial-section">
-      <h2>计分规则怎么变</h2>
+    <section class="editorial-section" id="scoring-history">
+      <h2>四、计分规则怎么变</h2>
       <p class="editorial-note">
         AA 的<a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">官方方法论页</a>记了历次改版。每次换大版本都会换题、改权重甚至换判卷模型，<strong>跨版本的分数不能直接比</strong>，引用时最好带上日期和版本。每个基准的具体做法见<a href="aa-benchmarks.html">评测基准图谱</a>，这里只看大方向：
       </p>
@@ -199,7 +231,7 @@
     </section>
 
     <section class="editorial-section" id="terminal-bench">
-      <h2>延伸：与 AA 相互成就的 Terminal-Bench</h2>
+      <h2>五、延伸：与 AA 相互成就的 Terminal-Bench</h2>
       <p class="editorial-note">
         回看上面的版本表，<strong><a href="https://www.tbench.ai/" target="_blank" rel="noopener">Terminal-Bench</a></strong> 是 2025-09（v3.0）起唯一一路留在榜上、陪着 AA 从 v3 升到 v5.1 的核心基准（<code>TB Hard → 2.1 → 4.0 → 4.1</code>）。Terminal-Bench 同样是命令行 Agent（Claude Code / Codex / OpenCode）起步后功成名就的：由 <strong>Laude Institute</strong> 与 <strong>Stanford</strong> 牵头维护，跑在开源的 <strong><a href="https://harborframework.com/" target="_blank" rel="noopener">Harbor</a></strong> 沙箱框架上，靠社区和机构重人工出题。因为背景中立、考法贴近真实终端干活，AA 绕开了污染严重的 SWE-bench（详见<a href="aa-benchmarks.html#why-no-swebench">评测基准图谱</a>）选了它，各大厂发新模型也普遍认它的成绩。
       </p>
@@ -250,8 +282,42 @@
       </p>
     </section>
 
+    <section class="editorial-section" id="aa-evaluation">
+      <h2>六、AA 到底是怎么测模型的？</h2>
+      <h3>“裸模型”也能用工具吗？</h3>
+      <p class="editorial-note">
+        能。比如让几个模型修同一个程序，AA 可以给它们相同的终端，让它们自己找文件、改代码、跑测试。这里说的<strong>裸模型能力（raw model capability）</strong>，指的是把工具和规则尽量固定下来，看模型自己能解决多少问题。
+      </p>
+      <p class="editorial-note">
+        如果把模型比作发动机，Claude Code、Codex CLI、Kimi CLI 就是各家调校好的整车。AA 在综合指数的终端评测里不用这些厂商自家的智能体产品，相当于把不同发动机放上同一个测试台。
+      </p>
+
+      <h3>谁给模型配工具？</h3>
+      <p class="editorial-note">
+        负责把模型接到工具上的程序叫<strong>智能体框架（harness）</strong>。AA 自己开发并开源了 <a href="https://github.com/ArtificialAnalysis/Stirrup" target="_blank" rel="noopener">Stirrup</a>。用它做 GDP.pdf 时，模型可以用 Python 读取财报。做 FrontierCode-AA 时，模型可以让测试在后台运行，自己接着查代码。
+      </p>
+      <p class="editorial-note">
+        不同任务需要的工具也不同。过去考银行客服的 τ³-Banking 用 τ-Bench 原版框架模拟客户对话。Terminal-Bench 2.1 则用 Terminus 2 操作终端，E2B 提供隔离的工作环境（沙箱）。到 AA v5.1.1，<a href="aa-benchmarks.html#aa-current">两项终端评测</a>都用上了 mini-swe-agent 3.1.0。
+      </p>
+
+      <h3>怎样让不同模型尽量在同样的条件下答题？</h3>
+      <ul class="editorial-list">
+        <li><strong>怎么问。</strong>同一项评测尽量统一提示策略和判分标准。比如要求修复程序并通过测试，就给每个模型都讲清楚这两项要求。</li>
+        <li><strong>给不给例题。</strong>AA 通常采用零样本（zero-shot）设置，直接交代任务，不先演示一道类似的题该怎么解。</li>
+        <li><strong>回答有多随机。</strong>“温度”控制模型选择下一个词时的随机性。按 <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">AA 官方方法论</a>，非推理模型默认用 0，推理模型默认用 0.6。厂商另有推荐值时可以调整。</li>
+      </ul>
+
+      <h3>为什么厂商公布的分数可能更高？</h3>
+      <p class="editorial-note">
+        拿厂商常引用、AA 综合指数未收录的 <a href="aa-benchmarks.html#benchmark-history">SWE-bench Verified</a> 举例。假如厂商公布的是模型搭配自家命令行工具的修复率，工具可能已经替模型筛出相关文件、从几千行测试日志里挑出关键报错。模型没换，光靠这些工程优化，也可能多修好几道题。
+      </p>
+      <p class="editorial-note">
+        <strong>即使是同一套题，换了框架，分数也不能直接比较。</strong>统一工具方便看出模型之间的差距，却可能低估模型与自家产品配合时的优势。读<a href="aa-ranking.html#evaluation-setup">排行榜</a>时，先看成绩旁边写的是哪个模型，再看它搭配了什么工具。
+      </p>
+    </section>
+
     <section class="editorial-section" id="mini-swe-agent">
-      <h2>延伸：从 SWE-agent 到 mini-SWE-agent，为什么模型越强，工具反而可以越简单？</h2>
+      <h2>七、延伸：从 SWE-agent 到 mini-SWE-agent，为什么模型越强，工具反而可以越简单？</h2>
       <h3>模型说“我来改”，谁来动手？</h3>
       <p class="editorial-note">
         假设你给 AI 派了个活儿：“这个网站一到闰年就算错日期，帮我修好。”模型决定先找处理日期的代码，写出一条搜索命令。一个程序替它执行命令，把找到的文件和行号送回来。模型读完再决定改哪里、跑哪些测试。要是 2 月 29 日那条测试还没通过，就接着查。
@@ -282,8 +348,8 @@
       </p>
     </section>
 
-    <section class="editorial-section">
-      <h2>一轩观察：优点和缺点</h2>
+    <section class="editorial-section" id="editorial-review">
+      <h2>八、一轩观察：优点和缺点</h2>
       <h3>优点</h3>
       <ol class="editorial-list">
         <li><strong>厂商全、更新快、考试全</strong>：公司和科研机构都收录；新模型一般发布一天左右就出分，本站的月表和<a href="aa-ranking.html">列排名依据</a>就是每天自动抓它生成的；MATH-500, AIME, GPQA, HLE等知名考试均收录并进行第三方测评，极其耗费人力、物力。</li>
