@@ -17,17 +17,37 @@
     }
     .editorial-section h2 {
       font-size: 16px;
-      margin: 24px 0 10px;
+      margin: 26px 0 10px;
+    }
+    .editorial-section h3 {
+      font-size: 14px;
+      color: var(--text-primary);
+      margin: 14px 0 6px;
     }
     .editorial-note {
-      font-size: 13px;
+      font-size: 13.5px;
       color: var(--text-secondary);
-      line-height: 1.7;
+      line-height: 1.75;
       margin: 8px 0;
+    }
+    .editorial-list {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+    .editorial-list li {
+      margin: 6px 0;
+    }
+    .editorial-list strong,
+    .editorial-note strong {
+      color: var(--text-primary);
     }
     /* 主表样式为 30+ 列设了 min-width:1400px，本页表格列数少，取消该下限 */
     .table-wrapper table { min-width: 0; }
-    td.score-cell { font-weight: 600; }
+    td.score-cell { font-weight: 600; white-space: nowrap; }
+    td.nowrap { white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -35,184 +55,163 @@
     <header>
       <div class="header-top">
         <h1>编者按：AA 简史与争议</h1>
-        <span class="back-link"><a href="./">← 返回时间线</a>　<a href="aa-ranking.html">列排名依据</a>　<a href="aa-benchmarks.html">评测基准</a></span>
+        <span class="back-link"><a href="./">← 返回时间线</a>　<a href="aa-ranking.html">列排名依据</a>　<a href="aa-benchmarks.html">评测基准</a>　<a href="aa-vendors.html">厂商名录</a></span>
       </div>
-      <p class="models">以下内容含编者个人观察（非 AA 官方数据），史实部分基于公开资料整理。</p>
+      <p class="models">史实部分整理自公开资料，观点为编者个人看法，不代表 AA 官方。</p>
     </header>
 
     <section class="editorial-section">
       <h2>AA 的历史</h2>
       <p class="editorial-note">
-        Artificial Analysis 于 2023 年生成式 AI 热潮中创立（联合创始人兼 CEO 为 Micah Hill-Smith，Sam Paech 是其评测结果最常露面的公开面孔），起步资金仅 $250K（AI Grant 投资），后据报道完成 Lux Capital 领投的 $30M 融资（估值约 $300M）。它起家于独立评测各家 LLM API 的<strong>价格、速度、延迟等"硬指标"</strong>——这些指标可以脚本化复测、难以公关修饰，为它积累了"独立、中立"的声誉。2024 年初推出旗舰产品
-        <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index" target="_blank" rel="noopener">Intelligence Index</a>
-        （2025 年初迭代到 v2，同年 8 月加入 IFBench，现为 v5.0：九项评测、含私有测试集防刷分，版本沿革见下文），成为行业广泛引用的第三方评测（按 AA 自述，OpenAI、Anthropic 等厂商常引用其结果）。不过经编者核查，<a href="https://openai.com/index/gpt-6-astra/" target="_blank" rel="noopener">GPT-6 Astra 官宣</a>并未直接引用 AA 综合分，而是引用了 Terminal-Bench 4.0、GPQA Diamond 等上游基准——其中 Terminal-Bench 正是 AA 指数的组成部分之一。
+        Artificial Analysis 创立于 2023 年，联合创始人兼 CEO 是 Micah Hill-Smith，日常对外露面最多的是 Sam Paech。起步时只拿了 AI Grant 的 25 万美元，后来据报道由 Lux Capital 领投融了 3000 万美元，估值约 3 亿美元。
+      </p>
+      <p class="editorial-note">
+        它最早靠测各家 API 的<strong>价格、速度和延迟</strong>起家。这些指标谁都能写脚本复测，公关没法美化，AA 就这样攒下了“中立、靠谱”的口碑。2024 年初推出综合榜
+        <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index" target="_blank" rel="noopener">Intelligence Index</a>，一路改到现在的 v5.1，成了业内引用最多的第三方榜之一。
+      </p>
+      <p class="editorial-note">
+        厂商发新模型时正面汇报 AA Index，是从开源和中小厂商先开始的：早期 Meta（<a href="https://ai.meta.com/blog/meta-llama-3-1/" target="_blank" rel="noopener">Llama 3.1</a>，2024-07）和 Google（<a href="https://developers.googleblog.com/start-building-with-gemini-25-flash/" target="_blank" rel="noopener">Gemini 2.5 Flash</a>，2025-04）只引了 AA 的定价数据；公开可查最早在官方博客汇报 AA Index 的是 <strong>Upstage</strong>（<a href="https://www.upstage.ai/blog/en/solar-pro-2-launch" target="_blank" rel="noopener">Solar Pro 2</a>，2025-07-10 发布、<a href="https://www.upstage.ai/news/solar-pro-2-frontier" target="_blank" rel="noopener">07-21 发战报</a>）和 <strong>NVIDIA</strong>（<a href="https://developer.nvidia.com/blog/build-more-accurate-and-efficient-ai-agents-with-the-new-nvidia-llama-nemotron-super-v1-5/" target="_blank" rel="noopener">Llama Nemotron Super v1.5</a>，2025-07-29 首发即标榜“70B 级开源第一”）；2025 年 10 月 <strong><a href="https://www.minimax.io/news/minimax-m2" target="_blank" rel="noopener">MiniMax-M2</a></strong> 首发把 AA Index“开源第一、全球前五”放上头条，在开源圈和中文圈彻底带火。美系头部闭源厂在 2024–2025 年发旗舰基本仍只报单项基准，到 2026 年才开始正面引用 AA 榜单（即便如此，<a href="https://openai.com/index/gpt-6-astra/" target="_blank" rel="noopener">GPT-6 Astra 官宣</a>仍只引了 Terminal-Bench 4.0、GPQA Diamond 等上游单项，没贴 AA 总分）。
       </p>
     </section>
 
     <section class="editorial-section">
-      <h2>为什么 AA 在 2025 年秋冬开始受到重视（编者观点）</h2>
+      <h2>为什么 AA 从 2025 年秋冬开始受到重视（编者观点）</h2>
       <p class="editorial-note">
-        个人认为关键在于<strong>权重设计与时代偏好的对齐</strong>：AA 指数自 2026 年初的 v4.0 起按四类加权（v4.0 为 agents / coding / 通用能力 / 科学推理各占 25%，v4.1–v4.3.2 向 Agent 倾斜，v5.0 起四类更名为 Knowledge Work / Coding / Science / General 并重回各占 25%，见下文“AA 分数的计算方法的历史变迁”）——知识工作与 Coding 合计恰好 50%，而纯数学评测权重为零（见<a href="aa-ranking.html#supplement-rankings">"补充排行榜参考"一节</a>）。2025 年秋冬以来，业界最看重的恰好就是 Agent 和 Coding：模型从"聊天工具"转向"干活引擎"，各家发布会的主打叙事从跑分变成了"能独立完成多少真实工程任务"。当社区的关注点迁移到 Agent/Coding，权重过半押注在这两处的 AA 自然水涨船高；相形之下，以数学、知识问答为主的传统榜单与实际能力的相关性被普遍质疑。AA 的走红一半是方法论，一半是踩中了风口。
+        个人认为关键在于<strong>淡化文风、数学、幻觉，强调智能体</strong>。2025 年秋冬，越来越多的人从聊天（chatgpt, copilot, cursor）转向智能体（claude code/codex/opencode），挑模型不再只看聊不聊得来、数学题做得对不对、幻觉多不多，更关心能不能让 Agent 直接干活。2025年9月，AA把Terminal-Bench Hard、τ²-Bench 这批 Agent 题加进总榜，2026年1月后，AIME25被移除，纯数学从此一分不给，编程和 Agent 占比高达50%（详见<a href="aa-ranking.html#supplement-rankings">补充排行榜参考</a>）；而其他老牌榜单还在考文学、数学、幻觉，AA 就顺势火了。
       </p>
     </section>
 
     <section class="editorial-section">
-      <h2>AA 的翻车：GPT-6 首测同分风波（2026-09）</h2>
+      <h2>翻车记录：GPT-6 首测同分风波（2026-09）</h2>
       <p class="editorial-note">
-        2026 年 9 月初 GPT-6 Astra 发布，AA 首测只给出 61 分——与上代 GPT-5.6 Sol (max) <strong>完全同分</strong>，"代际旗舰 ≈ 上代"的结论与公众感知严重不符，一时间"AA 测不出 GPT-6"的批评四起（讽刺的是 AA 自己的文章还在讲 <a href="https://artificialanalysis.ai/articles/benchmarking-gpt-6-astra" target="_blank" rel="noopener">Astra 在 Coding Agent Index 上进步显著</a>）。随后几天内 AA 立刻更新了排行榜——对全指数做了重新标定（各模型分数普遍下移约 10 分），GPT-6 Astra (max) 与 GPT-5.6 Sol (max) 的差距从 0 分变为 4 分（55 : 51）。本仓库的每日快照恰好完整记录了这一过程，可复现如下：
+        2026 年 9 月初 GPT-6 Astra 发布，AA 首测只给了 61 分，和上代 GPT-5.6 Sol (max) <strong>一分不差</strong>。新一代旗舰测出来和上代打平，完全不合体感，网上立刻炸锅——更尴尬的是，AA 自己同期文章还在夸
+        <a href="https://artificialanalysis.ai/articles/benchmarking-gpt-6-astra" target="_blank" rel="noopener">Astra 在 Coding Agent Index 上进步明显</a>。
+      </p>
+      <p class="editorial-note">
+        几天内 AA 紧急上线 v4.2，换题重标了整个榜单：各家分数普遍往下调了约 10 分，GPT-6 Astra (max) 和 GPT-5.6 Sol (max) 从 61:61 拉开到 55:51。本仓库的每日快照正好记下了全过程：
       </p>
       <div class="table-wrapper">
         <table>
           <thead>
-            <tr><th>快照日期</th><th>GPT-6 Astra (max)</th><th>GPT-5.6 Sol (max)</th><th>事件</th></tr>
+            <tr><th>快照日期</th><th>GPT-6 Astra (max)</th><th>GPT-5.6 Sol (max)</th><th>经过</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td>2026-09-04</td>
+              <td class="nowrap">2026-09-04</td>
               <td class="score-cell">61（#9）</td>
               <td class="score-cell">61（#11）</td>
-              <td>GPT-6 首测，与上代同分，引发争议</td>
+              <td>首测与上代同分，引发争议</td>
             </tr>
             <tr>
-              <td>2026-09-05</td>
+              <td class="nowrap">2026-09-05</td>
               <td class="score-cell">55（#2）</td>
               <td class="score-cell">51（#14）</td>
-              <td>AA 重标全指数（普遍 −10 分左右），差距拉开</td>
+              <td>上线 v4.2 重标全榜，差距拉开</td>
             </tr>
             <tr>
-              <td>2026-09-07</td>
+              <td class="nowrap">2026-09-07</td>
               <td class="score-cell">55（#3）</td>
               <td class="score-cell">51</td>
-              <td>分数稳定，榜位随其他模型得分微调</td>
+              <td>分数稳定，名次随其他模型微调</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p class="editorial-note">
-        编者注：这件事的启示是双面的——它既暴露了复合指数在"代际跃迁"面前的钝感（新旧模型的差异可能被评测集的饱和度抹平），也展示了 AA 的纠错速度（几天内完成重标并公开变更）。引用任何单一榜单分数时，记住它只是某个时点、某套权重的产物。
+        这事说明：AA 会通过更改入选的 benchmark 及其权重去调整自己的 AA Index，目的是让 AA Index 给出的结果和大众体感类似。由此可知，AA网站上的AA Index参考价值并不大，更有价值的是各个细分 benchmark 的排名。
       </p>
     </section>
 
     <section class="editorial-section">
-      <h2>AA 分数的计算方法的历史变迁</h2>
+      <h2>计分规则怎么变</h2>
       <p class="editorial-note">
-        AA 的<a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">官方方法论页</a>按版本记录了指数计算的历次变更。从 2024 年初的 v1.0 到 2026 年 10 月的 v5.0，不到三年历经八代，主线有三条：<strong>题库之变</strong>——从公开学术基准的加权平均，到智能体沙箱任务与 AA 自建的私有题库占据近半权重（v5.0 起已到六成）；<strong>数学之变</strong>——纯数学评测从在榜（MATH-500、AIME）到 v4.0 起清零；<strong>权重之变</strong>——从逐基准加权，到 v4.0 的四类均衡（各 25%），v4.1–v4.3.2 向 Agent 倾斜（30%–34%），v5.0 起重回均衡并将 Agents 类更名为 Knowledge Work。各版本要点：
+        AA 的<a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">官方方法论页</a>记了历次改版。每次换大版本都会换题、改权重甚至换判卷模型，<strong>跨版本的分数不能直接比</strong>，引用时最好带上日期和版本。每个基准的具体做法见<a href="aa-benchmarks.html">评测基准图谱</a>，这里只看大方向：
       </p>
       <div class="table-wrapper">
         <table>
           <thead>
-            <tr><th>版本</th><th>生效时间</th><th>计算方法的变化</th></tr>
+            <tr><th>版本</th><th>时间</th><th>私有题库（按个数）</th><th>主要变化</th></tr>
           </thead>
           <tbody>
             <tr>
               <td class="score-cell">v1.0–1.3</td>
-              <td>2024-01 ~ 2025-02</td>
-              <td>初代指数：公开学术基准的加权平均；MATH-500、AIME 2024 等数学题库在列（二者直至 v2.1 才被移除）。</td>
+              <td class="nowrap">2024-01 ~ 2025-02</td>
+              <td class="nowrap">0%（0/~4）</td>
+              <td>公开学术题库加权平均，MATH-500、AIME 2024 等纯数学题在列。</td>
             </tr>
             <tr>
-              <td class="score-cell">v2.0 ~ v2.2</td>
-              <td>2025-02 ~ 2025-09</td>
-              <td>v2.0 的具体变更官方未详列；v2.1：+IFBench、+AIME 2025，−MATH-500、−AIME 2024；v2.2：+AA-LCR（AA 自建的长上下文推理评测）。</td>
+              <td class="score-cell">v2.0–2.2</td>
+              <td class="nowrap">2025-02 ~ 2025-09</td>
+              <td class="nowrap">0%（0/7 ~ 0/8）</td>
+              <td>淘汰旧数学题，加入指令遵循（IFBench）和 AA 自建但已公开的 AA-LCR。</td>
             </tr>
             <tr>
               <td class="score-cell">v3.0</td>
-              <td>2025-09 ~ 2025-12</td>
-              <td>首次纳入智能体评测：+Terminal-Bench Hard、+𝜏²-Bench Telecom；同时纳入 MMLU-Pro 与 LiveCodeBench；更新权重。</td>
+              <td class="nowrap">2025-09 ~ 2025-12</td>
+              <td class="nowrap">0%（0/10）</td>
+              <td>首次引入终端和工具调用类 Agent 评测（Terminal-Bench 等），不再只考静态问答。</td>
             </tr>
             <tr>
-              <td class="score-cell">v4.0（含 v4.0.x）</td>
-              <td>2026-01 ~ 2026-06</td>
-              <td>结构性改版：+GDPval-AA（知识工作）、+AA-Omniscience（知识与幻觉）、+CritPt（物理推理）；−MMLU-Pro、−LiveCodeBench、−AIME 2025，纯数学清零；改为四类各占 25% 的类别权重。其间小版本仅更换判卷模型与 Elo 锚点。</td>
+              <td class="score-cell">v4.0</td>
+              <td class="nowrap">2026-01 ~ 2026-06</td>
+              <td class="nowrap">20.0%（2/10）</td>
+              <td>大改版：<strong>纯数学清零</strong>；改为 Agent / 编程 / 科学 / 通用四类各占 25%；新增知识工作（GDPval-AA）与私有题库 AA-Omniscience、CritPt v1（答案保密）。</td>
             </tr>
             <tr>
-              <td class="score-cell">v4.1（含 v4.1.1）</td>
-              <td>2026-06 ~ 2026-09</td>
-              <td>GDPval-AA 升级 v2（Elo 以人类专家表现为 1000 重新定基）；Terminal-Bench Hard→2.1、𝜏²-Bench Telecom→𝜏³-Banking；−IFBench；权重向 Agent 倾斜：34% / 24% / 24% / 18%（Agent / Coding / 科学推理 / 通用）；v4.1.1 将判卷模型升级为 GPT-5.6 Luna。</td>
+              <td class="score-cell">v4.1</td>
+              <td class="nowrap">2026-06 ~ 2026-09</td>
+              <td class="nowrap">22.2%（2/9）</td>
+              <td>权重向 Agent 倾斜（Agent 提至 34%），去掉 IFBench，更新判卷模型与 Elo 基准。</td>
             </tr>
             <tr>
               <td class="score-cell">v4.2</td>
-              <td>2026-09-04/05</td>
-              <td>即上文 GPT-6 风波后的全榜重标：+AA-Briefcase（15%，私有）、+GDP.pdf（10%）；−GPQA Diamond；AA-LCR 升级 v1.1；私有题库权重升至 40%。</td>
+              <td class="nowrap">2026-09-04/05</td>
+              <td class="nowrap">40.0%（4/10）</td>
+              <td>GPT-6 风波后的紧急重标：移除已饱和的 GPQA Diamond，新增 AA-Briefcase、GDP.pdf 两项私有题库（按 AA 权重占 40%）。</td>
             </tr>
             <tr>
-              <td class="score-cell">v4.3 ~ v4.3.2</td>
-              <td>2026-09-07 ~ 2026-10</td>
-              <td>𝜏³-Banking→AutomationBench-AA、Terminal-Bench 2.1→4.0；判卷模型与 Elo 锚点随前沿模型更替微调。共十项评测，四类权重 Agent / 通用各 30%，Coding / 科学推理各 20%，私有题库占 45%。</td>
+              <td class="score-cell">v4.3–4.3.2</td>
+              <td class="nowrap">2026-09 ~ 2026-10</td>
+              <td class="nowrap">50.0%（5/10）</td>
+              <td>升级终端评测，用私有测试集 AutomationBench-AA 替换 τ³-Banking（按 AA 权重占 45%）。</td>
             </tr>
             <tr>
               <td class="score-cell">v5.0</td>
-              <td>2026-10 至今</td>
-              <td>评测 10→9：−GDPval-AA（v4.0 起在榜的知识工作主评测）、−SciCode、−AA-LCR、−HLE；+FrontierCode 2.0（15%，私有）、+Terminal-Bench-Science 0.1（15%）、+HLE-Diamond（10%，取代 HLE）；CritPt→CritPt v2（Hard Subset，40 题私有）、AA-Omniscience→v1.1（题量 6,000→3,000，分数不与 v1 可比）、GDP.pdf 10%→5% 并划入知识工作类。类别更名再均衡：Agents→Knowledge Work（知识工作）、科学推理→Science，四类重回各占 25%；私有题库占比 45%→60%。分数未见 v4.2 式全榜重标（本仓库 10 月下旬快照与切换后实时榜头部数值一致）。</td>
+              <td class="nowrap">2026-10 ~ 2026-12</td>
+              <td class="nowrap">66.7%（6/9）</td>
+              <td>评测缩至 9 项，四类重回各占 25%（Agents 改名知识工作），新增私有题库 FrontierCode 2.0，CritPt 改为私有硬子集 v2（按 AA 权重私有占 60%）；用 Elo 锚点衔接，未出现全榜大跳水。</td>
+            </tr>
+            <tr>
+              <td class="score-cell">v5.1 / 5.1.1</td>
+              <td class="nowrap">2026-12 至今</td>
+              <td class="nowrap">66.7%（6/9）</td>
+              <td>仍为 9 项、四类各 25%；物理题由 CritPt v2 换为 FrontierPhysics（全私有），Terminal-Bench 升至 4.1，终端统一用 <code>mini-swe-agent 3.1.0</code>。与 v5.0 分数不可直比。</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p class="editorial-note">
-        编者注：版本号就是“分数不可比”的边界——每次大版本切换都意味着换题库、换权重、甚至换判卷模型，全榜分数随之整体重定或重新定基（上文 GPT-6 风波中“普遍 −10 分”的重标，正是 v4.2 上线；v5.0 则以 Elo 锚点定基，数值保持连续）。本仓库的每日快照按日期留痕，恰好把这些版本断点记录在案；引用 AA 分数时，应同时注明版本与日期。
+        注：“私有题库（按个数）”不计权重，统计所有题目或答案不公开的基准（包含 AA 自建和第三方私有；若只看纯 AA 独建，现役为 2/9）。AA-LCR 与 GDPval-AA 名字虽带 AA，但题库已公开，不计入私有。
       </p>
     </section>
 
     <section class="editorial-section">
-      <h2>一轩观察：AA 的优点与缺点</h2>
-      <p class="editorial-note">优点（按一轩认为的重要性排序）：</p>
-      <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr><th>#</th><th>优点</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="score-cell">1</td>
-              <td><strong>覆盖广、数据工程好、更新快</strong>：50 余家厂商在榜，小型实验室与国家 AI 计划亦不遗漏；新模型发布到出分约一天；数据结构化且公开可取——<a href="aa-ranking.html">"列排名依据"页</a>的排名即基于其公开数据每日自动生成。</td>
-            </tr>
-            <tr>
-              <td class="score-cell">2</td>
-              <td><strong>独立且口径统一</strong>：所有模型在 AA 自家标准化 harness 下评测（见<a href="aa-ranking.html#evaluation-setup">"评测口径"一节</a>），不收厂商自报成绩，避免"既当裁判又当运动员"。</td>
-            </tr>
-            <tr>
-              <td class="score-cell">3</td>
-              <td><strong>防刷分设计</strong>：私有测试集防公开题库污染，提示词、温度、零样本设置全统一。</td>
-            </tr>
-            <tr>
-              <td class="score-cell">4</td>
-              <td><strong>对错误诚实</strong>：未测完的分数标 * 公示；翻车后几天内公开重标并留痕。</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="editorial-note">缺点（按一轩认为的重要性排序）：</p>
-      <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr><th>#</th><th>缺点</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="score-cell">1</td>
-              <td><strong>复合指数对"代际跃迁"钝感</strong>：评测集饱和后，新旧模型的差异会被抹平，指数分辨率不够——GPT-6 首测与上代 61:61 同分即明证。单看 AA 分数判断"这代值不值得换"，会翻车。</td>
-            </tr>
-            <tr>
-              <td class="score-cell">2</td>
-              <td><strong>私有测试集的不可审计信任</strong>——两类题库的信任结构截然相反：<br>
-                公开题库：可以被污染（蒸馏、背题），但人人可以审计——谁高分，公众可以复测验证；<br>
-                私有题库：防了污染，但把审计权收归 AA 一家——分数对不对，外界原则上无法验证，只能选择相信。<br>
-                若 AA 与厂商存在利益往来（Pro 订阅、early access、联合研究等软通道），题目遴选与评分是否发生系统性倾斜便无从察觉——2025 年 LMArena 私测风波（"Leaderboard Illusion" 报告）是行业前车之鉴。公开抽样题目、开放第三方复测、披露利益往来落地之前，其独立性是"自证的"。</td>
-            </tr>
-            <tr>
-              <td class="score-cell">3</td>
-              <td><strong>口径盲区</strong>：纯数学权重为零、不测写作与文风、以英文文本为中心；数学天花板与真实使用偏好需配合 MathArena / LMArena 等榜单（见<a href="aa-ranking.html#supplement-rankings">"补充排行榜参考"</a>）。</td>
-            </tr>
-            <tr>
-              <td class="score-cell">4</td>
-              <td><strong>"裸模型"口径是双刃剑</strong>：测发动机不测整车，会系统性低估深度绑定自家 harness 的模型。</td>
-            </tr>
-            <tr>
-              <td class="score-cell">5</td>
-              <td><strong>均衡权重无理论依据</strong>：四类各 25% 是拍脑袋的产物，等于把一半权重押在饱和最快的智能体类基准上。</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+      <h2>一轩观察：优点和缺点</h2>
+      <h3>优点</h3>
+      <ol class="editorial-list">
+        <li><strong>厂商全、更新快、考试全</strong>：公司和科研机构都收录；新模型一般发布一天左右就出分，本站的月表和<a href="aa-ranking.html">列排名依据</a>就是每天自动抓它生成的；MATH-500, AIME, GPQA, HLE等知名考试均收录并进行第三方测评，极其耗费人力、物力。</li>
+        <li><strong>harness统一</strong>：不收厂商自报成绩，全部按同一套框架和参数跑（详见<a href="aa-ranking.html#evaluation-setup">评测口径</a>）</li>
+        <li><strong>评测方法公开</strong>：历次换了什么题、权重怎么调、用什么框架、判卷模型，方法页都有记录</li>
+        <li><strong>诚实</strong>：没测完的分会标 *。</li>
+      </ol>
+
+      <h3>缺点</h3>
+      <ol class="editorial-list">
+        <li><strong>私有题库没法复查</strong>：公开题库容易被厂商拿去背题，但好歹人人能复测；私有题库防了作弊，可对不对全凭 AA 一家说了算。万一和厂商有商务往来或提前内测，题目和打分偏没偏外界根本看不出来（2025 年 LMArena 的“Leaderboard Illusion”风波就是前车之鉴）。在 AA 开放抽样复测和披露利益往来之前，它的中立性只能靠大家信。</li>
+        <li><strong>总分可以微调</strong>：如上所述，AA 会通过更改入选的 benchmark 去调整自己的 AA Index，目的是让 AA Index 给出的结果和大众体感类似。</li>
+        <li><strong>数学和文风是盲区</strong>：纯数学权重为零，不测写作和文风，也偏英文；想看数学上限或聊天体感，得搭配 MathArena、LMArena（见<a href="aa-ranking.html#supplement-rankings">补充排行榜参考</a>）。</li>
+        <li><strong>只测裸模型是双刃剑</strong>：只测发动机不测整车，会低估那些和自家 Harness 深度绑定的模型。</li>
+      </ol>
     </section>
 
     <div class="footer">
