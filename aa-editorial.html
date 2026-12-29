@@ -176,19 +176,19 @@
               <td class="score-cell">v4.3–4.3.2</td>
               <td class="nowrap">2026-09 ~ 2026-10</td>
               <td class="nowrap">50.0%（5/10）</td>
-              <td>升级终端评测，用私有测试集 AutomationBench-AA 替换 τ³-Banking（按 AA 权重占 45%）。</td>
+              <td>Terminal-Bench 从 2.1 升到 4.0，框架由 Terminus 2 换成 mini-swe-agent。用私有测试集 AutomationBench-AA 替换 τ³-Banking（按 AA 权重占 45%）。</td>
             </tr>
             <tr>
-              <td class="score-cell">v5.0</td>
+              <td class="score-cell">v5.0–5.0.2</td>
               <td class="nowrap">2026-10 ~ 2026-12</td>
               <td class="nowrap">66.7%（6/9）</td>
-              <td>评测缩至 9 项，四类重回各占 25%（Agents 改名知识工作），新增私有题库 FrontierCode 2.0，CritPt 改为私有硬子集 v2（按 AA 权重私有占 60%）；用 Elo 锚点衔接，未出现全榜大跳水。</td>
+              <td>评测缩至 9 项，四类重回各占 25%（Agents 改名知识工作），新增私有题库 FrontierCode 2.0，CritPt 改为私有硬子集 v2（按 AA 权重私有占 60%）。用 Elo 锚点衔接，未出现全榜大跳水。v5.0.2 将 Terminal-Bench 升至 4.1。</td>
             </tr>
             <tr>
               <td class="score-cell">v5.1 / 5.1.1</td>
               <td class="nowrap">2026-12 至今</td>
               <td class="nowrap">66.7%（6/9）</td>
-              <td>仍为 9 项、四类各 25%；物理题由 CritPt v2 换为 FrontierPhysics（全私有），Terminal-Bench 升至 4.1，终端统一用 <code>mini-swe-agent 3.1.0</code>。与 v5.0 分数不可直比。</td>
+              <td>仍为 9 项、四类各 25%。v5.1 将物理题由 CritPt v2 换为 FrontierPhysics（全私有）。v5.1.1 将两项终端评测的框架升级到 <a href="#mini-swe-agent">mini-swe-agent 3.1.0</a>。与 v5.0 分数不可直比。</td>
             </tr>
           </tbody>
         </table>
@@ -250,12 +250,44 @@
       </p>
     </section>
 
+    <section class="editorial-section" id="mini-swe-agent">
+      <h2>延伸：从 SWE-agent 到 mini-SWE-agent，为什么模型越强，工具反而可以越简单？</h2>
+      <h3>模型说“我来改”，谁来动手？</h3>
+      <p class="editorial-note">
+        假设你给 AI 派了个活儿：“这个网站一到闰年就算错日期，帮我修好。”模型决定先找处理日期的代码，写出一条搜索命令。一个程序替它执行命令，把找到的文件和行号送回来。模型读完再决定改哪里、跑哪些测试。要是 2 月 29 日那条测试还没通过，就接着查。
+      </p>
+      <p class="editorial-note">
+        这个负责<strong>执行操作、传回结果、整理工作记录</strong>的程序，就是这里说的智能体框架（harness）。框架给模型哪些工具、允许它试多少步、能保留多少记录，都会影响它能不能把活干完。
+      </p>
+
+      <h3>从出题到做题，三个名字为什么这么像？</h3>
+      <ul class="editorial-list">
+        <li><strong>2023 年，<a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noopener">SWE-bench</a> 出题。</strong>研究者从 GitHub 上找来真实的软件问题，给模型一份修复前的代码，再用测试检查它交回的补丁。前面那个闰年的例子，就是这类题的做法。</li>
+        <li><strong>2024 年，<a href="https://arxiv.org/abs/2405.15793" target="_blank" rel="noopener">SWE-agent</a> 帮模型做题。</strong>研究团队专门设计了搜索、查看和编辑文件的操作方式。比如一个文件有几千行，可以先让模型看出错位置附近的几十行。</li>
+        <li><strong>2025 年，<a href="https://mini-swe-agent.com/latest/" target="_blank" rel="noopener">mini-SWE-agent</a> 做减法。</strong>随着模型越来越会用命令行，团队发现，给它一个能执行命令的终端，它就能自己组合现成工具来搜索、修改和测试。早期版本的核心循环只需约 100 行 Python 代码。</li>
+      </ul>
+      <p class="editorial-note">
+        <strong>题库和做题工具可以分开选。</strong>AA 综合指数一直没收录原版 <a href="aa-benchmarks.html#why-no-swebench">SWE-bench</a>，却在 2026 年 9 月引入 Terminal-Bench 4.0 时，用上了 SWE-bench 团队开发的 mini-SWE-agent。让不同模型都从同一个终端、同一套命令起步，就更容易看出谁能自己找出解决办法。
+      </p>
+
+      <h3>2026 年，同样的 66 道题，为什么还要记下框架版本？</h3>
+      <p class="editorial-note">
+        对照 <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">AA 的版本记录</a>，能看到两次很不一样的变化。11 月，AA v5.0.2 把 Terminal-Bench 从 4.0 升到 4.1，保留全部 66 道题，改的是<strong>判卷程序</strong>。12 月，AA v5.1.1 给它和 Terminal-Bench-Science 换上了 <strong>mini-swe-agent 3.1.0</strong>，这回改的是<strong>做题工具</strong>。
+      </p>
+      <p class="editorial-note">
+        回到闰年的例子。假如模型已经翻过几百个文件，光是命令输出就快占满它一次能读下的内容（上下文窗口），怎么办？<a href="https://github.com/SWE-agent/mini-swe-agent/releases/tag/v3.1.0" target="_blank" rel="noopener">3.1.0 版</a>默认在窗口用到 90% 时保留原始任务，把早先的操作记录压缩成摘要。这样能腾出空间继续测试，也可能漏掉一条关键报错。
+      </p>
+      <p class="editorial-note">
+        所以，看到同一个模型在两个榜上分数不同，可以先核对三件事：题目相同吗？判分规则一样吗？模型用的是哪套工具、哪个版本？<a href="aa-benchmarks.html#aa-current">查看 AA 各项评测的工具和环境</a> · <a href="aa-ranking.html#evaluation-setup">回到排名页</a>
+      </p>
+    </section>
+
     <section class="editorial-section">
       <h2>一轩观察：优点和缺点</h2>
       <h3>优点</h3>
       <ol class="editorial-list">
         <li><strong>厂商全、更新快、考试全</strong>：公司和科研机构都收录；新模型一般发布一天左右就出分，本站的月表和<a href="aa-ranking.html">列排名依据</a>就是每天自动抓它生成的；MATH-500, AIME, GPQA, HLE等知名考试均收录并进行第三方测评，极其耗费人力、物力。</li>
-        <li><strong>harness统一</strong>：不收厂商自报成绩，全部按同一套框架和参数跑（详见<a href="aa-ranking.html#evaluation-setup">评测口径</a>）</li>
+        <li><strong>方便横向比较</strong>：AA 自己跑评测，同一项测试里尽量让不同模型使用相同的工具（详见<a href="aa-ranking.html#evaluation-setup">评测口径</a>）。</li>
         <li><strong>评测方法公开</strong>：历次换了什么题、权重怎么调、用什么框架、判卷模型，方法页都有记录</li>
         <li><strong>诚实</strong>：没测完的分会标 *。</li>
       </ol>
@@ -265,7 +297,7 @@
         <li><strong>私有题库没法复查</strong>：公开题库容易被厂商拿去背题，但好歹人人能复测；私有题库防了作弊，可对不对全凭 AA 一家说了算。万一和厂商有商务往来或提前内测，题目和打分偏没偏外界根本看不出来（2025 年 LMArena 的“Leaderboard Illusion”风波就是前车之鉴）。在 AA 开放抽样复测和披露利益往来之前，它的中立性只能靠大家信。</li>
         <li><strong>总分可以微调</strong>：如上所述，AA 会通过更改入选的 benchmark 去调整自己的 AA Index，目的是让 AA Index 给出的结果和大众体感类似。</li>
         <li><strong>数学和文风是盲区</strong>：纯数学权重为零，不测写作和文风，也偏英文；想看数学上限或聊天体感，得搭配 MathArena、LMArena（见<a href="aa-benchmarks.html#supplement-rankings">补充排行榜参考</a>）。</li>
-        <li><strong>只测裸模型是双刃剑</strong>：只测发动机不测整车，会低估那些和自家 Harness 深度绑定的模型。</li>
+        <li><strong>模型排名不等于产品排名</strong>：统一工具后，有些模型和自家产品配合时才有的优势，在榜上就看不出来了。</li>
       </ol>
     </section>
 

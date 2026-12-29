@@ -161,7 +161,7 @@
     <section id="aa-current" class="bench-section">
       <h2>一、AA Intelligence Index v5.1 现役基准（9 项）</h2>
       <p class="section-desc">
-        <a class="model-link" href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">v5.1 / v5.1.1</a>：四类各 25%，私有占比 60%，统一裸模型 harness（终端类用 <code>mini-swe-agent 3.1.0</code>）。
+        按 <a class="model-link" href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">AA v5.1.1 官方方法论</a>，四类各占 25%，私有题库合计占 60%。AA 在同一项评测里尽量统一工具，各项任务用的工具则有所不同。<a class="model-link" href="aa-editorial.html#mini-swe-agent">这些工具怎么影响成绩？</a>
       </p>
       <div class="table-wrapper">
         <table>
@@ -173,7 +173,7 @@
               <th>年份</th>
               <th>机构</th>
               <th>题源</th>
-              <th>考场</th>
+              <th>评测环境与工具</th>
               <th>判分</th>
               <th>公开性</th>
             </tr>
@@ -186,7 +186,7 @@
               <td class="muted">2026</td>
               <td class="muted">AA</td>
               <td>多周金融战略项目</td>
-              <td>文档沙箱</td>
+              <td><a class="model-link" href="https://github.com/ArtificialAnalysis/Stirrup" target="_blank" rel="noopener">Stirrup</a> · E2B 离线文档沙箱</td>
               <td>盲评 Elo</td>
               <td>私有</td>
             </tr>
@@ -197,7 +197,7 @@
               <td class="muted">2026</td>
               <td class="muted">Zapier / AA</td>
               <td>仿真企业 SaaS 流程</td>
-              <td>SaaS 沙箱</td>
+              <td>AutomationBench · 模拟企业应用接口</td>
               <td>终态脚本</td>
               <td>私有</td>
             </tr>
@@ -208,7 +208,7 @@
               <td class="muted">2026</td>
               <td class="muted">Surge AI / AA</td>
               <td>真实财报合同 PDF</td>
-              <td>文档沙箱</td>
+              <td>Stirrup · 离线用 Python 处理 PDF</td>
               <td>Rubric</td>
               <td>私有</td>
             </tr>
@@ -219,7 +219,7 @@
               <td class="muted">2026</td>
               <td class="muted">Cognition</td>
               <td>私有仓库真实 PR</td>
-              <td>仓库沙箱</td>
+              <td>Stirrup · 代码仓库，可后台运行命令</td>
               <td>Rubric+否决</td>
               <td>私有</td>
             </tr>
@@ -230,7 +230,7 @@
               <td class="muted">2026</td>
               <td class="muted">Laude / Stanford</td>
               <td>社区运维开发任务</td>
-              <td>终端沙箱</td>
+              <td><a class="model-link" href="aa-editorial.html#mini-swe-agent">mini-swe-agent 3.1.0</a> · 终端，最多 500 步</td>
               <td>终态脚本</td>
               <td>公开</td>
             </tr>
@@ -241,7 +241,7 @@
               <td class="muted">2026</td>
               <td class="muted">Stanford 等</td>
               <td>科学家终端管线</td>
-              <td>终端沙箱</td>
+              <td><a class="model-link" href="aa-editorial.html#mini-swe-agent">mini-swe-agent 3.1.0</a> · 终端，最多 1,000 步</td>
               <td>终态脚本</td>
               <td>公开</td>
             </tr>
@@ -252,7 +252,7 @@
               <td class="muted">2026</td>
               <td class="muted">BenchFlow</td>
               <td>54 道物理研究课题</td>
-              <td>科研沙箱</td>
+              <td>Stirrup · Linux 沙箱，可运行模拟实验</td>
               <td>Rubric+否决</td>
               <td>私有</td>
             </tr>
@@ -274,13 +274,17 @@
               <td class="muted">2026</td>
               <td class="muted">CAIS / Scale</td>
               <td>HLE 精选千题</td>
-              <td>文本问答</td>
+              <td>含图文题，禁用外部工具</td>
               <td>准确率</td>
               <td>公开</td>
             </tr>
           </tbody>
         </table>
       </div>
+      <p class="section-note">
+        <strong>读表提示</strong>　沙箱是隔离的工作环境，框架负责让模型在里面操作。AA 曾在 Terminal-Bench 2.1 中使用 Terminus 2 和 E2B 沙箱。上表两项终端评测都用 mini-swe-agent，每题独立运行 3 次，取平均通过率。
+        AA 通常不给示范答案（零样本）。控制输出随机性的温度参数默认设为 0（非推理模型）或 0.6（推理模型），厂商另有建议时可调整。
+      </p>
       <p class="section-note">
         注：公开性四档为 <code>私有</code> / <code>半私有</code> / <code>公开</code> / <code>动态</code>。AA 综合指数从未收录原版 SWE-bench（原因见<a href="#why-no-swebench">第六节</a>；独立 Coding Agent Index 用 FrontierCode 2.0 + Terminal-Bench 4.1 + SWE-Atlas-QnA）；版本沿革见<a href="aa-editorial.html">AA 简史与争议</a>（含 <a href="aa-editorial.html#terminal-bench">Terminal-Bench 版本史</a>），数学与人类偏好榜见<a href="#supplement-rankings">第七节</a>。
       </p>
@@ -399,7 +403,7 @@
               <td class="muted">2024</td>
               <td class="muted">Sierra</td>
               <td>电信银行客服规则</td>
-              <td>SaaS 沙箱</td>
+              <td>客服模拟（银行任务用 τ-Bench 原版框架）</td>
               <td>Pass^k</td>
               <td>公开</td>
               <td>→ AutomationBench</td>
@@ -960,7 +964,7 @@
               <td class="muted">2023</td>
               <td>API 测速与大模型综合榜</td>
               <td>AA-Briefcase、AA-Omniscience</td>
-              <td>高比例私有题库与统一裸模型口径</td>
+              <td>高比例私有题库，同项评测尽量统一工具</td>
             </tr>
             <tr>
               <td><a class="model-link" href="https://mercor.com/" target="_blank" rel="noopener">Mercor</a></td>
@@ -1036,7 +1040,7 @@
         <ol class="prose-list">
           <li>
             <strong>早期（2024–2025 上半）：跑不动，也扯不清。</strong>
-            AA 的立身之本是“覆盖 50+ 厂商、发模型一天出分、统一框架测裸模型”。SWE-bench 500 题要起 500 个 Docker 沙箱跑多轮 Agent，极费钱费时间；而且它特别吃 harness（Agent 壳子）——同一个模型换一套 CLI 框架能差出十几二十分。各家官宣都在用自家定制 CLI 刷 SWE-bench，AA 如果用统一简陋框架跑，测出来比厂商自报分低一大截，只会天天扯皮。
+            AA 要在模型发布后尽快给出可比的成绩。SWE-bench Verified 有 500 道题，每道题都要在隔离环境里跑多轮，既费钱又费时间。即使模型相同，换一套<a class="model-link" href="aa-editorial.html#mini-swe-agent">智能体框架（harness）</a>也可能改变成绩。直接拿各家产品的自报分数给模型排名，很难分清差距来自模型还是工具。
           </li>
           <li>
             <strong>等 AA 有能力上沙箱时（2025-09 起），SWE-bench Verified 已经烂大街了。</strong>

@@ -139,13 +139,14 @@
     </div>
 
     <div class="rank-section" id="evaluation-setup">
-      <h2>评测口径：裸模型，非官方 harness</h2>
+      <h2>为什么这里的成绩和厂商发布会上的不一样？</h2>
       <p class="rank-note">
-        AA 分数测的是<strong>裸模型能力（raw model capability）</strong>：所有模型在 AA 自家的标准化 harness 下评测——智能体类评测用其开源
-        <a href="https://github.com/ArtificialAnalysis/Stirrup" target="_blank" rel="noopener">Stirrup</a> harness，Terminal-Bench 用 Terminus 2 + E2B 沙箱，τ³-Banking 用上游 τ-Bench 原版框架；
-        提示策略、温度（非推理 0 / 推理 0.6）、零样本设置全部统一，<strong>不使用任何厂商自家的智能体产品</strong>（如 OpenAI 的 Codex CLI、Anthropic 的 Claude Code、Kimi-CLI 等）。
-        因此 AA 分数反映的是"发动机"而非"整车"：各厂商官方 harness 的自报成绩（如 SWE-bench Verified 上"模型 + 自家 CLI"的组合）包含大量 harness 层工程优化，与本页 AA 口径<strong>不可直接对比</strong>；
-        同时该口径也会低估"模型深度适配自家 harness"带来的红利。详见 <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">AA 官方方法论</a>。
+        把模型想成发动机，Claude Code、Codex 这样的产品就是整车。AA 在同一项测试里尽量让不同模型用相同的工具，方便比较发动机。厂商展示的往往是自家调校好的整车，工具也会影响成绩。
+        <strong>即使模型和题目相同，工具不同，分数也不能直接比较。</strong>
+      </p>
+      <p class="rank-note">
+        <a href="aa-editorial.html#mini-swe-agent">什么是 harness？从 SWE-agent 到 mini-SWE-agent</a> ·
+        <a href="aa-benchmarks.html#aa-current">查看 AA 各项评测用的工具</a>
       </p>
     </div>
 
@@ -261,12 +262,12 @@
             ...(hle ? [{ header: 'HLE-Diamond', map: hleByCol, unit: '%' }] : []),
             ...(tbs ? [{ header: 'TB-Science', map: tbsByCol, unit: '%' }] : [])
           ],
-          note: `仅作横向对比，不改变主表列顺序。公开终端工程基准（66 项 Docker 沙箱任务，v4.1 强化验证器防作弊），侧重编程与 Agent 实操。同题各榜口径对照：
+          note: `这 66 道题要求模型在终端里完成编程、排障等任务。4.1 版沿用了 4.0 的题目，改进了判分程序。切换榜单不改变主表列顺序。各榜怎么测？
             <ul class="rank-sources">
-              <li><a href="${escapeHtml(tb.source)}" target="_blank" rel="noopener">Artificial Analysis（本表来源）</a>：<strong>统一裸 harness</strong>（全员统一 <code>mini-swe-agent 3.1.0</code>，每题跑 3 轮取 pass@1 均值）。</li>
-              <li><a href="https://hub.harborframework.com/" target="_blank" rel="noopener">Harbor Hub</a> / <a href="https://www.tbench.ai/" target="_blank" rel="noopener">tbench.ai（官方榜）</a>：<strong>模型 + 自家 Agent 整车为主</strong>（如 Claude Code、Codex、GitHub Copilot、Antigravity CLI 等各自最优 harness，也收录统一 harness 提交）。</li>
-              <li><a href="https://www.vals.ai/benchmarks" target="_blank" rel="noopener">Vals AI</a>：<strong>统一裸 harness</strong>（同样采用极简 <code>mini-swe-agent</code> 仅提供 bash 工具，可与 AA 交叉印证）。</li>
-              <li><a href="https://llm-stats.com/" target="_blank" rel="noopener">LLM Stats</a>：<strong>二手聚合</strong>（主要转引 Harbor 官方榜与 AA 数据，整车与统一 harness 口径并存）。</li>
+              <li><a href="${escapeHtml(tb.source)}" target="_blank" rel="noopener">Artificial Analysis（本表来源）</a>：各模型都用 <a href="aa-editorial.html#mini-swe-agent">mini-swe-agent 3.1.0</a>，每题独立做 3 次，取平均通过率。</li>
+              <li><a href="https://hub.harborframework.com/" target="_blank" rel="noopener">Harbor Hub</a> / <a href="https://www.tbench.ai/" target="_blank" rel="noopener">tbench.ai（官方榜）</a>：同一个模型搭配不同工具可以分别上榜，例如使用 Claude Code 或 Codex 的成绩。</li>
+              <li><a href="https://www.vals.ai/benchmarks/terminal-bench-4-1" target="_blank" rel="noopener">Vals AI</a>：也使用 mini-swe-agent，比较前还要核对版本和运行条件。</li>
+              <li><a href="https://llm-stats.com/" target="_blank" rel="noopener">LLM Stats</a>：汇总多个榜单的成绩，需留意每条数据的来源。</li>
             </ul>`
         });
       }
@@ -284,11 +285,11 @@
             ...(hle ? [{ header: 'HLE-Diamond', map: hleByCol, unit: '%' }] : []),
             ...(tb ? [{ header: 'Terminal-Bench 4.1', map: tbByCol, unit: '%' }] : [])
           ],
-          note: `仅作横向对比，不改变主表列顺序。公开科研终端基准（70 项一线科学家编写的五大学科真实终端管线任务，Docker 沙箱脚本验终态）。同题各榜口径对照：
+          note: `这 70 道题来自五个学科，要求模型在终端里完成科学家设计的研究任务，由程序检查结果。切换榜单不改变主表列顺序。各榜怎么测？
             <ul class="rank-sources">
-              <li><a href="${escapeHtml(tbs.source)}" target="_blank" rel="noopener">Artificial Analysis（本表来源）</a>：<strong>统一裸 harness</strong>（全员统一 <code>mini-swe-agent 3.1.0</code>）。</li>
-              <li><a href="https://hub.harborframework.com/" target="_blank" rel="noopener">Harbor Hub（官方榜）</a>：<strong>模型 + 自家 Agent 整车为主</strong>（同模型搭配不同 CLI/Agent 单独排名）。</li>
-              <li><a href="https://www.vals.ai/benchmarks" target="_blank" rel="noopener">Vals AI</a>：<strong>统一裸 harness</strong>（统一 <code>mini-swe-agent</code>，与 AA 同属裸 harness 口径可互验）。</li>
+              <li><a href="${escapeHtml(tbs.source)}" target="_blank" rel="noopener">Artificial Analysis（本表来源）</a>：各模型都用 <a href="aa-editorial.html#mini-swe-agent">mini-swe-agent 3.1.0</a>，每题独立做 3 次，取平均通过率。</li>
+              <li><a href="https://hub.harborframework.com/" target="_blank" rel="noopener">Harbor Hub（官方榜）</a>：同一个模型搭配不同工具可以分别上榜。</li>
+              <li><a href="https://www.vals.ai/benchmarks/terminal-bench-science" target="_blank" rel="noopener">Vals AI</a>：也使用 mini-swe-agent，比较前还要核对版本和运行条件。</li>
               <li><a href="https://llm-stats.com/" target="_blank" rel="noopener">LLM Stats</a>：<strong>二手聚合</strong>（汇总 AA 与官方榜结果）。</li>
             </ul>`
         });
