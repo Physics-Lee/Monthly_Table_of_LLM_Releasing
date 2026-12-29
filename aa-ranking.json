@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T03:00:05.296Z",
+  "fetchedAt": "2026-12-29T04:45:59.302Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "ranked": [
     {
@@ -127,7 +127,7 @@
       "model": "ERNIE 5.5 Flash Preview",
       "score": 29,
       "estimated": false,
-      "aaRank": 31,
+      "aaRank": 30,
       "rank": 16
     },
     {
@@ -135,7 +135,7 @@
       "model": "Inkling 2 Small",
       "score": 28,
       "estimated": false,
-      "aaRank": 32,
+      "aaRank": 31,
       "rank": 17
     },
     {
@@ -143,7 +143,7 @@
       "model": "MiMo-V2.6-Pro",
       "score": 27,
       "estimated": false,
-      "aaRank": 33,
+      "aaRank": 32,
       "rank": 18
     },
     {
@@ -151,7 +151,7 @@
       "model": "Solar Mini 4.5",
       "score": 23,
       "estimated": false,
-      "aaRank": 38,
+      "aaRank": 37,
       "rank": 19
     },
     {
@@ -159,7 +159,7 @@
       "model": "Beam 1.0",
       "score": 15,
       "estimated": false,
-      "aaRank": 41,
+      "aaRank": 40,
       "rank": 20
     },
     {
@@ -167,7 +167,7 @@
       "model": "Nemotron 3.5 Super VL",
       "score": 13,
       "estimated": false,
-      "aaRank": 42,
+      "aaRank": 41,
       "rank": 21
     },
     {
@@ -175,7 +175,7 @@
       "model": "Command A+",
       "score": 6,
       "estimated": false,
-      "aaRank": 43,
+      "aaRank": 42,
       "rank": 22
     }
   ],
@@ -205,5 +205,5 @@
     "AI-Cloud",
     "Vidu"
   ],
-  "generatedAt": "2026-12-28T03:00:05.373Z"
+  "generatedAt": "2026-12-29T04:45:59.406Z"
 }
