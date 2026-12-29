@@ -55,6 +55,7 @@
       margin-top: 8px;
     }
     .table-wrapper table { min-width: 0; }
+    #benchmark-history table { min-width: 820px; }
     .bench-section th,
     .bench-section td {
       padding: 9px 11px;
@@ -151,6 +152,8 @@
         <a href="#dec-2026">四、2026-12 前沿基准</a>
         <a href="#makers">五、主要出题机构</a>
         <a href="#swebench-notes">六、SWE-bench 与“淘金法”</a>
+        <a href="#supplement-rankings">七、补充排行榜参考</a>
+        <a href="#benchmark-history">八、曾经流行的评测基准与竞赛</a>
       </nav>
     </header>
 
@@ -279,7 +282,7 @@
         </table>
       </div>
       <p class="section-note">
-        注：公开性四档为 <code>私有</code> / <code>半私有</code> / <code>公开</code> / <code>动态</code>。AA 综合指数从未收录原版 SWE-bench（原因见<a href="#why-no-swebench">第六节</a>；独立 Coding Agent Index 用 FrontierCode 2.0 + Terminal-Bench 4.1 + SWE-Atlas-QnA）；版本沿革见<a href="aa-editorial.html">AA 简史与争议</a>（含 <a href="aa-editorial.html#terminal-bench">Terminal-Bench 版本史</a>），数学与人类偏好榜见<a href="aa-ranking.html#supplement-rankings">列排名依据</a>。
+        注：公开性四档为 <code>私有</code> / <code>半私有</code> / <code>公开</code> / <code>动态</code>。AA 综合指数从未收录原版 SWE-bench（原因见<a href="#why-no-swebench">第六节</a>；独立 Coding Agent Index 用 FrontierCode 2.0 + Terminal-Bench 4.1 + SWE-Atlas-QnA）；版本沿革见<a href="aa-editorial.html">AA 简史与争议</a>（含 <a href="aa-editorial.html#terminal-bench">Terminal-Bench 版本史</a>），数学与人类偏好榜见<a href="#supplement-rankings">第七节</a>。
       </p>
     </section>
 
@@ -1037,7 +1040,7 @@
           </li>
           <li>
             <strong>等 AA 有能力上沙箱时（2025-09 起），SWE-bench Verified 已经烂大街了。</strong>
-            它 500 道题全来自 12 个公开 Python 老库（Django、SymPy 等）的历史 PR。所有大模型都把 GitHub 爬过无数遍，污染太严重——连最早帮它筛选 Verified 集的 OpenAI，2026 年 2 月自己都弃用了。题本身也有硬伤：不少 Issue 写得含糊、单测太死板；而且有研究抽查发现，能过 SWE-bench 单测的 AI 补丁里，大约一半在真实开源项目里过不了维护者 Review（代码丑、破坏架构或钻单测空子）。
+            它 500 道题全来自 12 个公开 Python 老库（Django、SymPy 等）的历史 PR。模型在训练时可能已经见过题目和补丁。连参与筛选 Verified 题集的 OpenAI，也在 2026 年 2 月<a class="model-link" href="#benchmark-history">停止报告这项成绩</a>。题本身也有硬伤：不少 Issue 写得含糊、单测太死板；而且有研究抽查发现，能过 SWE-bench 单测的 AI 补丁里，大约一半在真实开源项目里过不了维护者 Review（代码丑、破坏架构或钻单测空子）。
           </li>
           <li>
             <strong>所以 AA 干脆绕过去，直接换了更抗刷的。</strong>
@@ -1158,6 +1161,78 @@
           <li><strong>继续挖矿派</strong>：只挖刚刚产生的新矿（SWE-bench Live、MathArena），或者挖没上公网的商业私库（<a class="model-link" href="#dec-2026">SWE-bench Pro</a>）；</li>
           <li><strong>放弃挖矿、花钱请专家现造私有题派</strong>：<a class="model-link" href="#dec-2026">DeepSWE</a>、<a class="model-link" href="#aa-current">FrontierCode 2.0</a>、<a class="model-link" href="#aa-current">AA-Briefcase</a>、<a class="model-link" href="#dec-2026">Agents' Last Exam</a>——造价极高，但彻底断了“背历史 PR”的后路。</li>
         </ul>
+      </div>
+    </section>
+
+    <!-- 七、补充排行榜参考 -->
+    <section id="supplement-rankings" class="bench-section">
+      <h2>七、补充排行榜参考</h2>
+      <p class="section-desc">
+        AA Intelligence Index 的构成为知识工作（Knowledge Work）/ coding / 科学 / 通用四类各占 25%，<strong>不含纯数学评测，也不含写作与文学评测</strong>。以下榜单可补足这些盲区：
+      </p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>榜单</th>
+              <th>相比 AA 的优势</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a class="model-link" href="https://lmarena.ai/" target="_blank" rel="noopener">LMArena</a></td>
+              <td class="wrap">人类盲评对战 Elo，行业影响力最大的榜单；直接反映真实使用偏好——写作风格、回答气质、拒答质量等 AA 完全不测的维度</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://matharena.ai/" target="_blank" rel="noopener">MathArena</a></td>
+              <td class="wrap">ETH SRI Lab 出品，用刚结束的现场竞赛题（AIME / IMO / HMMT）评测并由人类专家判卷，零题目污染；AA 指数中没有纯数学成分</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://epoch.ai/frontiermath" target="_blank" rel="noopener">FrontierMath</a></td>
+              <td class="wrap">Epoch AI 出品，研究级最难数学基准（含数学家未解的开放问题），用于区分模型能力天花板</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 八、曾经流行的评测基准与竞赛 -->
+    <section id="benchmark-history" class="bench-section">
+      <h2>八、曾经流行的评测基准与竞赛</h2>
+      <p class="section-desc">
+        读旧评测时，怎么判断分数还有多少参考价值？看领先队伍能否拉开差距、自动测试能否识别正确解法，也要看题目是否早已进入模型的训练数据。
+      </p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>基准或竞赛</th>
+              <th>当年测什么</th>
+              <th>后来发生了什么</th>
+              <th>现在可参考</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a class="model-link" href="https://aimoprize.com/" target="_blank" rel="noopener">AIMO Prize</a></td>
+              <td class="wrap">通过悬赏竞赛，鼓励公开模型达到国际数学奥林匹克（IMO）金牌水平。</td>
+              <td class="wrap"><strong>赛事终止。</strong>第三届进步奖中，多数队伍采用相同的基础模型和代码，得分集中。主办方认为前沿已转向研究数学，于 2026-09-16 <a class="model-link" href="https://aimoprize.com/updates/2026-09-16-update-on-xtx-markets-ai-philanthropy.md" target="_blank" rel="noopener">宣布结束赛事</a>，取消原定的 500 万美元大奖。</td>
+              <td><a class="model-link" href="https://epoch.ai/frontiermath" target="_blank" rel="noopener">FrontierMath</a>（研究数学）</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://www.swebench.com/" target="_blank" rel="noopener">SWE-bench Verified</a></td>
+              <td class="wrap">用 500 个经人工筛选的 GitHub 问题，检验编程 Agent 能否修复真实软件缺陷。</td>
+              <td class="wrap"><strong>OpenAI 停止报分。</strong>部分测试会错判正确补丁，模型也可能在训练时见过答案。OpenAI 于 2026-02-23 <a class="model-link" href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/" target="_blank" rel="noopener">公布分析</a>。SWE-bench 官方榜单仍<a class="model-link" href="https://github.com/SWE-bench/experiments" target="_blank" rel="noopener">接受符合条件的研究提交</a>。</td>
+              <td><a class="model-link" href="https://github.com/microsoft/SWE-bench-Live" target="_blank" rel="noopener">SWE-bench Live</a>（新近任务）</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://modelscope.cn/datasets/opencompass/LiveMathBench" target="_blank" rel="noopener">LiveMathBench</a></td>
+              <td class="wrap">OpenCompass 收集当时新出的高考和数学竞赛题，降低模型在训练时见过原题的可能性。</td>
+              <td class="wrap"><strong>题库长期未见新版。</strong>OpenCompass 的<a class="model-link" href="https://huggingface.co/datasets/opencompass/LiveMathBench/tree/main" target="_blank" rel="noopener">公开版本目录</a>仅列出 202412 和 202505，未见正式停更公告。用旧题评测新模型时，仍需核对训练数据的截止日期。</td>
+              <td><a class="model-link" href="https://matharena.ai/" target="_blank" rel="noopener">MathArena</a>（近期竞赛题）</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
