@@ -58,8 +58,32 @@ header h1 {
   font-size: 32px;
   font-weight: 700;
   letter-spacing: -0.5px;
+  line-height: 1.25;
   color: var(--text-primary);
   padding: 0 110px;
+}
+
+header h1 .title-en,
+header h1 .title-zh {
+  display: block;
+}
+
+header h1 .title-zh {
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  color: #334155;
+  margin-top: 4px;
+}
+
+.header-top:has(.back-link) {
+  flex-direction: column;
+  gap: 8px;
+}
+
+.header-top:has(.back-link) h1 {
+  padding: 0;
 }
 
 .github-link {

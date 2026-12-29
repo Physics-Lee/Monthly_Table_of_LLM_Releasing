@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>评测基准做法图谱 | LLM Release Timeline</title>
+  <title>LLM Benchmark Methodology Atlas · 评测基准做法图谱 | LLM Release Timeline</title>
   <link rel="stylesheet" href="styles.css">
   <style>
     .back-link {
@@ -75,13 +75,66 @@
     }
     td.muted { color: var(--text-secondary); }
     tr.anchor-row td { background: #fafafa; }
+    .bench-section h3 {
+      font-size: 15px;
+      margin: 20px 0 8px;
+      color: var(--text-primary);
+      scroll-margin-top: 16px;
+    }
+    .prose-block {
+      max-width: 980px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+    .prose-block p {
+      margin: 8px 0;
+    }
+    .prose-block strong {
+      color: var(--text-primary);
+    }
+    .prose-list {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    .prose-list li {
+      margin: 8px 0;
+    }
+    .prose-callout {
+      max-width: 980px;
+      margin-top: 16px;
+      padding: 12px 16px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-left: 3px solid var(--accent-primary);
+      border-radius: var(--radius-md);
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+    .prose-callout p {
+      margin: 6px 0;
+    }
+    .prose-callout strong {
+      color: var(--text-primary);
+    }
+    .prose-callout ul {
+      padding-left: 20px;
+      margin: 6px 0 4px;
+    }
+    .prose-callout li {
+      margin: 4px 0;
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
       <div class="header-top">
-        <h1>评测基准做法图谱</h1>
+        <h1>
+          <span class="title-en">LLM Benchmark Methodology Atlas</span>
+          <span class="title-zh">评测基准做法图谱</span>
+        </h1>
         <span class="back-link">
           <a href="./">← 返回时间线</a>　<a href="aa-ranking.html">列排名依据</a>　<a href="aa-editorial.html">AA 简史与争议</a>　<a href="aa-vendors.html">厂商名录</a>
         </span>
@@ -97,6 +150,7 @@
         <a href="#dec-2026-models">三、2026-12 新模型</a>
         <a href="#dec-2026">四、2026-12 前沿基准</a>
         <a href="#makers">五、主要出题机构</a>
+        <a href="#swebench-notes">六、SWE-bench 与“淘金法”</a>
       </nav>
     </header>
 
@@ -225,7 +279,7 @@
         </table>
       </div>
       <p class="section-note">
-        注：公开性四档为 <code>私有</code> / <code>半私有</code> / <code>公开</code> / <code>动态</code>。AA 综合指数从未收录原版 SWE-bench（独立 Coding Agent Index 用 FrontierCode 2.0 + Terminal-Bench 4.1 + SWE-Atlas-QnA）；版本沿革见<a href="aa-editorial.html">AA 简史与争议</a>，数学与人类偏好榜见<a href="aa-ranking.html#supplement-rankings">列排名依据</a>。
+        注：公开性四档为 <code>私有</code> / <code>半私有</code> / <code>公开</code> / <code>动态</code>。AA 综合指数从未收录原版 SWE-bench（原因见<a href="#why-no-swebench">第六节</a>；独立 Coding Agent Index 用 FrontierCode 2.0 + Terminal-Bench 4.1 + SWE-Atlas-QnA）；版本沿革见<a href="aa-editorial.html">AA 简史与争议</a>，数学与人类偏好榜见<a href="aa-ranking.html#supplement-rankings">列排名依据</a>。
       </p>
     </section>
 
@@ -946,6 +1000,144 @@
       <p class="section-note">
         注：<code>Laude Institute</code> 由 Andy Konwinski（Databricks / Perplexity 联创）创办，Alex Shaw 与 Ryan Marten 维护底层框架 Harbor，联合斯坦福 Ludwig Schmidt / Mike Merrill 团队在 <a href="https://www.tbench.ai/" target="_blank" rel="noopener">tbench.ai</a> 开源。
       </p>
+    </section>
+
+    <!-- 六、延伸解读：SWE-bench 与“历史淘金”范式 -->
+    <section id="swebench-notes" class="bench-section">
+      <h2>六、延伸解读：SWE-bench 与“历史淘金”范式</h2>
+
+      <h3 id="why-no-swebench">6.1 AA 里面为什么一直没有 SWE-bench（含 Verified）？</h3>
+      <div class="prose-block">
+        <p>就三个实在原因：</p>
+        <ol class="prose-list">
+          <li>
+            <strong>早期（2024–2025 上半）：跑不动，也扯不清。</strong>
+            AA 的立身之本是“覆盖 50+ 厂商、发模型一天出分、统一框架测裸模型”。SWE-bench 500 题要起 500 个 Docker 沙箱跑多轮 Agent，极费钱费时间；而且它特别吃 harness（Agent 壳子）——同一个模型换一套 CLI 框架能差出十几二十分。各家官宣都在用自家定制 CLI 刷 SWE-bench，AA 如果用统一简陋框架跑，测出来比厂商自报分低一大截，只会天天扯皮。
+          </li>
+          <li>
+            <strong>等 AA 有能力上沙箱时（2025-09 起），SWE-bench Verified 已经烂大街了。</strong>
+            它 500 道题全来自 12 个公开 Python 老库（Django、SymPy 等）的历史 PR。所有大模型都把 GitHub 爬过无数遍，污染太严重——连最早帮它筛选 Verified 集的 OpenAI，2026 年 2 月自己都弃用了。题本身也有硬伤：不少 Issue 写得含糊、单测太死板；而且有研究抽查发现，能过 SWE-bench 单测的 AI 补丁里，大约一半在真实开源项目里过不了维护者 Review（代码丑、破坏架构或钻单测空子）。
+          </li>
+          <li>
+            <strong>所以 AA 干脆绕过去，直接换了更抗刷的。</strong>
+            2025-09（v3.0）先上了 <strong>Terminal-Bench</strong>：给一个真实 Linux 终端，考开发、运维、排障全流程，不只局限在 12 个 Python 库修 Bug；2026-10（v5.0）又引入 Cognition 的 <strong>FrontierCode 2.0</strong>：全私有仓库任务，按真实维护者的合并标准打分，直接解决“公开 PR 被背题”和“过单测但代码烂”两个毛病。连 AA 自家专门的 Coding Agent Index 也没收原版 SWE-bench。
+          </li>
+        </ol>
+      </div>
+
+      <h3 id="history-mining">6.2 还有哪些基准用了“从真实历史记录里淘金”的思路？</h3>
+      <div class="prose-block">
+        <p>
+          SWE-bench 最聪明的地方，是不自己苦哈哈出题写答案，而是去互联网历史矿堆里找天然配对的<strong>「真实需求 + 现成验收标准」</strong>（Issue = 题目，合并后的 PR + 单测 = 答案和判卷机）。后来一大批主流基准都抄了这个“挖矿”思路，按矿源主要分 4 类：
+        </p>
+      </div>
+      <div class="table-wrapper" style="margin-top: 10px;">
+        <table>
+          <thead>
+            <tr>
+              <th>基准</th>
+              <th>矿源</th>
+              <th>机构 / 团队</th>
+              <th>挖法与验收标准</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a class="model-link" href="https://github.com/multi-swe-bench/multi-swe-bench" target="_blank" rel="noopener">Multi-SWE-bench</a></td>
+              <td class="muted">① GitHub（Issue / PR / Commit）</td>
+              <td class="muted">字节等</td>
+              <td class="wrap">同一套挖法，从 Python 扩到 Java、Go、Rust、C++、TS 等七八种语言</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://www.swebench.com/multimodal.html" target="_blank" rel="noopener">SWE-bench Multimodal</a></td>
+              <td class="muted">① GitHub（Issue / PR / Commit）</td>
+              <td class="muted">普林斯顿等</td>
+              <td class="wrap">专挖 GitHub 上带截图/录屏的 UI Bug Issue（界面错位、图表画歪），考多模态修代码</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/microsoft/SWE-bench-Live" target="_blank" rel="noopener">SWE-bench Live</a> / <a class="model-link" href="https://swe-rebench.com/" target="_blank" rel="noopener">SWE-rebench</a></td>
+              <td class="muted">① GitHub（Issue / PR / Commit）</td>
+              <td class="muted">Microsoft / Nebius</td>
+              <td class="wrap">挖新矿——持续自动抓最新合并的 PR，只考模型知识截止日期之后的题，治背题</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/ScaleAI/SWE-bench_Pro" target="_blank" rel="noopener">SWE-bench Pro</a></td>
+              <td class="muted">① GitHub（Issue / PR / Commit）</td>
+              <td class="muted">Scale AI</td>
+              <td class="wrap">开源库爬烂了，改挖商业私有库 + 强 Copyleft 仓库的多文件大 PR</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/SWE-Perf" target="_blank" rel="noopener">SWE-Perf</a></td>
+              <td class="muted">① GitHub（Issue / PR / Commit）</td>
+              <td class="muted">西交大 / TikTok</td>
+              <td class="wrap">不挖修 Bug，专挖 GitHub 上做性能优化的 PR，按实际提速幅度打分</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://libercoders.github.io/FeatureBench/" target="_blank" rel="noopener">FeatureBench</a></td>
+              <td class="muted">① GitHub（Issue / PR / Commit）</td>
+              <td class="muted">LiberCoders 等</td>
+              <td class="wrap">不挖小修小补，专挖从零加一整块新功能的 PR</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/commit-0/commit0" target="_blank" rel="noopener">Commit0</a></td>
+              <td class="muted">① GitHub（Issue / PR / Commit）</td>
+              <td class="muted">Cornell 等</td>
+              <td class="wrap">更狠——把现成开源库的函数体全挖空，只留文档和历史单测，让模型把整个库写回来</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/facebookresearch/swe-sweep" target="_blank" rel="noopener">SWE-sweep</a></td>
+              <td class="muted">① GitHub（Issue / PR / Commit）</td>
+              <td class="muted">Meta FAIR</td>
+              <td class="wrap">同样用历史仓库和真 Bug，但故意把 Issue 描述藏起来，考模型自己满仓库排雷</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/openai/SWELancer-Benchmark" target="_blank" rel="noopener">SWE-Lancer</a></td>
+              <td class="muted">② 外包平台（Upwork）</td>
+              <td class="muted">OpenAI</td>
+              <td class="wrap">直接挖 Upwork 上 1,400 多条真实结过账的外包开发单（总赏金 100 万美元）；甲方需求 = 题目，真实交付验收 = 判分，甚至能直接算出“这模型能挣多少钱”</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/openai/mle-bench" target="_blank" rel="noopener">MLE-bench</a></td>
+              <td class="muted">③ 竞赛平台（Kaggle / 算法赛 / 现场奥赛）</td>
+              <td class="muted">OpenAI</td>
+              <td class="wrap">挖 Kaggle 75 场历史机器学习竞赛，数据、评测指标、人类金银铜牌线全现成，专门测 AI 当算法工程师的水平</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/LiveCodeBench/LiveCodeBench" target="_blank" rel="noopener">LiveCodeBench</a></td>
+              <td class="muted">③ 竞赛平台（Kaggle / 算法赛 / 现场奥赛）</td>
+              <td class="muted">UCB / MIT</td>
+              <td class="wrap">按日期持续抓 LeetCode / Codeforces / AtCoder 最新比赛题和官方测试点，用时间戳防污染</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://matharena.ai/" target="_blank" rel="noopener">MathArena</a></td>
+              <td class="muted">③ 竞赛平台（Kaggle / 算法赛 / 现场奥赛）</td>
+              <td class="muted">ETH</td>
+              <td class="wrap">每场 AIME / IMO / HMMT 真人竞赛刚考完，直接把热乎真题搬来考模型</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/openai/frontier-evals" target="_blank" rel="noopener">PaperBench</a> &amp; <a class="model-link" href="https://github.com/siegelz/core-bench" target="_blank" rel="noopener">CORE-Bench</a></td>
+              <td class="muted">④ 真实论文与财报（arXiv / 顶会 / SEC）</td>
+              <td class="muted">OpenAI / 普林斯顿</td>
+              <td class="wrap">挖 ICML 等顶会论文 + 官方开源代码，只给论文让模型从零复现实验，原论文的实验结果就是标准答案</td>
+            </tr>
+            <tr>
+              <td><a class="model-link" href="https://github.com/patronus-ai/financebench" target="_blank" rel="noopener">FinanceBench</a></td>
+              <td class="muted">④ 真实论文与财报（arXiv / 顶会 / SEC）</td>
+              <td class="muted">Patronus AI</td>
+              <td class="wrap">挖美国证监会 SEC 的真实上市公司财报（10-K / 10-Q），真实财务数据就是标准答案</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="prose-callout">
+        <p><strong>“淘金法”的天花板在哪？</strong></p>
+        <p>淘金法省钱、真实，但有个死穴：只要矿在公网上，早晚会被模型公司拿去训练。所以看本页 2026 年的新一代榜，明显分成了两条路来补这个洞：</p>
+        <ul>
+          <li><strong>继续挖矿派</strong>：只挖刚刚产生的新矿（SWE-bench Live、MathArena），或者挖没上公网的商业私库（<a class="model-link" href="#dec-2026">SWE-bench Pro</a>）；</li>
+          <li><strong>放弃挖矿、花钱请专家现造私有题派</strong>：<a class="model-link" href="#dec-2026">DeepSWE</a>、<a class="model-link" href="#aa-current">FrontierCode 2.0</a>、<a class="model-link" href="#aa-current">AA-Briefcase</a>、<a class="model-link" href="#dec-2026">Agents' Last Exam</a>——造价极高，但彻底断了“背历史 PR”的后路。</li>
+        </ul>
+      </div>
     </section>
 
     <div class="footer">
