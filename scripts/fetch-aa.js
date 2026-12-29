@@ -33,6 +33,9 @@ const { execFile } = require('node:child_process');
 
 const DEFAULT_URL = 'https://artificialanalysis.ai/leaderboards/models';
 const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
+// Public single-benchmark score keys embedded in the leaderboard's Next.js RSC
+// payload (scores are 0..1 ratios on AA; stored here as 0..100 percentages).
+const BENCHMARK_KEYS = ['hle-diamond', 'terminalbench-4-1'];
 
 // Guardrail bounds for the parsed snapshot. The floor is temporarily low:
 // AA's Intelligence Index v5.1 rollout (2026-12-19) left only 41 of 214 listed
@@ -143,6 +146,82 @@ function parseLeaderboard(html) {
   return { entries, parsedRows, unscoredRows };
 }
 
+// Extract the models JSON array embedded in Next.js App Router RSC chunks
+// (self.__next_f.push([1, "..."])) and build per-benchmark sorted rankings.
+function extractNextFModels(html) {
+  const parts = [];
+  const re = /self\.__next_f\.push\(\[1,"((?:\\.|[^"\\])*)"\]\)/g;
+  let match;
+  while ((match = re.exec(html)) !== null) {
+    try {
+      parts.push(JSON.parse(`"${match[1]}"`));
+    } catch {
+      // ignore malformed chunk
+    }
+  }
+  if (parts.length === 0) return null;
+
+  const payload = parts.join('');
+  const marker = payload.indexOf('"modelCreatorName"');
+  if (marker === -1) return null;
+
+  const start = payload.lastIndexOf('[{"id":', marker);
+  if (start === -1) return null;
+
+  let depth = 0;
+  let inStr = false;
+  let escaped = false;
+  for (let i = start; i < payload.length; i++) {
+    const ch = payload[i];
+    if (inStr) {
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === '"') inStr = false;
+    } else if (ch === '"') {
+      inStr = true;
+    } else if (ch === '[') {
+      depth++;
+    } else if (ch === ']') {
+      depth--;
+      if (depth === 0) {
+        try {
+          const parsed = JSON.parse(payload.slice(start, i + 1));
+          return Array.isArray(parsed) ? parsed : null;
+        } catch {
+          return null;
+        }
+      }
+    }
+  }
+  return null;
+}
+
+function parseBenchmarks(html, keys = BENCHMARK_KEYS) {
+  const models = extractNextFModels(html);
+  if (!models) return {};
+
+  const active = models.filter(m => m && !m.deprecated && m.scores && typeof m.scores === 'object');
+  const result = {};
+
+  for (const key of keys) {
+    const scored = active
+      .filter(m => typeof m.scores[key] === 'number' && Number.isFinite(m.scores[key]) && m.name && m.modelCreatorName)
+      .sort((a, b) => b.scores[key] - a.scores[key] || a.name.localeCompare(b.name));
+
+    if (scored.length === 0) continue;
+
+    result[key] = scored.map((m, index) => ({
+      rank: index + 1,
+      model: m.name,
+      vendor: m.modelCreatorName,
+      score: Math.round(m.scores[key] * 1000) / 10,
+      slug: m.release && m.release.slug ? m.release.slug : null
+    }));
+  }
+
+  return result;
+}
+
 // Guardrails: refuse to write data that looks like a broken parse or a site redesign.
 // limits can be narrowed by tests; production keeps the module defaults.
 function validateEntries(entries, limits = {}) {
@@ -207,31 +286,35 @@ function updateFirstSeen(entries, firstSeenPath, today) {
   return sorted;
 }
 
-function buildSnapshot(entries, fetchedAt, lastChangedAt) {
+function buildSnapshot(entries, fetchedAt, lastChangedAt, benchmarks) {
   return {
     fetchedAt,
     lastChangedAt,
     source: DEFAULT_URL,
-    note: 'AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).',
-    entries
+    note: 'AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. benchmarks contains public single-benchmark scores extracted from the same page RSC payload (0..100%). Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).',
+    entries,
+    ...(benchmarks && Object.keys(benchmarks).length > 0 ? { benchmarks } : {})
   };
 }
 
 // Always rewrite the snapshot so fetchedAt reflects every successful fetch
 // (unchanged days still produce a heartbeat commit). lastChangedAt only
-// advances when the entries actually changed, so a multi-day frozen
-// lastChangedAt still exposes CI being served a stale cached page.
-function writeSnapshot(entries, outPath, fetchedAt) {
+// advances when the entries or benchmark scores actually changed, so a
+// multi-day frozen lastChangedAt still exposes CI being served a stale cache.
+function writeSnapshot(entries, outPath, fetchedAt, benchmarks) {
   let changed = true;
   let lastChangedAt = fetchedAt;
+  const nextBenchmarks = benchmarks && Object.keys(benchmarks).length > 0 ? benchmarks : undefined;
   if (fs.existsSync(outPath)) {
     const current = JSON.parse(fs.readFileSync(outPath, 'utf8'));
-    if (JSON.stringify(current.entries) === JSON.stringify(entries)) {
+    const sameEntries = JSON.stringify(current.entries) === JSON.stringify(entries);
+    const sameBenchmarks = JSON.stringify(current.benchmarks) === JSON.stringify(nextBenchmarks);
+    if (sameEntries && sameBenchmarks) {
       changed = false;
       lastChangedAt = current.lastChangedAt || current.fetchedAt || fetchedAt;
     }
   }
-  fs.writeFileSync(outPath, JSON.stringify(buildSnapshot(entries, fetchedAt, lastChangedAt), null, 2) + '\n', 'utf8');
+  fs.writeFileSync(outPath, JSON.stringify(buildSnapshot(entries, fetchedAt, lastChangedAt, nextBenchmarks), null, 2) + '\n', 'utf8');
   return changed;
 }
 
@@ -256,12 +339,20 @@ async function main() {
     process.exit(1);
   }
 
+  const benchmarks = parseBenchmarks(html);
+  if (Object.keys(benchmarks).length === 0) {
+    console.warn('Warning: no public benchmark scores found in RSC payload (continuing with main entries only)');
+  }
+
   const fetchedAt = new Date().toISOString();
-  const changed = writeSnapshot(entries, outPath, fetchedAt);
+  const changed = writeSnapshot(entries, outPath, fetchedAt, benchmarks);
   updateFirstSeen(entries, firstSeenPath, todayISO());
 
   console.log(`Fetched ${url}`);
   console.log(`  rows parsed: ${parsedRows} (scored ${entries.length}, unscored ${unscoredRows})`);
+  for (const [key, list] of Object.entries(benchmarks)) {
+    console.log(`  benchmark ${key}: ${list.length} scored models`);
+  }
   console.log(`  first-seen map: ${fs.existsSync(firstSeenPath) ? 'updated' : 'created'} at ${firstSeenPath}`);
   console.log(changed ? `  wrote ${outPath} (entries changed)` : `  wrote ${outPath} (entries unchanged, fetchedAt refreshed)`);
 }
@@ -274,8 +365,11 @@ if (require.main === module) {
 }
 
 module.exports = {
+  BENCHMARK_KEYS,
   fetchPageHTML,
   parseLeaderboard,
+  extractNextFModels,
+  parseBenchmarks,
   validateEntries,
   updateFirstSeen,
   buildSnapshot,

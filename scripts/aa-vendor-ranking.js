@@ -70,6 +70,19 @@ const NON_TEXT_COLUMNS = [
   'Vidu' // video models
 ];
 
+const BENCHMARK_META = {
+  'hle-diamond': {
+    label: 'HLE-Diamond',
+    unit: '%',
+    source: 'https://artificialanalysis.ai/evaluations/hle-diamond'
+  },
+  'terminalbench-4-1': {
+    label: 'Terminal-Bench 4.1',
+    unit: '%',
+    source: 'https://artificialanalysis.ai/evaluations/terminalbench-4-1'
+  }
+};
+
 function buildRanking(leaderboard, data) {
   const best = new Map();
 
@@ -95,7 +108,7 @@ function buildRanking(leaderboard, data) {
       estimated: Boolean(entry.estimated),
       aaRank: entry.rank
     }))
-    .sort((a, b) => b.score - a.score);
+    .sort((a, b) => b.score - a.score || a.aaRank - b.aaRank);
 
   // competition ranking: equal scores share the position of their first occurrence
   let position = 0;
@@ -107,6 +120,22 @@ function buildRanking(leaderboard, data) {
   });
 
   return ranked;
+}
+
+function buildBenchmarkRankings(leaderboard, data) {
+  const raw = leaderboard.benchmarks;
+  if (!raw || typeof raw !== 'object') return {};
+
+  const result = {};
+  for (const [key, entries] of Object.entries(raw)) {
+    if (!Array.isArray(entries) || entries.length === 0) continue;
+    const meta = BENCHMARK_META[key] || { label: key, unit: '%', source: leaderboard.source };
+    result[key] = {
+      ...meta,
+      ranked: buildRanking({ entries }, data)
+    };
+  }
+  return result;
 }
 
 function buildMissingVendors(leaderboard, data) {
@@ -138,10 +167,12 @@ function pad(value, width) {
 }
 
 function writeRankingArtifact(leaderboard, data, root) {
+  const benchmarks = buildBenchmarkRankings(leaderboard, data);
   const artifact = {
     fetchedAt: leaderboard.fetchedAt,
     source: leaderboard.source,
     ranked: buildRanking(leaderboard, data),
+    ...(Object.keys(benchmarks).length > 0 ? { benchmarks } : {}),
     missingVendors: buildMissingVendors(leaderboard, data),
     columnsWithoutEntry: buildColumnsWithoutEntry(data),
     excludedColumns: NON_TEXT_COLUMNS
@@ -202,4 +233,13 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { VENDOR_TO_COLUMN, NON_TEXT_COLUMNS, buildRanking, buildMissingVendors, buildColumnsWithoutEntry };
+module.exports = {
+  VENDOR_TO_COLUMN,
+  NON_TEXT_COLUMNS,
+  BENCHMARK_META,
+  buildRanking,
+  buildBenchmarkRankings,
+  buildMissingVendors,
+  buildColumnsWithoutEntry,
+  writeRankingArtifact
+};

@@ -30,7 +30,63 @@
       color: var(--text-tertiary);
       margin-top: 8px;
     }
-    td.score-cell { font-weight: 600; }
+    .table-wrapper table { min-width: 0; }
+    .rank-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 12px;
+    }
+    .rank-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .rank-tab:hover {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+    }
+    .rank-tab.active {
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
+      color: #ffffff;
+    }
+    .rank-tab .tab-count {
+      font-size: 11px;
+      opacity: 0.78;
+      font-variant-numeric: tabular-nums;
+    }
+    td.score-cell {
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    td.compare-cell {
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      color: var(--text-secondary);
+    }
+    td.compare-cell .sub-rank {
+      font-size: 11.5px;
+      color: var(--text-tertiary);
+      margin-left: 3px;
+    }
+    td.compare-cell.empty {
+      color: var(--text-tertiary);
+    }
+    th.active-col {
+      color: var(--accent-primary);
+    }
     td.intro-cell {
       font-size: 12px;
       color: var(--text-secondary);
@@ -50,14 +106,15 @@
     </header>
 
     <div class="rank-section">
-      <h2>厂商列排名（按最强模型 AA 得分）</h2>
+      <h2>厂商列排名（综合指数与公开单项对比）</h2>
+      <div class="rank-tabs" id="rankTabs" role="tablist" aria-label="切换排名依据"></div>
       <div class="table-wrapper">
         <table>
           <thead id="rankHead"></thead>
           <tbody id="rankBody"></tbody>
         </table>
       </div>
-      <p class="rank-note">同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。</p>
+      <p class="rank-note" id="rankNote">同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。</p>
     </div>
 
     <div class="rank-section">
@@ -126,6 +183,25 @@
   </div>
 
   <script>
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function formatScore(item, unit) {
+      if (unit === '%') return `${Number(item.score).toFixed(1)}%`;
+      return `${item.score}${item.estimated ? '*' : ''}`;
+    }
+
+    function renderCompareCell(item, unit) {
+      if (!item) return '<td class="compare-cell empty">—</td>';
+      const title = escapeHtml(`${item.model}（AA #${item.aaRank}）`);
+      return `<td class="compare-cell" title="${title}">${formatScore(item, unit)}<span class="sub-rank">#${item.rank}</span></td>`;
+    }
+
     document.addEventListener('DOMContentLoaded', async () => {
       const res = await fetch('aa-ranking.json');
       const data = await res.json();
@@ -134,16 +210,113 @@
       document.getElementById('snapshotTime').textContent =
         `AA 数据抓取时间：${ts.toLocaleString('zh-CN')} | 页面生成时间：${new Date(data.generatedAt).toLocaleString('zh-CN')}`;
 
-      document.getElementById('rankHead').innerHTML =
-        '<tr><th>#</th><th>AA 分数</th><th>厂商列</th><th>最强模型</th><th>AA 榜位</th></tr>';
-      document.getElementById('rankBody').innerHTML = data.ranked.map(item => `
-        <tr>
-          <td>${item.rank}</td>
-          <td class="score-cell">${item.score}${item.estimated ? '*' : ''}</td>
-          <td>${item.column}</td>
-          <td>${item.model}</td>
-          <td>#${item.aaRank}</td>
-        </tr>`).join('');
+      const benchmarks = data.benchmarks || {};
+      const hle = benchmarks['hle-diamond'];
+      const tb = benchmarks['terminalbench-4-1'];
+
+      const indexByCol = new Map((data.ranked || []).map(item => [item.column, item]));
+      const hleByCol = new Map((hle?.ranked || []).map(item => [item.column, item]));
+      const tbByCol = new Map((tb?.ranked || []).map(item => [item.column, item]));
+
+      const views = [
+        {
+          id: 'index',
+          label: 'AA 综合指数（列排序依据）',
+          rows: data.ranked || [],
+          scoreHeader: 'AA 综合分',
+          modelHeader: '综合最强模型',
+          unit: '',
+          compares: [
+            ...(hle ? [{ header: 'HLE-Diamond', map: hleByCol, unit: '%' }] : []),
+            ...(tb ? [{ header: 'Terminal-Bench 4.1', map: tbByCol, unit: '%' }] : [])
+          ],
+          note: hle || tb
+            ? '主表厂商列顺序以此为准；同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。右侧并列两项公开单项均取该厂商在对应基准下的最高分模型（悬停分数可看具体模型，可能与综合最强模型不同）。'
+            : '同分并列（名次跳跃）；带 * 的分数为 AA 标注的估计/不完整数据。'
+        }
+      ];
+
+      if (hle && hle.ranked?.length) {
+        views.push({
+          id: 'hle-diamond',
+          label: 'HLE-Diamond（公开 · 学术）',
+          rows: hle.ranked,
+          scoreHeader: 'HLE-Diamond',
+          modelHeader: '该项最强模型',
+          unit: '%',
+          compares: [
+            { header: 'AA 综合分', map: indexByCol, unit: '' },
+            ...(tb ? [{ header: 'Terminal-Bench 4.1', map: tbByCol, unit: '%' }] : [])
+          ],
+          note: `仅作横向对比，不改变主表列顺序。公开学术题库（1,000 题 = 500 推理 + 500 知识，闭卷无工具）；其中 272 题含图片，纯文本模型仅看题干不看图但分母仍为 1,000。原页：<a href="${escapeHtml(hle.source)}" target="_blank" rel="noopener">AA · HLE-Diamond</a>。`
+        });
+      }
+
+      if (tb && tb.ranked?.length) {
+        views.push({
+          id: 'terminalbench-4-1',
+          label: 'Terminal-Bench 4.1（公开 · 编程/Agent）',
+          rows: tb.ranked,
+          scoreHeader: 'Terminal-Bench 4.1',
+          modelHeader: '该项最强模型',
+          unit: '%',
+          compares: [
+            { header: 'AA 综合分', map: indexByCol, unit: '' },
+            ...(hle ? [{ header: 'HLE-Diamond', map: hleByCol, unit: '%' }] : [])
+          ],
+          note: `仅作横向对比，不改变主表列顺序。公开终端工程基准（66 项 Docker 沙箱任务，统一 <code>mini-swe-agent 3.1.0</code> 跑 3 轮取 pass@1 均值），侧重编程与 Agent 实操。原页：<a href="${escapeHtml(tb.source)}" target="_blank" rel="noopener">AA · Terminal-Bench 4.1</a>。`
+        });
+      }
+
+      const tabsEl = document.getElementById('rankTabs');
+      const headEl = document.getElementById('rankHead');
+      const bodyEl = document.getElementById('rankBody');
+      const noteEl = document.getElementById('rankNote');
+
+      let activeId = 'index';
+
+      function renderView(id) {
+        activeId = id;
+        const view = views.find(v => v.id === id) || views[0];
+
+        if (views.length > 1) {
+          tabsEl.innerHTML = views.map(v => `
+            <button type="button" class="rank-tab${v.id === view.id ? ' active' : ''}" role="tab" aria-selected="${v.id === view.id}" data-view="${v.id}">
+              ${escapeHtml(v.label)}<span class="tab-count">${v.rows.length}</span>
+            </button>`).join('');
+        } else {
+          tabsEl.style.display = 'none';
+        }
+
+        headEl.innerHTML = `<tr>
+          <th>#</th>
+          <th class="active-col">${escapeHtml(view.scoreHeader)}</th>
+          <th>厂商列</th>
+          <th>${escapeHtml(view.modelHeader)}</th>
+          <th>AA 榜位</th>
+          ${view.compares.map(c => `<th>${escapeHtml(c.header)}</th>`).join('')}
+        </tr>`;
+
+        bodyEl.innerHTML = view.rows.map(item => `
+          <tr>
+            <td>${item.rank}</td>
+            <td class="score-cell">${formatScore(item, view.unit)}</td>
+            <td>${escapeHtml(item.column)}</td>
+            <td>${escapeHtml(item.model)}</td>
+            <td>#${item.aaRank}</td>
+            ${view.compares.map(c => renderCompareCell(c.map.get(item.column), c.unit)).join('')}
+          </tr>`).join('');
+
+        noteEl.innerHTML = view.note;
+      }
+
+      tabsEl.addEventListener('click', (event) => {
+        const btn = event.target.closest('.rank-tab');
+        if (!btn) return;
+        renderView(btn.dataset.view);
+      });
+
+      renderView(activeId);
 
       // 编者注：厂商名录（含本表全部厂商的简介）已移至 aa-vendors.html
     });

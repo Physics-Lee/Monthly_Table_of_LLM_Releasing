@@ -5,6 +5,7 @@ const path = require('node:path');
 
 const {
   parseLeaderboard,
+  parseBenchmarks,
   validateEntries,
   updateFirstSeen,
   writeSnapshot
@@ -142,9 +143,71 @@ function testWriteSnapshot() {
   const grown = fs.readFileSync(outPath, 'utf8');
   assert.match(grown, /"model": "B"/);
   assert.match(grown, /"lastChangedAt": "2026-09-02T00:00:00Z"/);
+
+  // benchmark-only changes also advance lastChangedAt and persist benchmarks
+  const benches = { 'hle-diamond': [{ rank: 1, model: 'A', vendor: 'X', score: 80.2, slug: 'a' }] };
+  assert.equal(writeSnapshot([...entries, { rank: 2, model: 'B', vendor: 'X', score: 60, slug: 'b' }], outPath, '2026-09-03T00:00:00Z', benches), true);
+  assert.equal(writeSnapshot([...entries, { rank: 2, model: 'B', vendor: 'X', score: 60, slug: 'b' }], outPath, '2026-09-04T00:00:00Z', benches), false);
+  const parsedOut = JSON.parse(fs.readFileSync(outPath, 'utf8'));
+  assert.equal(parsedOut.lastChangedAt, '2026-09-03T00:00:00Z');
+  assert.deepEqual(parsedOut.benchmarks, benches);
+}
+
+function testParseBenchmarks() {
+  const rscModels = [
+    {
+      id: '1',
+      name: 'Claude Fable 5.2 (Max)',
+      modelCreatorName: 'Anthropic',
+      deprecated: false,
+      release: { slug: 'claude-fable-5-2' },
+      scores: { 'hle-diamond': 0.802, 'terminalbench-4-1': 0.6512 }
+    },
+    {
+      id: '2',
+      name: 'Claude Opus 5.6 (Max)',
+      modelCreatorName: 'Anthropic',
+      deprecated: false,
+      release: { slug: 'claude-opus-5-6' },
+      scores: { 'hle-diamond': 0.759, 'terminalbench-4-1': 0.73737 }
+    },
+    {
+      id: '3',
+      name: 'Old Deprecated Model',
+      modelCreatorName: 'OpenAI',
+      deprecated: true,
+      release: { slug: 'old' },
+      scores: { 'hle-diamond': 0.99 }
+    },
+    {
+      id: '4',
+      name: 'Kimi K3.1 Pro (Max)',
+      modelCreatorName: 'Kimi',
+      deprecated: false,
+      release: { slug: 'kimi-k3-1-pro' },
+      scores: { 'terminalbench-4-1': 0.692 }
+    }
+  ];
+  const chunk = `prefix:${JSON.stringify(rscModels)}:suffix`;
+  const rscHtml = `<script>self.__next_f.push([1,${JSON.stringify(chunk)}])</script>`;
+
+  const benches = parseBenchmarks(rscHtml);
+  assert.deepEqual(benches['hle-diamond'], [
+    { rank: 1, model: 'Claude Fable 5.2 (Max)', vendor: 'Anthropic', score: 80.2, slug: 'claude-fable-5-2' },
+    { rank: 2, model: 'Claude Opus 5.6 (Max)', vendor: 'Anthropic', score: 75.9, slug: 'claude-opus-5-6' }
+  ]);
+  assert.deepEqual(benches['terminalbench-4-1'], [
+    { rank: 1, model: 'Claude Opus 5.6 (Max)', vendor: 'Anthropic', score: 73.7, slug: 'claude-opus-5-6' },
+    { rank: 2, model: 'Kimi K3.1 Pro (Max)', vendor: 'Kimi', score: 69.2, slug: 'kimi-k3-1-pro' },
+    { rank: 3, model: 'Claude Fable 5.2 (Max)', vendor: 'Anthropic', score: 65.1, slug: 'claude-fable-5-2' }
+  ]);
+
+  // HTML without RSC payload degrades cleanly to empty object
+  assert.deepEqual(parseBenchmarks(HTML_FIXTURE), {});
 }
 
 testParseLeaderboard();
+testParseBenchmarks();
 testValidateEntries();
 testUpdateFirstSeen();
 testWriteSnapshot();
