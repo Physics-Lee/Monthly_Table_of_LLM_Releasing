@@ -55,10 +55,11 @@ header {
 }
 
 header h1 {
-  font-size: 36px;
+  font-size: 32px;
   font-weight: 700;
   letter-spacing: -0.5px;
   color: var(--text-primary);
+  padding: 0 110px;
 }
 
 .github-link {
@@ -450,7 +451,8 @@ td:empty::after {
   }
 
   header h1 {
-    font-size: 26px;
+    font-size: 24px;
+    padding: 0;
   }
 
   .github-link {

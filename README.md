@@ -1,4 +1,4 @@
-# LLM Release Timeline
+# Monthly Table of LLM Releases since the Rise of ChatGPT (2022-11–)
 
 > 持续追踪全球大模型发布动态 | 世表 1948–2016 · 年表 2017–2022 · 月表 22-Nov 起
 
