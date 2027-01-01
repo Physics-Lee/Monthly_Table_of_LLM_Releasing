@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-31T03:46:01.307Z",
-  "lastChangedAt": "2026-12-31T03:46:01.307Z",
+  "fetchedAt": "2027-01-01T03:52:43.137Z",
+  "lastChangedAt": "2027-01-01T03:52:43.137Z",
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "note": "AA Intelligence Index leaderboard snapshot - SCORED entries only, COMPLETE for the current-models view (default filters: Status Current, sorted by Intelligence Index; unscored and deprecated models are NOT in this file). estimated=true means AA marked the score with an asterisk (incomplete/approximate). slug is the AA model-page path used by update-monthly.js. benchmarks contains public single-benchmark scores extracted from the same page RSC payload (0..100%). Auto-refreshed by scripts/fetch-aa.js (aa-daily workflow). fetchedAt is stamped on every successful fetch; lastChangedAt only advances when entries actually change (stale-cache detection signal).",
   "entries": [
@@ -27,157 +27,157 @@
     },
     {
       "rank": 4,
+      "model": "Grok 5 (high)",
+      "vendor": "SpaceX",
+      "score": 60,
+      "slug": "grok-5"
+    },
+    {
+      "rank": 5,
       "model": "Gemini 4 Neon (xhigh)",
       "vendor": "Google",
       "score": 59,
       "slug": "gemini-4-neon"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "model": "Claude Sonnet 5.6 (max, default fallback)",
       "vendor": "Anthropic",
       "score": 59,
       "slug": "claude-sonnet-5-6"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "model": "Gemini 4 Carbon (high)",
       "vendor": "Google",
       "score": 55,
       "slug": "gemini-4-carbon"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "model": "Gemini Helium (xhigh)",
       "vendor": "Google",
       "score": 55,
       "slug": "gemini-helium"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "model": "GPT-6.2 Sol (max)",
       "vendor": "OpenAI",
       "score": 54,
       "slug": "gpt-6-2-sol"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "model": "Gemini 4 Hydrogen (xhigh)",
       "vendor": "Google",
       "score": 51,
       "slug": "gemini-4-hydrogen"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "model": "GPT-6.1 Terra (max)",
       "vendor": "OpenAI",
       "score": 47,
       "slug": "gpt-6-1-terra"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "model": "Muse Wonder Full (max)",
       "vendor": "Meta",
       "score": 46,
       "slug": "muse-wonder-full"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "model": "Kimi K3.2 Flash (max)",
       "vendor": "Kimi",
       "score": 44,
       "slug": "kimi-k3-2-flash"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "model": "MiniMax-M4 (max)",
       "vendor": "MiniMax",
       "score": 43,
       "slug": "minimax-m4"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "model": "Kimi K3.1 Pro (max)",
       "vendor": "Kimi",
       "score": 43,
       "slug": "kimi-k3-1-pro"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "model": "Ling 3.3 Flash",
       "vendor": "InclusionAI",
       "score": 41,
       "slug": "ling-3-3-flash"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "model": "Muse Wonder (max)",
       "vendor": "Meta",
       "score": 40,
       "slug": "muse-wonder"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "model": "DeepSeek V4.1 Flash 1214 (max)",
       "vendor": "DeepSeek",
       "score": 40,
       "slug": "deepseek-v4-1-flash"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "model": "Qwen4 Max",
       "vendor": "Alibaba",
       "score": 39,
       "slug": "qwen4-max"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model": "SubQ Savant 1.5",
       "vendor": "Subquadratic",
       "score": 38,
       "slug": "subq-savant-1-5"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "model": "Muse Ember 1.1 (max)",
       "vendor": "Meta",
       "score": 37,
       "slug": "muse-ember-1-1"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "model": "GLM-5.4 (max)",
       "vendor": "Z.ai",
       "score": 37,
       "slug": "glm-5-4"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "model": "Mistral 5 Flash (max)",
       "vendor": "Mistral",
       "score": 37,
       "slug": "mistral-5-0-flash"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "model": "Step 5",
       "vendor": "StepFun",
       "score": 37,
       "slug": "step-5"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "model": "Amazon Ergo",
       "vendor": "Amazon",
       "score": 35,
       "slug": "amazon-ergo"
-    },
-    {
-      "rank": 25,
-      "model": "Grok 4.7 (xhigh)",
-      "vendor": "SpaceXAI",
-      "score": 34,
-      "slug": "grok-4-7"
     },
     {
       "rank": 26,
@@ -195,7 +195,7 @@
     },
     {
       "rank": 28,
-      "model": "Xing4.1-flash",
+      "model": "Xing4.1-Flash",
       "vendor": "China Telecom AI",
       "score": 33,
       "slug": "xing4-1-flash"
@@ -499,1105 +499,1112 @@
       },
       {
         "rank": 27,
+        "model": "Grok 5 (Max)",
+        "vendor": "SpaceX",
+        "score": 60.2,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 28,
+        "model": "Grok 5 (High)",
+        "vendor": "SpaceX",
+        "score": 59.4,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 29,
         "model": "Gemini 4 Hydrogen (Xhigh)",
         "vendor": "Google",
         "score": 58.8,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 28,
+        "rank": 30,
         "model": "GPT-6.2 Sol (High)",
         "vendor": "OpenAI",
         "score": 58.3,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 29,
+        "rank": 31,
         "model": "Gemini Helium (High)",
         "vendor": "Google",
         "score": 57.1,
         "slug": "gemini-helium"
       },
       {
-        "rank": 30,
+        "rank": 32,
         "model": "Gemini 4 Argon (High)",
         "vendor": "Google",
         "score": 56.7,
         "slug": "gemini-4-argon"
       },
       {
-        "rank": 31,
+        "rank": 33,
         "model": "GPT-6.3 Astra (Medium)",
         "vendor": "OpenAI",
         "score": 56.2,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 32,
+        "rank": 34,
+        "model": "Grok 5 (Medium)",
+        "vendor": "SpaceX",
+        "score": 55.2,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 35,
         "model": "Gemini 4 Hydrogen (High)",
         "vendor": "Google",
         "score": 54.9,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 33,
+        "rank": 36,
         "model": "Gemini 4 Neon (Low)",
         "vendor": "Google",
         "score": 54.2,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 34,
+        "rank": 37,
         "model": "Claude Sonnet 5.6 (Medium, Default Fallback)",
         "vendor": "Anthropic",
         "score": 53.8,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 35,
+        "rank": 38,
         "model": "Claude Sonnet 5.6 (Low, Default Fallback)",
         "vendor": "Anthropic",
         "score": 51,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 36,
+        "rank": 39,
         "model": "GPT-6.2 Sol (Medium)",
         "vendor": "OpenAI",
         "score": 50.7,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 37,
+        "rank": 40,
         "model": "Muse Wonder Full (Max)",
         "vendor": "Meta",
         "score": 48.5,
         "slug": "muse-wonder-full"
       },
       {
-        "rank": 38,
+        "rank": 41,
         "model": "Gemini 4 Hydrogen (Medium)",
         "vendor": "Google",
         "score": 47.7,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 39,
+        "rank": 42,
         "model": "GPT-6.1 Terra (Max)",
         "vendor": "OpenAI",
         "score": 47.3,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 40,
+        "rank": 43,
         "model": "GPT-6.3 Astra (Low)",
         "vendor": "OpenAI",
         "score": 45.9,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 41,
+        "rank": 44,
         "model": "Gemini Helium (Medium)",
         "vendor": "Google",
         "score": 45,
         "slug": "gemini-helium"
       },
       {
-        "rank": 42,
+        "rank": 45,
         "model": "Qwen4 Max",
         "vendor": "Alibaba",
         "score": 44.9,
         "slug": "qwen4-max"
       },
       {
-        "rank": 43,
+        "rank": 46,
         "model": "MiniMax-M4 (Max)",
         "vendor": "MiniMax",
         "score": 43.7,
         "slug": "minimax-m4"
       },
       {
-        "rank": 44,
+        "rank": 47,
         "model": "Step 5",
         "vendor": "StepFun",
         "score": 43.5,
         "slug": "step-5"
       },
       {
-        "rank": 45,
+        "rank": 48,
         "model": "Gemini 4 Argon (Medium)",
         "vendor": "Google",
         "score": 42.5,
         "slug": "gemini-4-argon"
       },
       {
-        "rank": 46,
+        "rank": 49,
         "model": "GPT-6.1 Terra (Xhigh)",
         "vendor": "OpenAI",
         "score": 42.3,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 47,
+        "rank": 50,
         "model": "Kimi K3.2 Flash (Max)",
         "vendor": "Kimi",
         "score": 39.3,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 48,
+        "rank": 51,
         "model": "Muse Wonder (Max)",
         "vendor": "Meta",
         "score": 39,
         "slug": "muse-wonder"
       },
       {
-        "rank": 49,
+        "rank": 52,
         "model": "Kimi K3.1 Pro (Max)",
         "vendor": "Kimi",
         "score": 37.3,
         "slug": "kimi-k3-1-pro"
       },
       {
-        "rank": 50,
+        "rank": 53,
         "model": "Ling 3.3 Flash",
         "vendor": "InclusionAI",
         "score": 37.1,
         "slug": "ling-3-3-flash"
       },
       {
-        "rank": 51,
+        "rank": 54,
         "model": "GLM-5.4 (Max)",
         "vendor": "Z.ai",
         "score": 36.9,
         "slug": "glm-5-4"
       },
       {
-        "rank": 52,
+        "rank": 55,
         "model": "GPT-6.1 Terra (High)",
         "vendor": "OpenAI",
         "score": 35.4,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 53,
+        "rank": 56,
+        "model": "Grok 5 (Low)",
+        "vendor": "SpaceX",
+        "score": 35.1,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 57,
         "model": "GPT-6.2 Sol (Low)",
         "vendor": "OpenAI",
         "score": 34.5,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 54,
+        "rank": 58,
         "model": "Muse Wonder (High)",
         "vendor": "Meta",
         "score": 34.5,
         "slug": "muse-wonder"
       },
       {
-        "rank": 55,
+        "rank": 59,
         "model": "Kimi K3.2 Flash (Xhigh)",
         "vendor": "Kimi",
         "score": 34,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 56,
+        "rank": 60,
         "model": "Gemini Helium (Low)",
         "vendor": "Google",
         "score": 33.7,
         "slug": "gemini-helium"
       },
       {
-        "rank": 57,
+        "rank": 61,
         "model": "DeepSeek V4.1 Flash 1214 (Max)",
         "vendor": "DeepSeek",
         "score": 33.1,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 58,
+        "rank": 62,
         "model": "Mistral 5 Flash (Max)",
         "vendor": "Mistral",
         "score": 32.7,
         "slug": "mistral-5-0-flash"
       },
       {
-        "rank": 59,
+        "rank": 63,
         "model": "Tencent Hy4",
         "vendor": "Tencent",
         "score": 32.7,
         "slug": "tencent-hy4"
       },
       {
-        "rank": 60,
+        "rank": 64,
         "model": "MiniMax-M4 (Xhigh)",
         "vendor": "MiniMax",
         "score": 32.5,
         "slug": "minimax-m4"
       },
       {
-        "rank": 61,
+        "rank": 65,
         "model": "Gemini 4 Hydrogen (Low)",
         "vendor": "Google",
         "score": 32.2,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 62,
+        "rank": 66,
         "model": "Gemini 3.1 Pro Preview",
         "vendor": "Google",
         "score": 31.4,
         "slug": "gemini-3-1-pro-preview"
       },
       {
-        "rank": 63,
+        "rank": 67,
         "model": "GPT-6.1 Terra (Medium)",
         "vendor": "OpenAI",
         "score": 31.3,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 64,
+        "rank": 68,
         "model": "MiniMax-M4 (Medium)",
         "vendor": "MiniMax",
         "score": 31.2,
         "slug": "minimax-m4"
       },
       {
-        "rank": 65,
+        "rank": 69,
         "model": "SubQ Savant 1.5",
         "vendor": "Subquadratic",
         "score": 30.6,
         "slug": "subq-savant-1-5"
       },
       {
-        "rank": 66,
+        "rank": 70,
         "model": "Muse Ember 1.1 (Xhigh)",
         "vendor": "Meta",
         "score": 30,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 67,
+        "rank": 71,
         "model": "Claude Haiku 5.5 (Max)",
         "vendor": "Anthropic",
         "score": 29.6,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 68,
+        "rank": 72,
         "model": "MiniMax-M4 (High)",
         "vendor": "MiniMax",
         "score": 29.4,
         "slug": "minimax-m4"
       },
       {
-        "rank": 69,
+        "rank": 73,
         "model": "MiniMax-M4 (Low)",
         "vendor": "MiniMax",
         "score": 29.2,
         "slug": "minimax-m4"
       },
       {
-        "rank": 70,
+        "rank": 74,
         "model": "Muse Ember 1.1 (Max)",
         "vendor": "Meta",
         "score": 29,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 71,
+        "rank": 75,
         "model": "Claude Haiku 5.5 (Xhigh)",
         "vendor": "Anthropic",
         "score": 28.8,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 72,
+        "rank": 76,
         "model": "Inkling 2 Small",
         "vendor": "Thinking Machines",
         "score": 28.7,
         "slug": "inkling-2-small"
       },
       {
-        "rank": 73,
+        "rank": 77,
         "model": "DeepSeek V4.1 Flash 1214 (High)",
         "vendor": "DeepSeek",
         "score": 28.6,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 74,
+        "rank": 78,
         "model": "MiniMax-M3.1-Flash",
         "vendor": "MiniMax",
         "score": 28.1,
         "slug": "minimax-m3-1-flash"
       },
       {
-        "rank": 75,
+        "rank": 79,
         "model": "Muse Ember 1.1 (High)",
         "vendor": "Meta",
         "score": 27.6,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 76,
+        "rank": 80,
         "model": "Kimi K3.2 Flash (High)",
         "vendor": "Kimi",
         "score": 27.5,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 77,
+        "rank": 81,
         "model": "Gemini Helium (Minimal)",
         "vendor": "Google",
         "score": 27.1,
         "slug": "gemini-helium"
       },
       {
-        "rank": 78,
+        "rank": 82,
         "model": "JoyAI-VL-Preview",
         "vendor": "Joy Future Academy",
         "score": 26.7,
         "slug": "joyai-vl"
       },
       {
-        "rank": 79,
+        "rank": 83,
         "model": "Muse Spark Open (Xhigh)",
         "vendor": "Meta",
         "score": 26.3,
         "slug": "muse-spark-open"
       },
       {
-        "rank": 80,
+        "rank": 84,
         "model": "GLM-5.4 (High)",
         "vendor": "Z.ai",
         "score": 25,
         "slug": "glm-5-4"
       },
       {
-        "rank": 81,
+        "rank": 85,
         "model": "GPT-6.1 Terra (Low)",
         "vendor": "OpenAI",
         "score": 24.9,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 82,
+        "rank": 86,
         "model": "Muse Glimmer 1.5 (Xhigh)",
         "vendor": "Meta",
         "score": 24.7,
         "slug": "muse-glimmer-1-5"
       },
       {
-        "rank": 83,
+        "rank": 87,
         "model": "Mistral 5 Nano (Max)",
         "vendor": "Mistral",
         "score": 24.6,
         "slug": "mistral-5-0-nano"
       },
       {
-        "rank": 84,
+        "rank": 88,
         "model": "DeepSeek V4.1 Flash 1214 (Low)",
         "vendor": "DeepSeek",
         "score": 24.4,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 85,
+        "rank": 89,
         "model": "Claude Haiku 5.5 (High)",
         "vendor": "Anthropic",
         "score": 23.7,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 86,
-        "model": "Grok 4.7 (High)",
-        "vendor": "SpaceXAI",
-        "score": 23.6,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 87,
-        "model": "Grok 4.7 (Xhigh)",
-        "vendor": "SpaceXAI",
-        "score": 23.2,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 88,
+        "rank": 90,
         "model": "ERNIE 5.5 Flash Preview",
         "vendor": "Baidu",
         "score": 22.5,
         "slug": "ernie-5-5-flash"
       },
       {
-        "rank": 89,
+        "rank": 91,
         "model": "GPT-6 Luna (Max)",
         "vendor": "OpenAI",
         "score": 22.2,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 90,
+        "rank": 92,
         "model": "DeepSeek V4 Flash Vision (Max)",
         "vendor": "DeepSeek",
         "score": 21.1,
         "slug": "deepseek-v4-flash-vision"
       },
       {
-        "rank": 91,
+        "rank": 93,
         "model": "Amazon Ergo",
         "vendor": "Amazon",
         "score": 20.5,
         "slug": "amazon-ergo"
       },
       {
-        "rank": 92,
+        "rank": 94,
         "model": "DeepSeek V4 Pro 0813 (High)",
         "vendor": "DeepSeek",
         "score": 20.5,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 93,
+        "rank": 95,
         "model": "Qwen3.8 2.4T A95B",
         "vendor": "Alibaba",
         "score": 20.1,
         "slug": "qwen3-8-2-4t-a95b"
       },
       {
-        "rank": 94,
+        "rank": 96,
         "model": "DeepSeek V4 Pro 0813 (Max)",
         "vendor": "DeepSeek",
         "score": 19.5,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 95,
+        "rank": 97,
         "model": "Nex N3-Flash-Preview (max)",
         "vendor": "Shanghai Innovation Institute",
         "score": 19.2,
         "slug": "nex-n3-flash-preview"
       },
       {
-        "rank": 96,
+        "rank": 98,
         "model": "GPT-6 Luna (Xhigh)",
         "vendor": "OpenAI",
         "score": 18.9,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 97,
-        "model": "Grok 4.7 (Low)",
-        "vendor": "SpaceXAI",
-        "score": 18.5,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 98,
+        "rank": 99,
         "model": "GLM-5.3-Flash (Max)",
         "vendor": "Z.ai",
         "score": 18.2,
         "slug": "glm-5-3-flash"
       },
       {
-        "rank": 99,
+        "rank": 100,
         "model": "Tencent Hy4 Flash",
         "vendor": "Tencent",
         "score": 17.9,
         "slug": "tencent-hy4-flash"
       },
       {
-        "rank": 100,
+        "rank": 101,
         "model": "Kimi K3.2 Flash (Medium)",
         "vendor": "Kimi",
         "score": 17.5,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 101,
+        "rank": 102,
         "model": "Mistral Large 4 (High)",
         "vendor": "Mistral",
         "score": 17.3,
         "slug": "mistral-large-4"
       },
       {
-        "rank": 102,
+        "rank": 103,
         "model": "Agnes 2.5 Pro Theta",
         "vendor": "Sapiens AI",
         "score": 16.8,
         "slug": "agnes-2-5-pro-theta"
       },
       {
-        "rank": 103,
+        "rank": 104,
         "model": "Claude Haiku 5.5 (Medium)",
         "vendor": "Anthropic",
         "score": 16.8,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 104,
+        "rank": 105,
         "model": "JT-4.1 Flash 236B A21B",
         "vendor": "China Mobile",
         "score": 16.4,
         "slug": "jt-4-1-flash-236b-a21b"
       },
       {
-        "rank": 105,
+        "rank": 106,
         "model": "Solar Mini 4.5",
         "vendor": "Upstage",
         "score": 16.4,
         "slug": "solar-mini-4-5"
       },
       {
-        "rank": 106,
+        "rank": 107,
         "model": "Qwen3.8-Flash-Next",
         "vendor": "Alibaba",
         "score": 16.3,
         "slug": "qwen3-8-flash-next"
       },
       {
-        "rank": 107,
+        "rank": 108,
         "model": "Beam 2.0 (Pre-RL Checkpoint)",
         "vendor": "Reflection",
         "score": 15.6,
         "slug": "reflection-beam-2-0-pre-rl-checkpoint"
       },
       {
-        "rank": 108,
+        "rank": 109,
         "model": "GPT-6 Luna (High)",
         "vendor": "OpenAI",
         "score": 15.6,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 109,
+        "rank": 110,
         "model": "Inkling 2 Mini",
         "vendor": "Thinking Machines",
         "score": 15.2,
         "slug": "inkling-2-mini"
       },
       {
-        "rank": 110,
+        "rank": 111,
         "model": "MiMo-V2.6-Pro",
         "vendor": "Xiaomi",
         "score": 15.2,
         "slug": "mimo-v2-6-pro"
       },
       {
-        "rank": 111,
+        "rank": 112,
         "model": "GPT-6 Luna (Medium)",
         "vendor": "OpenAI",
         "score": 15.1,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 112,
+        "rank": 113,
         "model": "Kimi K2.7 Code",
         "vendor": "Kimi",
         "score": 14.8,
         "slug": "kimi-k2-7-code"
       },
       {
-        "rank": 113,
-        "model": "Xing4.1-flash",
+        "rank": 114,
+        "model": "Xing4.1-Flash",
         "vendor": "China Telecom AI",
         "score": 14.8,
         "slug": "xing4-1-flash"
       },
       {
-        "rank": 114,
+        "rank": 115,
         "model": "GPT-5.5 Instant (June 2026)",
         "vendor": "OpenAI",
         "score": 14.6,
         "slug": "gpt-5-5-instant-06-26"
       },
       {
-        "rank": 115,
+        "rank": 116,
         "model": "GPT-6.1 Terra (Non-reasoning)",
         "vendor": "OpenAI",
         "score": 14.5,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 116,
+        "rank": 117,
         "model": "GLM-5.4 (Low)",
         "vendor": "Z.ai",
         "score": 14.3,
         "slug": "glm-5-4"
       },
       {
-        "rank": 117,
+        "rank": 118,
         "model": "Claude Haiku 5.5 (Low)",
         "vendor": "Anthropic",
         "score": 14.1,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 118,
+        "rank": 119,
         "model": "Mistral Large 4 (Medium)",
         "vendor": "Mistral",
         "score": 13.9,
         "slug": "mistral-large-4"
       },
       {
-        "rank": 119,
+        "rank": 120,
         "model": "Qwen3.7 Plus",
         "vendor": "Alibaba",
         "score": 13.9,
         "slug": "qwen3-7-plus"
       },
       {
-        "rank": 120,
+        "rank": 121,
         "model": "MiMo-V2.6-Flash",
         "vendor": "Xiaomi",
         "score": 13.7,
         "slug": "mimo-v2-6-flash"
       },
       {
-        "rank": 121,
+        "rank": 122,
         "model": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
         "vendor": "Multiverse Computing",
         "score": 13.1,
         "slug": "quasar-1-2-358b"
       },
       {
-        "rank": 122,
+        "rank": 123,
         "model": "Quasar 438B (Max, Based on GLM-5.2)",
         "vendor": "Multiverse Computing",
         "score": 13.1,
         "slug": "quasar-438b"
       },
       {
-        "rank": 123,
+        "rank": 124,
         "model": "Beam 1.0",
         "vendor": "Reflection",
         "score": 12.8,
         "slug": "reflection-beam"
       },
       {
-        "rank": 124,
+        "rank": 125,
         "model": "Kimi K3.2 Flash (Low)",
         "vendor": "Kimi",
         "score": 12.6,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 125,
+        "rank": 126,
         "model": "Qwen3.5 397B A17B (Reasoning)",
         "vendor": "Alibaba",
         "score": 12.4,
         "slug": "qwen3-5-397b-a17b"
       },
       {
-        "rank": 126,
+        "rank": 127,
         "model": "Apodex 1.1",
         "vendor": "Apodex",
         "score": 11.6,
         "slug": "apodex-1-1"
       },
       {
-        "rank": 127,
+        "rank": 128,
         "model": "LongCat 2.0",
         "vendor": "LongCat",
         "score": 11.5,
         "slug": "longcat-2-0"
       },
       {
-        "rank": 128,
+        "rank": 129,
         "model": "Nanbeige4.3-3B",
         "vendor": "Nanbeige",
         "score": 11.5,
         "slug": "nanbeige4-3-3b"
       },
       {
-        "rank": 129,
+        "rank": 130,
         "model": "Qwen4 35B A3B (Xhigh)",
         "vendor": "Alibaba",
         "score": 11.1,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 130,
+        "rank": 131,
         "model": "Inkling (Xhigh)",
         "vendor": "Thinking Machines",
         "score": 10.6,
         "slug": "inkling"
       },
       {
-        "rank": 131,
+        "rank": 132,
         "model": "Ling-3.2-air",
         "vendor": "InclusionAI",
         "score": 10.6,
         "slug": "ling-3-2-air"
       },
       {
-        "rank": 132,
+        "rank": 133,
         "model": "Mi:dm K 3.0 Pro",
         "vendor": "Korea Telecom",
         "score": 10.6,
         "slug": "midm-k-3-0-pro"
       },
       {
-        "rank": 133,
+        "rank": 134,
         "model": "GPT-6 Luna (Low)",
         "vendor": "OpenAI",
         "score": 10.2,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 134,
+        "rank": 135,
         "model": "K2 Horizon 375B A23B",
         "vendor": "Institute of Foundation Models",
         "score": 10.2,
         "slug": "k2-horizon-375b-a23b"
       },
       {
-        "rank": 135,
+        "rank": 136,
         "model": "Qwen4 35B A3B (Low)",
         "vendor": "Alibaba",
         "score": 10.2,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 136,
+        "rank": 137,
         "model": "Gemini 3.5 Flash-Lite",
         "vendor": "Google",
         "score": 9.9,
         "slug": "gemini-3-5-flash-lite"
       },
       {
-        "rank": 137,
+        "rank": 138,
         "model": "Qwen4 35B A3B (High)",
         "vendor": "Alibaba",
         "score": 9.9,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 138,
+        "rank": 139,
         "model": "Inkling (High)",
         "vendor": "Thinking Machines",
         "score": 9.8,
         "slug": "inkling"
       },
       {
-        "rank": 139,
+        "rank": 140,
         "model": "Nemotron 3.5 Super VL",
         "vendor": "NVIDIA",
         "score": 8.8,
         "slug": "nemotron-3-5-super-vl"
       },
       {
-        "rank": 140,
+        "rank": 141,
         "model": "A.X-K2",
         "vendor": "SK Telecom",
         "score": 8.7,
         "slug": "a-x-k2"
       },
       {
-        "rank": 141,
+        "rank": 142,
         "model": "K2 Horizon MoVA 36B A4B",
         "vendor": "Institute of Foundation Models",
         "score": 8.5,
         "slug": "k2-horizon-mova-36b-a4b"
       },
       {
-        "rank": 142,
+        "rank": 143,
         "model": "Nemotron 3 Ultra 550B A55B (Reasoning)",
         "vendor": "NVIDIA",
         "score": 8.5,
         "slug": "nemotron-3-ultra-550b-a55b"
       },
       {
-        "rank": 143,
+        "rank": 144,
         "model": "MiniCPM5-15B-A2.5B",
         "vendor": "OpenBMB",
         "score": 8.2,
         "slug": "minicpm5-15b-a2-5b"
       },
       {
-        "rank": 144,
+        "rank": 145,
         "model": "K2 Horizon 32B",
         "vendor": "Institute of Foundation Models",
         "score": 8,
         "slug": "k2-horizon-32b"
       },
       {
-        "rank": 145,
+        "rank": 146,
         "model": "Ling-3.0-flash-VL",
         "vendor": "InclusionAI",
         "score": 7.6,
         "slug": "ling-3-0-flash-vl"
       },
       {
-        "rank": 146,
+        "rank": 147,
         "model": "Qwen3.5 122B A10B (Reasoning)",
         "vendor": "Alibaba",
         "score": 7.3,
         "slug": "qwen3-5-122b-a10b"
       },
       {
-        "rank": 147,
+        "rank": 148,
         "model": "DeepSeek V4 Pro 0813 (Non-reasoning)",
         "vendor": "DeepSeek",
         "score": 7.2,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 148,
+        "rank": 149,
         "model": "Gemma 4 31B (Reasoning)",
         "vendor": "Google",
         "score": 7.2,
         "slug": "gemma-4-31b"
       },
       {
-        "rank": 149,
+        "rank": 150,
         "model": "Nanbeige4.3-33B",
         "vendor": "Nanbeige",
         "score": 6.9,
         "slug": "nanbeige4-3-33b"
       },
       {
-        "rank": 150,
+        "rank": 151,
         "model": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
         "vendor": "DeepSeek",
         "score": 6.7,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 151,
+        "rank": 152,
         "model": "GPT-6 Luna (Non-reasoning)",
         "vendor": "OpenAI",
         "score": 6.3,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 152,
+        "rank": 153,
         "model": "Gemma 4 26B A4B (Reasoning)",
         "vendor": "Google",
         "score": 6.2,
         "slug": "gemma-4-26b-a4b"
       },
       {
-        "rank": 153,
+        "rank": 154,
         "model": "K2 Horizon 0.9B",
         "vendor": "Institute of Foundation Models",
         "score": 6,
         "slug": "k2-horizon-0-9b"
       },
       {
-        "rank": 154,
+        "rank": 155,
         "model": "Trinity Large Thinking",
         "vendor": "Arcee AI",
         "score": 6,
         "slug": "trinity-large-thinking"
       },
       {
-        "rank": 155,
+        "rank": 156,
         "model": "Qwen4 35B A3B (Non-reasoning)",
         "vendor": "Alibaba",
         "score": 5.9,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 156,
+        "rank": 157,
         "model": "Celeris-1",
         "vendor": "Celeris",
         "score": 5.7,
         "slug": "celeris-1"
       },
       {
-        "rank": 157,
+        "rank": 158,
         "model": "K-EXAONE 2.0",
         "vendor": "LG AI Research",
         "score": 5.7,
         "slug": "k-exaone-2-0"
       },
       {
-        "rank": 158,
+        "rank": 159,
         "model": "K2 Horizon 7B",
         "vendor": "Institute of Foundation Models",
         "score": 5.6,
         "slug": "k2-horizon-7b"
       },
       {
-        "rank": 159,
+        "rank": 160,
         "model": "Ling-3.0-flash-Fin",
         "vendor": "InclusionAI",
         "score": 5.4,
         "slug": "ling-3-0-flash-fin"
       },
       {
-        "rank": 160,
+        "rank": 161,
         "model": "Gemma 4 12B (Reasoning)",
         "vendor": "Google",
         "score": 5.2,
         "slug": "gemma-4-12b"
       },
       {
-        "rank": 161,
+        "rank": 162,
         "model": "Command A+",
         "vendor": "Cohere",
         "score": 5.1,
         "slug": "command-a-plus"
       },
       {
-        "rank": 162,
+        "rank": 163,
         "model": "K2 Horizon 3.7B",
         "vendor": "Institute of Foundation Models",
         "score": 5.1,
         "slug": "k2-horizon-3-7b"
       },
       {
-        "rank": 163,
+        "rank": 164,
         "model": "Mercury 2.5",
         "vendor": "Inception",
         "score": 5.1,
         "slug": "mercury-2-5"
       },
       {
-        "rank": 164,
+        "rank": 165,
         "model": "Ministral 3 3B",
         "vendor": "Mistral",
         "score": 5.1,
         "slug": "ministral-3-3b"
       },
       {
-        "rank": 165,
+        "rank": 166,
         "model": "gpt-oss-20b (High)",
         "vendor": "OpenAI",
         "score": 4.8,
         "slug": "gpt-oss-20b"
       },
       {
-        "rank": 166,
+        "rank": 167,
         "model": "Qwen3.5 9B (Reasoning)",
         "vendor": "Alibaba",
         "score": 4.8,
         "slug": "qwen3-5-9b"
       },
       {
-        "rank": 167,
+        "rank": 168,
         "model": "Mistral Medium 3.5",
         "vendor": "Mistral",
         "score": 4.7,
         "slug": "mistral-medium-3-5"
       },
       {
-        "rank": 168,
+        "rank": 169,
         "model": "Solar Pro 4",
         "vendor": "Upstage",
         "score": 4.7,
         "slug": "solar-pro-4"
       },
       {
-        "rank": 169,
+        "rank": 170,
         "model": "LFM3-VL-2B",
         "vendor": "Liquid AI",
         "score": 4.6,
         "slug": "lfm3-vl-2b"
       },
       {
-        "rank": 170,
+        "rank": 171,
         "model": "Nemotron 3.5 Lightning",
         "vendor": "NVIDIA",
         "score": 4.5,
         "slug": "nemotron-3-5-lightning"
       },
       {
-        "rank": 171,
+        "rank": 172,
         "model": "Ministral 3 14B",
         "vendor": "Mistral",
         "score": 4.4,
         "slug": "ministral-3-14b"
       },
       {
-        "rank": 172,
+        "rank": 173,
         "model": "Ministral 3 8B",
         "vendor": "Mistral",
         "score": 4.4,
         "slug": "ministral-3-8b"
       },
       {
-        "rank": 173,
+        "rank": 174,
         "model": "Mistral Small 4 (Reasoning)",
         "vendor": "Mistral",
         "score": 4.4,
         "slug": "mistral-small-4"
       },
       {
-        "rank": 174,
+        "rank": 175,
         "model": "Granite 4.2 30B",
         "vendor": "IBM",
         "score": 4.3,
         "slug": "granite-4-2-30b"
       },
       {
-        "rank": 175,
+        "rank": 176,
         "model": "Qwen3 Coder Next",
         "vendor": "Alibaba",
         "score": 4.3,
         "slug": "qwen3-coder-next"
       },
       {
-        "rank": 176,
+        "rank": 177,
         "model": "North Mini Code",
         "vendor": "Cohere",
         "score": 4.2,
         "slug": "north-mini-code"
       },
       {
-        "rank": 177,
+        "rank": 178,
         "model": "Granite 4.2 8B",
         "vendor": "IBM",
         "score": 4,
         "slug": "granite-4-2-8b"
       },
       {
-        "rank": 178,
+        "rank": 179,
         "model": "gpt-oss-120b (High)",
         "vendor": "OpenAI",
         "score": 3.8,
         "slug": "gpt-oss-120b"
       },
       {
-        "rank": 179,
+        "rank": 180,
         "model": "LFM3-1.7B",
         "vendor": "Liquid AI",
         "score": 3.8,
         "slug": "lfm3-1-7b"
       },
       {
-        "rank": 180,
+        "rank": 181,
         "model": "MiniCPM5-2B",
         "vendor": "OpenBMB",
         "score": 3.8,
         "slug": "minicpm5-2b"
       },
       {
-        "rank": 181,
+        "rank": 182,
         "model": "Gemma 4 E4B (Reasoning)",
         "vendor": "Google",
         "score": 3.7,
         "slug": "gemma-4-e4b"
       },
       {
-        "rank": 182,
+        "rank": 183,
         "model": "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)",
         "vendor": "NVIDIA",
         "score": 3.5,
         "slug": "nvidia-nemotron-3-nano-30b-a3b"
       },
       {
-        "rank": 183,
+        "rank": 184,
         "model": "Granite 4.2 3B",
         "vendor": "IBM",
         "score": 2.9,
         "slug": "granite-4-2-3b"
       },
       {
-        "rank": 184,
+        "rank": 185,
         "model": "NVIDIA Nemotron 3 Nano 4B",
         "vendor": "NVIDIA",
         "score": 2.8,
@@ -1628,1301 +1635,1308 @@
       },
       {
         "rank": 4,
+        "model": "Grok 5 (High)",
+        "vendor": "SpaceX",
+        "score": 68.2,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 5,
         "model": "Claude Opus 5.6 (High, Default Fallback)",
         "vendor": "Anthropic",
         "score": 67.7,
         "slug": "claude-opus-5-6"
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "model": "Grok 5 (Max)",
+        "vendor": "SpaceX",
+        "score": 67.7,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 7,
         "model": "Gemini 4 Carbon (High)",
         "vendor": "Google",
         "score": 66.7,
         "slug": "gemini-4-carbon"
       },
       {
-        "rank": 6,
+        "rank": 8,
         "model": "GPT-6.3 Astra (Xhigh)",
         "vendor": "OpenAI",
         "score": 66.7,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 7,
+        "rank": 9,
         "model": "Claude Opus 5.6 (Medium, Default Fallback)",
         "vendor": "Anthropic",
         "score": 66.2,
         "slug": "claude-opus-5-6"
       },
       {
-        "rank": 8,
+        "rank": 10,
         "model": "GPT-6.3 Astra (Max)",
         "vendor": "OpenAI",
         "score": 66.2,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 9,
+        "rank": 11,
         "model": "Gemini 4 Neon (Xhigh)",
         "vendor": "Google",
         "score": 65.2,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 10,
+        "rank": 12,
         "model": "Claude Opus 5.6 (Low, Default Fallback)",
         "vendor": "Anthropic",
         "score": 64.6,
         "slug": "claude-opus-5-6"
       },
       {
-        "rank": 11,
+        "rank": 13,
         "model": "GPT-6.3 Astra (High)",
         "vendor": "OpenAI",
         "score": 64.1,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 12,
+        "rank": 14,
         "model": "Gemini 4 Neon (High)",
         "vendor": "Google",
         "score": 63.6,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 13,
+        "rank": 15,
         "model": "GPT-6.3 Astra (Persistent)",
         "vendor": "OpenAI",
         "score": 63.6,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 14,
+        "rank": 16,
+        "model": "Grok 5 (Medium)",
+        "vendor": "SpaceX",
+        "score": 63.6,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 17,
         "model": "Claude Sonnet 5.6 (Max, Default Fallback)",
         "vendor": "Anthropic",
         "score": 62.6,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 15,
+        "rank": 18,
         "model": "Claude Fable 5.2 (Max, Default Fallback)",
         "vendor": "Anthropic",
         "score": 62.1,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 16,
+        "rank": 19,
         "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
         "vendor": "Anthropic",
         "score": 62.1,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 17,
+        "rank": 20,
         "model": "Gemini 4 Carbon (Low)",
         "vendor": "Google",
         "score": 62.1,
         "slug": "gemini-4-carbon"
       },
       {
-        "rank": 18,
+        "rank": 21,
         "model": "Gemini Helium (Xhigh)",
         "vendor": "Google",
         "score": 62.1,
         "slug": "gemini-helium"
       },
       {
-        "rank": 19,
+        "rank": 22,
         "model": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
         "vendor": "Anthropic",
         "score": 61.6,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 20,
+        "rank": 23,
         "model": "Gemini 4 Carbon (Medium)",
         "vendor": "Google",
         "score": 61.6,
         "slug": "gemini-4-carbon"
       },
       {
-        "rank": 21,
+        "rank": 24,
         "model": "Ling 3.3 Flash",
         "vendor": "InclusionAI",
         "score": 61.1,
         "slug": "ling-3-3-flash"
       },
       {
-        "rank": 22,
+        "rank": 25,
         "model": "GPT-6.3 Astra (Medium)",
         "vendor": "OpenAI",
         "score": 60.6,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 23,
+        "rank": 26,
         "model": "Claude Fable 5.2 (High, Default Fallback)",
         "vendor": "Anthropic",
         "score": 60.1,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 24,
+        "rank": 27,
         "model": "GPT-6.2 Sol (Max)",
         "vendor": "OpenAI",
         "score": 60.1,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 25,
+        "rank": 28,
         "model": "Gemini Helium (High)",
         "vendor": "Google",
         "score": 58.6,
         "slug": "gemini-helium"
       },
       {
-        "rank": 26,
+        "rank": 29,
         "model": "Kimi K3.2 Flash (Max)",
         "vendor": "Kimi",
         "score": 58.6,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 27,
+        "rank": 30,
         "model": "MiniMax-M4 (Max)",
         "vendor": "MiniMax",
         "score": 58.6,
         "slug": "minimax-m4"
       },
       {
-        "rank": 28,
+        "rank": 31,
         "model": "Gemini 4 Argon (High)",
         "vendor": "Google",
         "score": 58.1,
         "slug": "gemini-4-argon"
       },
       {
-        "rank": 29,
+        "rank": 32,
         "model": "GPT-6.2 Sol (High)",
         "vendor": "OpenAI",
         "score": 58.1,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 30,
+        "rank": 33,
         "model": "Claude Sonnet 5.6 (High, Default Fallback)",
         "vendor": "Anthropic",
         "score": 57.1,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 31,
+        "rank": 34,
         "model": "GPT-6.1 Terra (Max)",
         "vendor": "OpenAI",
         "score": 56.6,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 32,
+        "rank": 35,
         "model": "Gemini 4 Argon (Medium)",
         "vendor": "Google",
         "score": 56.1,
         "slug": "gemini-4-argon"
       },
       {
-        "rank": 33,
+        "rank": 36,
         "model": "Gemini 4 Hydrogen (High)",
         "vendor": "Google",
         "score": 56.1,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 34,
+        "rank": 37,
         "model": "Gemini 4 Hydrogen (Xhigh)",
         "vendor": "Google",
         "score": 56.1,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 35,
+        "rank": 38,
         "model": "Claude Fable 5.2 (Medium, Default Fallback)",
         "vendor": "Anthropic",
         "score": 55.6,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 36,
+        "rank": 39,
         "model": "DeepSeek V4.1 Flash 1214 (Max)",
         "vendor": "DeepSeek",
         "score": 55.6,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 37,
+        "rank": 40,
         "model": "Muse Wonder Full (Max)",
         "vendor": "Meta",
         "score": 55.6,
         "slug": "muse-wonder-full"
       },
       {
-        "rank": 38,
+        "rank": 41,
         "model": "Gemini 4 Neon (Medium)",
         "vendor": "Google",
         "score": 55.1,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 39,
+        "rank": 42,
         "model": "GPT-6.2 Sol (Xhigh)",
         "vendor": "OpenAI",
         "score": 55.1,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 40,
+        "rank": 43,
         "model": "Claude Fable 5.2 (Low, Default Fallback)",
         "vendor": "Anthropic",
         "score": 54.5,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 41,
+        "rank": 44,
         "model": "DeepSeek V4.1 Flash 1214 (High)",
         "vendor": "DeepSeek",
         "score": 54.5,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 42,
+        "rank": 45,
         "model": "Kimi K3.2 Flash (High)",
         "vendor": "Kimi",
         "score": 54.5,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 43,
+        "rank": 46,
         "model": "Muse Ember 1.1 (Max)",
         "vendor": "Meta",
         "score": 54,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 44,
+        "rank": 47,
         "model": "GPT-6.2 Sol (Medium)",
         "vendor": "OpenAI",
         "score": 53.5,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 45,
+        "rank": 48,
         "model": "Muse Wonder (Max)",
         "vendor": "Meta",
         "score": 53.5,
         "slug": "muse-wonder"
       },
       {
-        "rank": 46,
+        "rank": 49,
         "model": "Kimi K3.2 Flash (Xhigh)",
         "vendor": "Kimi",
         "score": 52.5,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 47,
+        "rank": 50,
         "model": "MiniMax-M4 (Low)",
         "vendor": "MiniMax",
         "score": 52.5,
         "slug": "minimax-m4"
       },
       {
-        "rank": 48,
+        "rank": 51,
         "model": "Claude Sonnet 5.6 (Medium, Default Fallback)",
         "vendor": "Anthropic",
         "score": 52,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 49,
+        "rank": 52,
         "model": "Amazon Ergo",
         "vendor": "Amazon",
         "score": 50,
         "slug": "amazon-ergo"
       },
       {
-        "rank": 50,
-        "model": "Xing4.1-flash",
+        "rank": 53,
+        "model": "Xing4.1-Flash",
         "vendor": "China Telecom AI",
         "score": 50,
         "slug": "xing4-1-flash"
       },
       {
-        "rank": 51,
+        "rank": 54,
         "model": "Qwen4 Max",
         "vendor": "Alibaba",
         "score": 49.5,
         "slug": "qwen4-max"
       },
       {
-        "rank": 52,
+        "rank": 55,
         "model": "GPT-6.3 Astra (Low)",
         "vendor": "OpenAI",
         "score": 48.5,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 53,
+        "rank": 56,
         "model": "MiniMax-M4 (Medium)",
         "vendor": "MiniMax",
         "score": 48.5,
         "slug": "minimax-m4"
       },
       {
-        "rank": 54,
+        "rank": 57,
+        "model": "Grok 5 (Low)",
+        "vendor": "SpaceX",
+        "score": 48,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 58,
         "model": "Kimi K3.2 Flash (Medium)",
         "vendor": "Kimi",
         "score": 47,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 55,
+        "rank": 59,
         "model": "SubQ Savant 1.5",
         "vendor": "Subquadratic",
         "score": 47,
         "slug": "subq-savant-1-5"
       },
       {
-        "rank": 56,
+        "rank": 60,
         "model": "GLM-5.4 (Max)",
         "vendor": "Z.ai",
         "score": 46.5,
         "slug": "glm-5-4"
       },
       {
-        "rank": 57,
+        "rank": 61,
         "model": "GPT-6.1 Terra (Xhigh)",
         "vendor": "OpenAI",
         "score": 46.5,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 58,
+        "rank": 62,
         "model": "Claude Sonnet 5.6 (Low, Default Fallback)",
         "vendor": "Anthropic",
         "score": 46,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 59,
+        "rank": 63,
         "model": "DeepSeek V4.1 Flash 1214 (Low)",
         "vendor": "DeepSeek",
         "score": 46,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 60,
+        "rank": 64,
         "model": "Muse Ember 1.1 (Xhigh)",
         "vendor": "Meta",
         "score": 45.5,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 61,
+        "rank": 65,
         "model": "Step 5",
         "vendor": "StepFun",
         "score": 45.5,
         "slug": "step-5"
       },
       {
-        "rank": 62,
+        "rank": 66,
         "model": "MiniMax-M4 (Xhigh)",
         "vendor": "MiniMax",
         "score": 44.9,
         "slug": "minimax-m4"
       },
       {
-        "rank": 63,
+        "rank": 67,
         "model": "Mistral 5 Flash (Max)",
         "vendor": "Mistral",
         "score": 44.4,
         "slug": "mistral-5-0-flash"
       },
       {
-        "rank": 64,
+        "rank": 68,
         "model": "GPT-6.1 Terra (High)",
         "vendor": "OpenAI",
         "score": 42.9,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 65,
+        "rank": 69,
         "model": "MiniMax-M4 (High)",
         "vendor": "MiniMax",
         "score": 41.9,
         "slug": "minimax-m4"
       },
       {
-        "rank": 66,
+        "rank": 70,
         "model": "Muse Ember 1.1 (High)",
         "vendor": "Meta",
         "score": 41.9,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 67,
+        "rank": 71,
         "model": "Gemini Helium (Medium)",
         "vendor": "Google",
         "score": 39.4,
         "slug": "gemini-helium"
       },
       {
-        "rank": 68,
+        "rank": 72,
         "model": "Muse Wonder (High)",
         "vendor": "Meta",
         "score": 39.4,
         "slug": "muse-wonder"
       },
       {
-        "rank": 69,
+        "rank": 73,
         "model": "GPT-6.2 Sol (Low)",
         "vendor": "OpenAI",
         "score": 37.9,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 70,
+        "rank": 74,
         "model": "Tencent Hy4",
         "vendor": "Tencent",
         "score": 37.9,
         "slug": "tencent-hy4"
       },
       {
-        "rank": 71,
+        "rank": 75,
         "model": "GLM-5.4 (High)",
         "vendor": "Z.ai",
         "score": 37.4,
         "slug": "glm-5-4"
       },
       {
-        "rank": 72,
+        "rank": 76,
         "model": "Beam 2.0 (Pre-RL Checkpoint)",
         "vendor": "Reflection",
         "score": 36.4,
         "slug": "reflection-beam-2-0-pre-rl-checkpoint"
       },
       {
-        "rank": 73,
+        "rank": 77,
         "model": "Kimi K3.2 Flash (Low)",
         "vendor": "Kimi",
         "score": 35.9,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 74,
+        "rank": 78,
         "model": "MiMo-V2.6-Pro",
         "vendor": "Xiaomi",
         "score": 35.9,
         "slug": "mimo-v2-6-pro"
       },
       {
-        "rank": 75,
+        "rank": 79,
         "model": "Muse Glimmer 1.5 (Xhigh)",
         "vendor": "Meta",
         "score": 34.8,
         "slug": "muse-glimmer-1-5"
       },
       {
-        "rank": 76,
+        "rank": 80,
         "model": "Claude Haiku 5.5 (Max)",
         "vendor": "Anthropic",
         "score": 34.3,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 77,
+        "rank": 81,
         "model": "GLM-5.4 (Low)",
         "vendor": "Z.ai",
         "score": 33.8,
         "slug": "glm-5-4"
       },
       {
-        "rank": 78,
+        "rank": 82,
         "model": "Mistral 5 Nano (Max)",
         "vendor": "Mistral",
         "score": 33.8,
         "slug": "mistral-5-0-nano"
       },
       {
-        "rank": 79,
+        "rank": 83,
         "model": "Gemini 4 Neon (Low)",
         "vendor": "Google",
         "score": 32.8,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 80,
+        "rank": 84,
         "model": "GLM-5.3-Flash (Max)",
         "vendor": "Z.ai",
         "score": 32.8,
         "slug": "glm-5-3-flash"
       },
       {
-        "rank": 81,
+        "rank": 85,
         "model": "GPT-6.1 Terra (Medium)",
         "vendor": "OpenAI",
         "score": 31.8,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 82,
+        "rank": 86,
         "model": "ERNIE 5.5 Flash Preview",
         "vendor": "Baidu",
         "score": 30.3,
         "slug": "ernie-5-5-flash"
       },
       {
-        "rank": 83,
+        "rank": 87,
         "model": "Nanbeige4.3-33B",
         "vendor": "Nanbeige",
         "score": 29.3,
         "slug": "nanbeige4-3-33b"
       },
       {
-        "rank": 84,
+        "rank": 88,
         "model": "Nex N3-Flash-Preview (max)",
         "vendor": "Shanghai Innovation Institute",
         "score": 29.3,
         "slug": "nex-n3-flash-preview"
       },
       {
-        "rank": 85,
+        "rank": 89,
         "model": "Claude Haiku 5.5 (Xhigh)",
         "vendor": "Anthropic",
         "score": 28.8,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 86,
+        "rank": 90,
         "model": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
         "vendor": "DeepSeek",
         "score": 28.8,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 87,
+        "rank": 91,
         "model": "Gemini 4 Hydrogen (Medium)",
         "vendor": "Google",
         "score": 28.8,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 88,
+        "rank": 92,
         "model": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
         "vendor": "Multiverse Computing",
         "score": 28.3,
         "slug": "quasar-1-2-358b"
       },
       {
-        "rank": 89,
+        "rank": 93,
         "model": "Ling-3.2-air",
         "vendor": "InclusionAI",
         "score": 27.3,
         "slug": "ling-3-2-air"
       },
       {
-        "rank": 90,
+        "rank": 94,
         "model": "GPT-6.1 Terra (Non-reasoning)",
         "vendor": "OpenAI",
         "score": 26.8,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 91,
-        "model": "Grok 4.7 (High)",
-        "vendor": "SpaceXAI",
-        "score": 25.8,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 92,
+        "rank": 95,
         "model": "MiniMax-M3.1-Flash",
         "vendor": "MiniMax",
         "score": 25.8,
         "slug": "minimax-m3-1-flash"
       },
       {
-        "rank": 93,
-        "model": "Grok 4.7 (Xhigh)",
-        "vendor": "SpaceXAI",
-        "score": 25.3,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 94,
+        "rank": 96,
         "model": "Mistral Large 4 (High)",
         "vendor": "Mistral",
         "score": 24.7,
         "slug": "mistral-large-4"
       },
       {
-        "rank": 95,
+        "rank": 97,
         "model": "Qwen3.8-Flash-Next",
         "vendor": "Alibaba",
         "score": 24.2,
         "slug": "qwen3-8-flash-next"
       },
       {
-        "rank": 96,
+        "rank": 98,
         "model": "MiMo-V2.6-Flash",
         "vendor": "Xiaomi",
         "score": 23.7,
         "slug": "mimo-v2-6-flash"
       },
       {
-        "rank": 97,
+        "rank": 99,
         "model": "Claude Haiku 5.5 (High)",
         "vendor": "Anthropic",
         "score": 22.7,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 98,
+        "rank": 100,
         "model": "JoyAI-VL-Preview",
         "vendor": "Joy Future Academy",
         "score": 22.7,
         "slug": "joyai-vl"
       },
       {
-        "rank": 99,
+        "rank": 101,
         "model": "Mistral Large 4 (Medium)",
         "vendor": "Mistral",
         "score": 22.7,
         "slug": "mistral-large-4"
       },
       {
-        "rank": 100,
+        "rank": 102,
         "model": "Qwen4 35B A3B (Xhigh)",
         "vendor": "Alibaba",
         "score": 21.7,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 101,
+        "rank": 103,
         "model": "Tencent Hy4 Flash",
         "vendor": "Tencent",
         "score": 17.2,
         "slug": "tencent-hy4-flash"
       },
       {
-        "rank": 102,
-        "model": "Grok 4.7 (Low)",
-        "vendor": "SpaceXAI",
-        "score": 16.2,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 103,
+        "rank": 104,
         "model": "JT-4.1 Flash 236B A21B",
         "vendor": "China Mobile",
         "score": 15.7,
         "slug": "jt-4-1-flash-236b-a21b"
       },
       {
-        "rank": 104,
+        "rank": 105,
         "model": "Claude Haiku 5.5 (Medium)",
         "vendor": "Anthropic",
         "score": 15.2,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 105,
+        "rank": 106,
         "model": "GPT-6.1 Terra (Low)",
         "vendor": "OpenAI",
         "score": 15.2,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 106,
+        "rank": 107,
         "model": "DeepSeek V4 Pro 0813 (Max)",
         "vendor": "DeepSeek",
         "score": 14.1,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 107,
+        "rank": 108,
         "model": "Inkling 2 Small",
         "vendor": "Thinking Machines",
         "score": 14.1,
         "slug": "inkling-2-small"
       },
       {
-        "rank": 108,
+        "rank": 109,
         "model": "Claude Haiku 5.5 (Low)",
         "vendor": "Anthropic",
         "score": 12.6,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 109,
+        "rank": 110,
         "model": "GPT-5.5 Instant (June 2026)",
         "vendor": "OpenAI",
         "score": 12.6,
         "slug": "gpt-5-5-instant-06-26"
       },
       {
-        "rank": 110,
+        "rank": 111,
         "model": "GPT-6 Luna (Max)",
         "vendor": "OpenAI",
         "score": 12.6,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 111,
+        "rank": 112,
         "model": "Solar Mini 4.5",
         "vendor": "Upstage",
         "score": 12.1,
         "slug": "solar-mini-4-5"
       },
       {
-        "rank": 112,
+        "rank": 113,
         "model": "Qwen4 35B A3B (Low)",
         "vendor": "Alibaba",
         "score": 11.6,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 113,
+        "rank": 114,
         "model": "DeepSeek V4 Flash Vision (Max)",
         "vendor": "DeepSeek",
         "score": 11.1,
         "slug": "deepseek-v4-flash-vision"
       },
       {
-        "rank": 114,
+        "rank": 115,
         "model": "Qwen3.8 2.4T A95B",
         "vendor": "Alibaba",
         "score": 11.1,
         "slug": "qwen3-8-2-4t-a95b"
       },
       {
-        "rank": 115,
+        "rank": 116,
         "model": "Qwen4 35B A3B (High)",
         "vendor": "Alibaba",
         "score": 11.1,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 116,
+        "rank": 117,
         "model": "Agnes 2.5 Pro Theta",
         "vendor": "Sapiens AI",
         "score": 10.6,
         "slug": "agnes-2-5-pro-theta"
       },
       {
-        "rank": 117,
+        "rank": 118,
         "model": "Gemini Helium (Low)",
         "vendor": "Google",
         "score": 9.6,
         "slug": "gemini-helium"
       },
       {
-        "rank": 118,
+        "rank": 119,
         "model": "Nanbeige4.3-3B",
         "vendor": "Nanbeige",
         "score": 9.6,
         "slug": "nanbeige4-3-3b"
       },
       {
-        "rank": 119,
+        "rank": 120,
         "model": "GPT-6 Luna (Xhigh)",
         "vendor": "OpenAI",
         "score": 8.1,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 120,
+        "rank": 121,
         "model": "Muse Spark Open (Xhigh)",
         "vendor": "Meta",
         "score": 8.1,
         "slug": "muse-spark-open"
       },
       {
-        "rank": 121,
+        "rank": 122,
         "model": "Gemini Helium (Minimal)",
         "vendor": "Google",
         "score": 7.1,
         "slug": "gemini-helium"
       },
       {
-        "rank": 122,
+        "rank": 123,
         "model": "Gemini 4 Hydrogen (Low)",
         "vendor": "Google",
         "score": 6.6,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 123,
+        "rank": 124,
         "model": "DeepSeek V4 Pro 0813 (High)",
         "vendor": "DeepSeek",
         "score": 6.1,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 124,
+        "rank": 125,
         "model": "Inkling 2 Mini",
         "vendor": "Thinking Machines",
         "score": 5.6,
         "slug": "inkling-2-mini"
       },
       {
-        "rank": 125,
+        "rank": 126,
         "model": "GPT-6 Luna (High)",
         "vendor": "OpenAI",
         "score": 5.1,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 126,
+        "rank": 127,
         "model": "Gemini 3.1 Pro Preview",
         "vendor": "Google",
         "score": 4,
         "slug": "gemini-3-1-pro-preview"
       },
       {
-        "rank": 127,
+        "rank": 128,
         "model": "Beam 1.0",
         "vendor": "Reflection",
         "score": 3,
         "slug": "reflection-beam"
       },
       {
-        "rank": 128,
+        "rank": 129,
         "model": "GPT-6 Luna (Medium)",
         "vendor": "OpenAI",
         "score": 2.5,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 129,
+        "rank": 130,
         "model": "Mi:dm K 3.0 Pro",
         "vendor": "Korea Telecom",
         "score": 2,
         "slug": "midm-k-3-0-pro"
       },
       {
-        "rank": 130,
+        "rank": 131,
         "model": "DeepSeek V4 Pro 0813 (Non-reasoning)",
         "vendor": "DeepSeek",
         "score": 1.5,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 131,
+        "rank": 132,
         "model": "GPT-6 Luna (Non-reasoning)",
         "vendor": "OpenAI",
         "score": 1.5,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 132,
+        "rank": 133,
         "model": "Inkling (Xhigh)",
         "vendor": "Thinking Machines",
         "score": 1.5,
         "slug": "inkling"
       },
       {
-        "rank": 133,
+        "rank": 134,
         "model": "K2 Horizon 375B A23B",
         "vendor": "Institute of Foundation Models",
         "score": 1.5,
         "slug": "k2-horizon-375b-a23b"
       },
       {
-        "rank": 134,
+        "rank": 135,
         "model": "Gemini 3.5 Flash-Lite",
         "vendor": "Google",
         "score": 1,
         "slug": "gemini-3-5-flash-lite"
       },
       {
-        "rank": 135,
+        "rank": 136,
         "model": "K2 Horizon 7B",
         "vendor": "Institute of Foundation Models",
         "score": 1,
         "slug": "k2-horizon-7b"
       },
       {
-        "rank": 136,
+        "rank": 137,
         "model": "Kimi K2.7 Code",
         "vendor": "Kimi",
         "score": 1,
         "slug": "kimi-k2-7-code"
       },
       {
-        "rank": 137,
+        "rank": 138,
         "model": "Quasar 438B (Max, Based on GLM-5.2)",
         "vendor": "Multiverse Computing",
         "score": 1,
         "slug": "quasar-438b"
       },
       {
-        "rank": 138,
+        "rank": 139,
         "model": "Qwen3.7 Plus",
         "vendor": "Alibaba",
         "score": 1,
         "slug": "qwen3-7-plus"
       },
       {
-        "rank": 139,
+        "rank": 140,
         "model": "Apodex 1.1",
         "vendor": "Apodex",
         "score": 0.5,
         "slug": "apodex-1-1"
       },
       {
-        "rank": 140,
+        "rank": 141,
         "model": "Command A+",
         "vendor": "Cohere",
         "score": 0.5,
         "slug": "command-a-plus"
       },
       {
-        "rank": 141,
+        "rank": 142,
         "model": "Inkling (High)",
         "vendor": "Thinking Machines",
         "score": 0.5,
         "slug": "inkling"
       },
       {
-        "rank": 142,
+        "rank": 143,
         "model": "K2 Horizon 32B",
         "vendor": "Institute of Foundation Models",
         "score": 0.5,
         "slug": "k2-horizon-32b"
       },
       {
-        "rank": 143,
+        "rank": 144,
         "model": "Nemotron 3 Ultra 550B A55B (Reasoning)",
         "vendor": "NVIDIA",
         "score": 0.5,
         "slug": "nemotron-3-ultra-550b-a55b"
       },
       {
-        "rank": 144,
+        "rank": 145,
         "model": "Nemotron 3.5 Lightning",
         "vendor": "NVIDIA",
         "score": 0.5,
         "slug": "nemotron-3-5-lightning"
       },
       {
-        "rank": 145,
+        "rank": 146,
         "model": "Qwen3.5 9B (Reasoning)",
         "vendor": "Alibaba",
         "score": 0.5,
         "slug": "qwen3-5-9b"
       },
       {
-        "rank": 146,
+        "rank": 147,
         "model": "Qwen4 35B A3B (Non-reasoning)",
         "vendor": "Alibaba",
         "score": 0.5,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 147,
+        "rank": 148,
         "model": "Ring-2.6-1T",
         "vendor": "InclusionAI",
         "score": 0.5,
         "slug": "ring-2-6-1t"
       },
       {
-        "rank": 148,
+        "rank": 149,
         "model": "Trinity Large Thinking",
         "vendor": "Arcee AI",
         "score": 0.5,
         "slug": "trinity-large-thinking"
       },
       {
-        "rank": 149,
+        "rank": 150,
         "model": "A.X-K2",
         "vendor": "SK Telecom",
         "score": 0,
         "slug": "a-x-k2"
       },
       {
-        "rank": 150,
+        "rank": 151,
         "model": "Celeris-1",
         "vendor": "Celeris",
         "score": 0,
         "slug": "celeris-1"
       },
       {
-        "rank": 151,
+        "rank": 152,
         "model": "Gemma 4 12B (Reasoning)",
         "vendor": "Google",
         "score": 0,
         "slug": "gemma-4-12b"
       },
       {
-        "rank": 152,
+        "rank": 153,
         "model": "Gemma 4 26B A4B (Reasoning)",
         "vendor": "Google",
         "score": 0,
         "slug": "gemma-4-26b-a4b"
       },
       {
-        "rank": 153,
+        "rank": 154,
         "model": "Gemma 4 31B (Reasoning)",
         "vendor": "Google",
         "score": 0,
         "slug": "gemma-4-31b"
       },
       {
-        "rank": 154,
+        "rank": 155,
         "model": "Gemma 4 E4B (Reasoning)",
         "vendor": "Google",
         "score": 0,
         "slug": "gemma-4-e4b"
       },
       {
-        "rank": 155,
+        "rank": 156,
         "model": "GPT-6 Luna (Low)",
         "vendor": "OpenAI",
         "score": 0,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 156,
+        "rank": 157,
         "model": "gpt-oss-120b (High)",
         "vendor": "OpenAI",
         "score": 0,
         "slug": "gpt-oss-120b"
       },
       {
-        "rank": 157,
+        "rank": 158,
         "model": "gpt-oss-20b (High)",
         "vendor": "OpenAI",
         "score": 0,
         "slug": "gpt-oss-20b"
       },
       {
-        "rank": 158,
+        "rank": 159,
         "model": "Granite 4.2 30B",
         "vendor": "IBM",
         "score": 0,
         "slug": "granite-4-2-30b"
       },
       {
-        "rank": 159,
+        "rank": 160,
         "model": "Granite 4.2 3B",
         "vendor": "IBM",
         "score": 0,
         "slug": "granite-4-2-3b"
       },
       {
-        "rank": 160,
+        "rank": 161,
         "model": "Granite 4.2 8B",
         "vendor": "IBM",
         "score": 0,
         "slug": "granite-4-2-8b"
       },
       {
-        "rank": 161,
+        "rank": 162,
         "model": "HyperNova 60B 2605 (High, Based on gpt-oss-120b)",
         "vendor": "Multiverse Computing",
         "score": 0,
         "slug": "hypernova-60b"
       },
       {
-        "rank": 162,
+        "rank": 163,
         "model": "K-EXAONE 2.0",
         "vendor": "LG AI Research",
         "score": 0,
         "slug": "k-exaone-2-0"
       },
       {
-        "rank": 163,
+        "rank": 164,
         "model": "K2 Horizon 0.9B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-0-9b"
       },
       {
-        "rank": 164,
+        "rank": 165,
         "model": "K2 Horizon 3.7B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-3-7b"
       },
       {
-        "rank": 165,
+        "rank": 166,
         "model": "K2 Horizon MoVA 36B A4B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-mova-36b-a4b"
       },
       {
-        "rank": 166,
+        "rank": 167,
         "model": "LFM3-1.7B",
         "vendor": "Liquid AI",
         "score": 0,
         "slug": "lfm3-1-7b"
       },
       {
-        "rank": 167,
+        "rank": 168,
         "model": "LFM3-VL-2B",
         "vendor": "Liquid AI",
         "score": 0,
         "slug": "lfm3-vl-2b"
       },
       {
-        "rank": 168,
+        "rank": 169,
         "model": "Ling 3.0 Tiny",
         "vendor": "InclusionAI",
         "score": 0,
         "slug": "ling-3-0-tiny"
       },
       {
-        "rank": 169,
+        "rank": 170,
         "model": "Ling-3.0-flash-Fin",
         "vendor": "InclusionAI",
         "score": 0,
         "slug": "ling-3-0-flash-fin"
       },
       {
-        "rank": 170,
+        "rank": 171,
         "model": "Llama 4 Maverick",
         "vendor": "Meta",
         "score": 0,
         "slug": "llama-4-maverick"
       },
       {
-        "rank": 171,
+        "rank": 172,
         "model": "Llama 4 Scout",
         "vendor": "Meta",
         "score": 0,
         "slug": "llama-4-scout"
       },
       {
-        "rank": 172,
+        "rank": 173,
         "model": "LongCat 2.0",
         "vendor": "LongCat",
         "score": 0,
         "slug": "longcat-2-0"
       },
       {
-        "rank": 173,
+        "rank": 174,
         "model": "Mercury 2.5",
         "vendor": "Inception",
         "score": 0,
         "slug": "mercury-2-5"
       },
       {
-        "rank": 174,
+        "rank": 175,
         "model": "MiniCPM5-15B-A2.5B",
         "vendor": "OpenBMB",
         "score": 0,
         "slug": "minicpm5-15b-a2-5b"
       },
       {
-        "rank": 175,
+        "rank": 176,
         "model": "MiniCPM5-2B",
         "vendor": "OpenBMB",
         "score": 0,
         "slug": "minicpm5-2b"
       },
       {
-        "rank": 176,
+        "rank": 177,
         "model": "Ministral 3 14B",
         "vendor": "Mistral",
         "score": 0,
         "slug": "ministral-3-14b"
       },
       {
-        "rank": 177,
+        "rank": 178,
         "model": "Ministral 3 3B",
         "vendor": "Mistral",
         "score": 0,
         "slug": "ministral-3-3b"
       },
       {
-        "rank": 178,
+        "rank": 179,
         "model": "Ministral 3 8B",
         "vendor": "Mistral",
         "score": 0,
         "slug": "ministral-3-8b"
       },
       {
-        "rank": 179,
+        "rank": 180,
         "model": "Mistral Medium 3.5",
         "vendor": "Mistral",
         "score": 0,
         "slug": "mistral-medium-3-5"
       },
       {
-        "rank": 180,
+        "rank": 181,
         "model": "Mistral Small 4 (Reasoning)",
         "vendor": "Mistral",
         "score": 0,
         "slug": "mistral-small-4"
       },
       {
-        "rank": 181,
+        "rank": 182,
         "model": "Nemotron 3.5 Bolt 74B-A9B",
         "vendor": "NVIDIA",
         "score": 0,
         "slug": "nemotron-3-5-bolt-74b-a9b"
       },
       {
-        "rank": 182,
+        "rank": 183,
         "model": "Nemotron 3.5 Super VL",
         "vendor": "NVIDIA",
         "score": 0,
         "slug": "nemotron-3-5-super-vl"
       },
       {
-        "rank": 183,
+        "rank": 184,
         "model": "North Mini Code",
         "vendor": "Cohere",
         "score": 0,
         "slug": "north-mini-code"
       },
       {
-        "rank": 184,
+        "rank": 185,
         "model": "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)",
         "vendor": "NVIDIA",
         "score": 0,
         "slug": "nvidia-nemotron-3-nano-30b-a3b"
       },
       {
-        "rank": 185,
+        "rank": 186,
         "model": "NVIDIA Nemotron 3 Nano 4B",
         "vendor": "NVIDIA",
         "score": 0,
         "slug": "nvidia-nemotron-3-nano-4b"
       },
       {
-        "rank": 186,
+        "rank": 187,
         "model": "Qwen3 Coder Next",
         "vendor": "Alibaba",
         "score": 0,
         "slug": "qwen3-coder-next"
       },
       {
-        "rank": 187,
+        "rank": 188,
         "model": "Qwen3.5 122B A10B (Reasoning)",
         "vendor": "Alibaba",
         "score": 0,
         "slug": "qwen3-5-122b-a10b"
       },
       {
-        "rank": 188,
+        "rank": 189,
         "model": "Qwen3.5 397B A17B (Reasoning)",
         "vendor": "Alibaba",
         "score": 0,
         "slug": "qwen3-5-397b-a17b"
       },
       {
-        "rank": 189,
+        "rank": 190,
         "model": "Solar Pro 4",
         "vendor": "Upstage",
         "score": 0,
@@ -2960,1098 +2974,1105 @@
       },
       {
         "rank": 5,
+        "model": "Grok 5 (Max)",
+        "vendor": "SpaceX",
+        "score": 78.6,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 6,
         "model": "GPT-6.3 Astra (High)",
         "vendor": "OpenAI",
         "score": 78.1,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 6,
+        "rank": 7,
+        "model": "Grok 5 (High)",
+        "vendor": "SpaceX",
+        "score": 75.7,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 8,
         "model": "Claude Fable 5.2 (Max, Default Fallback)",
         "vendor": "Anthropic",
         "score": 74.8,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 7,
+        "rank": 9,
         "model": "Claude Opus 5.6 (Xhigh, Default Fallback)",
         "vendor": "Anthropic",
         "score": 73.3,
         "slug": "claude-opus-5-6"
       },
       {
-        "rank": 8,
+        "rank": 10,
         "model": "GPT-6.3 Astra (Medium)",
         "vendor": "OpenAI",
         "score": 73.3,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 9,
+        "rank": 11,
+        "model": "Grok 5 (Medium)",
+        "vendor": "SpaceX",
+        "score": 72.9,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 12,
         "model": "Claude Opus 5.6 (High, Default Fallback)",
         "vendor": "Anthropic",
         "score": 71.9,
         "slug": "claude-opus-5-6"
       },
       {
-        "rank": 10,
+        "rank": 13,
         "model": "Gemini 4 Neon (Xhigh)",
         "vendor": "Google",
         "score": 71.9,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 11,
+        "rank": 14,
         "model": "Claude Sonnet 5.6 (Max, Default Fallback)",
         "vendor": "Anthropic",
         "score": 71,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 12,
+        "rank": 15,
         "model": "Claude Fable 5.2 (High, Default Fallback)",
         "vendor": "Anthropic",
         "score": 70,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 13,
+        "rank": 16,
         "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
         "vendor": "Anthropic",
         "score": 67.6,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 14,
+        "rank": 17,
         "model": "GPT-6.2 Sol (High)",
         "vendor": "OpenAI",
         "score": 67.6,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 15,
+        "rank": 18,
         "model": "GPT-6.2 Sol (Max)",
         "vendor": "OpenAI",
         "score": 67.6,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 16,
+        "rank": 19,
         "model": "GPT-6.2 Sol (Xhigh)",
         "vendor": "OpenAI",
         "score": 66.7,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 17,
+        "rank": 20,
         "model": "Claude Opus 5.6 (Low, Default Fallback)",
         "vendor": "Anthropic",
         "score": 65.7,
         "slug": "claude-opus-5-6"
       },
       {
-        "rank": 18,
+        "rank": 21,
         "model": "Gemini 4 Carbon (High)",
         "vendor": "Google",
         "score": 65.7,
         "slug": "gemini-4-carbon"
       },
       {
-        "rank": 19,
+        "rank": 22,
         "model": "Gemini 4 Neon (High)",
         "vendor": "Google",
         "score": 65.7,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 20,
+        "rank": 23,
         "model": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
         "vendor": "Anthropic",
         "score": 65.2,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 21,
+        "rank": 24,
         "model": "Gemini 4 Carbon (Medium)",
         "vendor": "Google",
         "score": 62.9,
         "slug": "gemini-4-carbon"
       },
       {
-        "rank": 22,
+        "rank": 25,
         "model": "Claude Opus 5.6 (Medium, Default Fallback)",
         "vendor": "Anthropic",
         "score": 62.4,
         "slug": "claude-opus-5-6"
       },
       {
-        "rank": 23,
+        "rank": 26,
         "model": "Gemini 4 Carbon (Low)",
         "vendor": "Google",
         "score": 62.4,
         "slug": "gemini-4-carbon"
       },
       {
-        "rank": 24,
+        "rank": 27,
         "model": "Gemini Helium (Xhigh)",
         "vendor": "Google",
         "score": 62.4,
         "slug": "gemini-helium"
       },
       {
-        "rank": 25,
+        "rank": 28,
         "model": "Claude Fable 5.2 (Medium, Default Fallback)",
         "vendor": "Anthropic",
         "score": 60.5,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 26,
+        "rank": 29,
         "model": "GPT-6.2 Sol (Medium)",
         "vendor": "OpenAI",
         "score": 60.5,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 27,
+        "rank": 30,
+        "model": "Grok 5 (Low)",
+        "vendor": "SpaceX",
+        "score": 58.6,
+        "slug": "grok-5"
+      },
+      {
+        "rank": 31,
         "model": "GPT-6.1 Terra (Max)",
         "vendor": "OpenAI",
         "score": 58.1,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 28,
+        "rank": 32,
         "model": "Claude Sonnet 5.6 (High, Default Fallback)",
         "vendor": "Anthropic",
         "score": 55.2,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 29,
+        "rank": 33,
         "model": "Gemini 4 Hydrogen (Xhigh)",
         "vendor": "Google",
         "score": 55.2,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 30,
+        "rank": 34,
         "model": "Gemini 4 Neon (Medium)",
         "vendor": "Google",
         "score": 54.8,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 31,
+        "rank": 35,
         "model": "Claude Fable 5.2 (Low, Default Fallback)",
         "vendor": "Anthropic",
         "score": 53.8,
         "slug": "claude-fable-5-2"
       },
       {
-        "rank": 32,
+        "rank": 36,
         "model": "Gemini 4 Argon (High)",
         "vendor": "Google",
         "score": 52.9,
         "slug": "gemini-4-argon"
       },
       {
-        "rank": 33,
+        "rank": 37,
         "model": "Gemini Helium (High)",
         "vendor": "Google",
         "score": 51.4,
         "slug": "gemini-helium"
       },
       {
-        "rank": 34,
+        "rank": 38,
         "model": "MiniMax-M4 (Low)",
         "vendor": "MiniMax",
         "score": 51,
         "slug": "minimax-m4"
       },
       {
-        "rank": 35,
+        "rank": 39,
         "model": "Gemini 4 Argon (Medium)",
         "vendor": "Google",
         "score": 48.6,
         "slug": "gemini-4-argon"
       },
       {
-        "rank": 36,
+        "rank": 40,
         "model": "MiniMax-M4 (Max)",
         "vendor": "MiniMax",
         "score": 46.2,
         "slug": "minimax-m4"
       },
       {
-        "rank": 37,
+        "rank": 41,
         "model": "Gemini 4 Hydrogen (High)",
         "vendor": "Google",
         "score": 44.8,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 38,
+        "rank": 42,
         "model": "Claude Sonnet 5.6 (Medium, Default Fallback)",
         "vendor": "Anthropic",
         "score": 43.3,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 39,
+        "rank": 43,
         "model": "GPT-6.1 Terra (Xhigh)",
         "vendor": "OpenAI",
         "score": 41.9,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 40,
+        "rank": 44,
         "model": "GPT-6.3 Astra (Low)",
         "vendor": "OpenAI",
         "score": 41.9,
         "slug": "gpt-6-3-astra"
       },
       {
-        "rank": 41,
+        "rank": 45,
         "model": "DeepSeek V4.1 Flash 1214 (Max)",
         "vendor": "DeepSeek",
         "score": 41.4,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 42,
+        "rank": 46,
         "model": "MiniMax-M4 (Medium)",
         "vendor": "MiniMax",
         "score": 41.4,
         "slug": "minimax-m4"
       },
       {
-        "rank": 43,
+        "rank": 47,
         "model": "MiniMax-M4 (High)",
         "vendor": "MiniMax",
         "score": 41,
         "slug": "minimax-m4"
       },
       {
-        "rank": 44,
+        "rank": 48,
         "model": "MiniMax-M4 (Xhigh)",
         "vendor": "MiniMax",
         "score": 41,
         "slug": "minimax-m4"
       },
       {
-        "rank": 45,
+        "rank": 49,
         "model": "Ling 3.3 Flash",
         "vendor": "InclusionAI",
         "score": 39,
         "slug": "ling-3-3-flash"
       },
       {
-        "rank": 46,
+        "rank": 50,
         "model": "Kimi K3.2 Flash (High)",
         "vendor": "Kimi",
         "score": 38.6,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 47,
+        "rank": 51,
         "model": "Claude Sonnet 5.6 (Low, Default Fallback)",
         "vendor": "Anthropic",
         "score": 38.1,
         "slug": "claude-sonnet-5-6"
       },
       {
-        "rank": 48,
+        "rank": 52,
         "model": "Kimi K3.2 Flash (Max)",
         "vendor": "Kimi",
         "score": 37.6,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 49,
+        "rank": 53,
         "model": "GPT-6.2 Sol (Low)",
         "vendor": "OpenAI",
         "score": 37.1,
         "slug": "gpt-6-2-sol"
       },
       {
-        "rank": 50,
+        "rank": 54,
         "model": "Muse Wonder Full (Max)",
         "vendor": "Meta",
         "score": 37.1,
         "slug": "muse-wonder-full"
       },
       {
-        "rank": 51,
+        "rank": 55,
         "model": "DeepSeek V4.1 Flash 1214 (High)",
         "vendor": "DeepSeek",
         "score": 34.3,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 52,
+        "rank": 56,
         "model": "Kimi K3.1 Pro (Max)",
         "vendor": "Kimi",
         "score": 34.3,
         "slug": "kimi-k3-1-pro"
       },
       {
-        "rank": 53,
+        "rank": 57,
         "model": "GPT-6.1 Terra (High)",
         "vendor": "OpenAI",
         "score": 33.3,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 54,
+        "rank": 58,
         "model": "Kimi K3.2 Flash (Xhigh)",
         "vendor": "Kimi",
         "score": 33.3,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 55,
+        "rank": 59,
         "model": "SubQ Savant 1.5",
         "vendor": "Subquadratic",
         "score": 32.9,
         "slug": "subq-savant-1-5"
       },
       {
-        "rank": 56,
-        "model": "Xing4.1-flash",
+        "rank": 60,
+        "model": "Xing4.1-Flash",
         "vendor": "China Telecom AI",
         "score": 32.4,
         "slug": "xing4-1-flash"
       },
       {
-        "rank": 57,
+        "rank": 61,
         "model": "Gemini Helium (Medium)",
         "vendor": "Google",
         "score": 31.4,
         "slug": "gemini-helium"
       },
       {
-        "rank": 58,
+        "rank": 62,
         "model": "DeepSeek V4.1 Flash 1214 (Low)",
         "vendor": "DeepSeek",
         "score": 30.5,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 59,
+        "rank": 63,
         "model": "Muse Ember 1.1 (Xhigh)",
         "vendor": "Meta",
         "score": 30,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 60,
+        "rank": 64,
         "model": "Muse Ember 1.1 (Max)",
         "vendor": "Meta",
         "score": 29,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 61,
+        "rank": 65,
         "model": "Muse Wonder (Max)",
         "vendor": "Meta",
         "score": 28.6,
         "slug": "muse-wonder"
       },
       {
-        "rank": 62,
+        "rank": 66,
         "model": "Gemini 4 Neon (Low)",
         "vendor": "Google",
         "score": 27.1,
         "slug": "gemini-4-neon"
       },
       {
-        "rank": 63,
+        "rank": 67,
         "model": "Kimi K3.2 Flash (Medium)",
         "vendor": "Kimi",
         "score": 25.7,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 64,
+        "rank": 68,
         "model": "Muse Ember 1.1 (High)",
         "vendor": "Meta",
         "score": 25.7,
         "slug": "muse-ember-1-1"
       },
       {
-        "rank": 65,
+        "rank": 69,
         "model": "Muse Wonder (High)",
         "vendor": "Meta",
         "score": 25.2,
         "slug": "muse-wonder"
       },
       {
-        "rank": 66,
+        "rank": 70,
         "model": "GLM-5.4 (Max)",
         "vendor": "Z.ai",
         "score": 24.8,
         "slug": "glm-5-4"
       },
       {
-        "rank": 67,
+        "rank": 71,
         "model": "GPT-6.1 Terra (Medium)",
         "vendor": "OpenAI",
         "score": 24.8,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 68,
+        "rank": 72,
         "model": "GPT-6.1 Terra (Non-reasoning)",
         "vendor": "OpenAI",
         "score": 24.3,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 69,
+        "rank": 73,
         "model": "Beam 2.0 (Pre-RL Checkpoint)",
         "vendor": "Reflection",
         "score": 23.3,
         "slug": "reflection-beam-2-0-pre-rl-checkpoint"
       },
       {
-        "rank": 70,
+        "rank": 74,
         "model": "Kimi K3.2 Flash (Low)",
         "vendor": "Kimi",
         "score": 23.3,
         "slug": "kimi-k3-2-flash"
       },
       {
-        "rank": 71,
+        "rank": 75,
         "model": "Mistral 5 Flash (Max)",
         "vendor": "Mistral",
         "score": 23.3,
         "slug": "mistral-5-0-flash"
       },
       {
-        "rank": 72,
+        "rank": 76,
         "model": "Qwen4 Max",
         "vendor": "Alibaba",
         "score": 23.3,
         "slug": "qwen4-max"
       },
       {
-        "rank": 73,
+        "rank": 77,
         "model": "Step 5",
         "vendor": "StepFun",
         "score": 22.9,
         "slug": "step-5"
       },
       {
-        "rank": 74,
+        "rank": 78,
         "model": "Amazon Ergo",
         "vendor": "Amazon",
         "score": 20.5,
         "slug": "amazon-ergo"
       },
       {
-        "rank": 75,
+        "rank": 79,
         "model": "Claude Haiku 5.5 (Max)",
         "vendor": "Anthropic",
         "score": 20,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 76,
+        "rank": 80,
         "model": "GLM-5.4 (High)",
         "vendor": "Z.ai",
         "score": 19.5,
         "slug": "glm-5-4"
       },
       {
-        "rank": 77,
+        "rank": 81,
         "model": "Mistral 5 Nano (Max)",
         "vendor": "Mistral",
         "score": 19,
         "slug": "mistral-5-0-nano"
       },
       {
-        "rank": 78,
+        "rank": 82,
         "model": "Claude Haiku 5.5 (Xhigh)",
         "vendor": "Anthropic",
         "score": 18.1,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 79,
+        "rank": 83,
         "model": "Muse Glimmer 1.5 (Xhigh)",
         "vendor": "Meta",
         "score": 18.1,
         "slug": "muse-glimmer-1-5"
       },
       {
-        "rank": 80,
+        "rank": 84,
         "model": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
         "vendor": "DeepSeek",
         "score": 17.6,
         "slug": "deepseek-v4-1-flash"
       },
       {
-        "rank": 81,
+        "rank": 85,
         "model": "Gemini 4 Hydrogen (Medium)",
         "vendor": "Google",
         "score": 17.6,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 82,
+        "rank": 86,
         "model": "GLM-5.4 (Low)",
         "vendor": "Z.ai",
         "score": 15.7,
         "slug": "glm-5-4"
       },
       {
-        "rank": 83,
+        "rank": 87,
         "model": "ERNIE 5.5 Flash Preview",
         "vendor": "Baidu",
         "score": 13.3,
         "slug": "ernie-5-5-flash"
       },
       {
-        "rank": 84,
-        "model": "Grok 4.7 (Xhigh)",
-        "vendor": "SpaceXAI",
-        "score": 13.3,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 85,
+        "rank": 88,
         "model": "Tencent Hy4",
         "vendor": "Tencent",
         "score": 12.9,
         "slug": "tencent-hy4"
       },
       {
-        "rank": 86,
-        "model": "Grok 4.7 (High)",
-        "vendor": "SpaceXAI",
-        "score": 11.4,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 87,
+        "rank": 89,
         "model": "Claude Haiku 5.5 (High)",
         "vendor": "Anthropic",
         "score": 10,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 88,
+        "rank": 90,
         "model": "GPT-6 Luna (Max)",
         "vendor": "OpenAI",
         "score": 8.6,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 89,
+        "rank": 91,
         "model": "GPT-6.1 Terra (Low)",
         "vendor": "OpenAI",
         "score": 7.6,
         "slug": "gpt-6-1-terra"
       },
       {
-        "rank": 90,
+        "rank": 92,
         "model": "Claude Haiku 5.5 (Medium)",
         "vendor": "Anthropic",
         "score": 7.1,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 91,
+        "rank": 93,
         "model": "Qwen3.8-Flash-Next",
         "vendor": "Alibaba",
         "score": 7.1,
         "slug": "qwen3-8-flash-next"
       },
       {
-        "rank": 92,
+        "rank": 94,
         "model": "Inkling 2 Small",
         "vendor": "Thinking Machines",
         "score": 6.2,
         "slug": "inkling-2-small"
       },
       {
-        "rank": 93,
+        "rank": 95,
         "model": "Nex N3-Flash-Preview (max)",
         "vendor": "Shanghai Innovation Institute",
         "score": 6.2,
         "slug": "nex-n3-flash-preview"
       },
       {
-        "rank": 94,
+        "rank": 96,
         "model": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
         "vendor": "Multiverse Computing",
         "score": 6.2,
         "slug": "quasar-1-2-358b"
       },
       {
-        "rank": 95,
+        "rank": 97,
         "model": "DeepSeek V4 Pro 0813 (Max)",
         "vendor": "DeepSeek",
         "score": 5.7,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 96,
+        "rank": 98,
         "model": "MiMo-V2.6-Pro",
         "vendor": "Xiaomi",
         "score": 5.7,
         "slug": "mimo-v2-6-pro"
       },
       {
-        "rank": 97,
+        "rank": 99,
         "model": "GPT-6 Luna (Xhigh)",
         "vendor": "OpenAI",
         "score": 5.2,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 98,
-        "model": "Grok 4.7 (Low)",
-        "vendor": "SpaceXAI",
-        "score": 5.2,
-        "slug": "grok-4-7"
-      },
-      {
-        "rank": 99,
+        "rank": 100,
         "model": "Qwen4 35B A3B (Xhigh)",
         "vendor": "Alibaba",
         "score": 5.2,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 100,
+        "rank": 101,
         "model": "GLM-5.3-Flash (Max)",
         "vendor": "Z.ai",
         "score": 4.8,
         "slug": "glm-5-3-flash"
       },
       {
-        "rank": 101,
+        "rank": 102,
         "model": "MiMo-V2.6-Flash",
         "vendor": "Xiaomi",
         "score": 4.3,
         "slug": "mimo-v2-6-flash"
       },
       {
-        "rank": 102,
+        "rank": 103,
         "model": "Mistral Large 4 (High)",
         "vendor": "Mistral",
         "score": 4.3,
         "slug": "mistral-large-4"
       },
       {
-        "rank": 103,
+        "rank": 104,
         "model": "Tencent Hy4 Flash",
         "vendor": "Tencent",
         "score": 4.3,
         "slug": "tencent-hy4-flash"
       },
       {
-        "rank": 104,
+        "rank": 105,
         "model": "Agnes 2.5 Pro Theta",
         "vendor": "Sapiens AI",
         "score": 3.8,
         "slug": "agnes-2-5-pro-theta"
       },
       {
-        "rank": 105,
+        "rank": 106,
         "model": "JoyAI-VL-Preview",
         "vendor": "Joy Future Academy",
         "score": 3.8,
         "slug": "joyai-vl"
       },
       {
-        "rank": 106,
+        "rank": 107,
         "model": "Ling-3.2-air",
         "vendor": "InclusionAI",
         "score": 3.8,
         "slug": "ling-3-2-air"
       },
       {
-        "rank": 107,
+        "rank": 108,
         "model": "MiniMax-M3.1-Flash",
         "vendor": "MiniMax",
         "score": 3.3,
         "slug": "minimax-m3-1-flash"
       },
       {
-        "rank": 108,
+        "rank": 109,
         "model": "Mistral Large 4 (Medium)",
         "vendor": "Mistral",
         "score": 3.3,
         "slug": "mistral-large-4"
       },
       {
-        "rank": 109,
+        "rank": 110,
         "model": "Solar Mini 4.5",
         "vendor": "Upstage",
         "score": 3.3,
         "slug": "solar-mini-4-5"
       },
       {
-        "rank": 110,
+        "rank": 111,
         "model": "GPT-6 Luna (High)",
         "vendor": "OpenAI",
         "score": 2.9,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 111,
+        "rank": 112,
         "model": "Gemini 4 Hydrogen (Low)",
         "vendor": "Google",
         "score": 2.4,
         "slug": "gemini-4-hydrogen"
       },
       {
-        "rank": 112,
+        "rank": 113,
         "model": "Gemini Helium (Low)",
         "vendor": "Google",
         "score": 2.4,
         "slug": "gemini-helium"
       },
       {
-        "rank": 113,
+        "rank": 114,
         "model": "Qwen4 35B A3B (High)",
         "vendor": "Alibaba",
         "score": 2.4,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 114,
+        "rank": 115,
         "model": "Claude Haiku 5.5 (Low)",
         "vendor": "Anthropic",
         "score": 1.9,
         "slug": "claude-haiku-5-5"
       },
       {
-        "rank": 115,
+        "rank": 116,
         "model": "DeepSeek V4 Pro 0813 (High)",
         "vendor": "DeepSeek",
         "score": 1.9,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 116,
+        "rank": 117,
         "model": "Gemini Helium (Minimal)",
         "vendor": "Google",
         "score": 1.9,
         "slug": "gemini-helium"
       },
       {
-        "rank": 117,
+        "rank": 118,
         "model": "Muse Spark Open (Xhigh)",
         "vendor": "Meta",
         "score": 1.9,
         "slug": "muse-spark-open"
       },
       {
-        "rank": 118,
+        "rank": 119,
         "model": "Qwen4 35B A3B (Low)",
         "vendor": "Alibaba",
         "score": 1.9,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 119,
+        "rank": 120,
         "model": "GPT-6 Luna (Medium)",
         "vendor": "OpenAI",
         "score": 1.4,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 120,
+        "rank": 121,
         "model": "Inkling 2 Mini",
         "vendor": "Thinking Machines",
         "score": 1.4,
         "slug": "inkling-2-mini"
       },
       {
-        "rank": 121,
+        "rank": 122,
         "model": "GPT-6 Luna (Low)",
         "vendor": "OpenAI",
         "score": 1,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 122,
+        "rank": 123,
         "model": "GPT-6 Luna (Non-reasoning)",
         "vendor": "OpenAI",
         "score": 1,
         "slug": "gpt-6-luna"
       },
       {
-        "rank": 123,
+        "rank": 124,
         "model": "Nanbeige4.3-33B",
         "vendor": "Nanbeige",
         "score": 1,
         "slug": "nanbeige4-3-33b"
       },
       {
-        "rank": 124,
+        "rank": 125,
         "model": "Apodex 1.1",
         "vendor": "Apodex",
         "score": 0.5,
         "slug": "apodex-1-1"
       },
       {
-        "rank": 125,
+        "rank": 126,
         "model": "Beam 1.0",
         "vendor": "Reflection",
         "score": 0.5,
         "slug": "reflection-beam"
       },
       {
-        "rank": 126,
+        "rank": 127,
         "model": "Nanbeige4.3-3B",
         "vendor": "Nanbeige",
         "score": 0.5,
         "slug": "nanbeige4-3-3b"
       },
       {
-        "rank": 127,
+        "rank": 128,
         "model": "A.X-K2",
         "vendor": "SK Telecom",
         "score": 0,
         "slug": "a-x-k2"
       },
       {
-        "rank": 128,
+        "rank": 129,
         "model": "Command A+",
         "vendor": "Cohere",
         "score": 0,
         "slug": "command-a-plus"
       },
       {
-        "rank": 129,
+        "rank": 130,
         "model": "DeepSeek V4 Pro 0813 (Non-reasoning)",
         "vendor": "DeepSeek",
         "score": 0,
         "slug": "deepseek-v4-pro"
       },
       {
-        "rank": 130,
+        "rank": 131,
         "model": "Gemini 3.5 Flash-Lite",
         "vendor": "Google",
         "score": 0,
         "slug": "gemini-3-5-flash-lite"
       },
       {
-        "rank": 131,
+        "rank": 132,
         "model": "Gemma 4 12B (Reasoning)",
         "vendor": "Google",
         "score": 0,
         "slug": "gemma-4-12b"
       },
       {
-        "rank": 132,
+        "rank": 133,
         "model": "Gemma 4 26B A4B (Reasoning)",
         "vendor": "Google",
         "score": 0,
         "slug": "gemma-4-26b-a4b"
       },
       {
-        "rank": 133,
+        "rank": 134,
         "model": "Gemma 4 31B (Reasoning)",
         "vendor": "Google",
         "score": 0,
         "slug": "gemma-4-31b"
       },
       {
-        "rank": 134,
+        "rank": 135,
         "model": "Gemma 4 E4B (Reasoning)",
         "vendor": "Google",
         "score": 0,
         "slug": "gemma-4-e4b"
       },
       {
-        "rank": 135,
+        "rank": 136,
         "model": "gpt-oss-120b (High)",
         "vendor": "OpenAI",
         "score": 0,
         "slug": "gpt-oss-120b"
       },
       {
-        "rank": 136,
+        "rank": 137,
         "model": "Granite 4.2 30B",
         "vendor": "IBM",
         "score": 0,
         "slug": "granite-4-2-30b"
       },
       {
-        "rank": 137,
+        "rank": 138,
         "model": "Granite 4.2 3B",
         "vendor": "IBM",
         "score": 0,
         "slug": "granite-4-2-3b"
       },
       {
-        "rank": 138,
+        "rank": 139,
         "model": "Granite 4.2 8B",
         "vendor": "IBM",
         "score": 0,
         "slug": "granite-4-2-8b"
       },
       {
-        "rank": 139,
+        "rank": 140,
         "model": "Inkling (High)",
         "vendor": "Thinking Machines",
         "score": 0,
         "slug": "inkling"
       },
       {
-        "rank": 140,
+        "rank": 141,
         "model": "Inkling (Xhigh)",
         "vendor": "Thinking Machines",
         "score": 0,
         "slug": "inkling"
       },
       {
-        "rank": 141,
+        "rank": 142,
         "model": "JT-4.1 Flash 236B A21B",
         "vendor": "China Mobile",
         "score": 0,
         "slug": "jt-4-1-flash-236b-a21b"
       },
       {
-        "rank": 142,
+        "rank": 143,
         "model": "K-EXAONE 2.0",
         "vendor": "LG AI Research",
         "score": 0,
         "slug": "k-exaone-2-0"
       },
       {
-        "rank": 143,
+        "rank": 144,
         "model": "K2 Horizon 0.9B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-0-9b"
       },
       {
-        "rank": 144,
+        "rank": 145,
         "model": "K2 Horizon 3.7B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-3-7b"
       },
       {
-        "rank": 145,
+        "rank": 146,
         "model": "K2 Horizon 32B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-32b"
       },
       {
-        "rank": 146,
+        "rank": 147,
         "model": "K2 Horizon 375B A23B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-375b-a23b"
       },
       {
-        "rank": 147,
+        "rank": 148,
         "model": "K2 Horizon 7B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-7b"
       },
       {
-        "rank": 148,
+        "rank": 149,
         "model": "K2 Horizon MoVA 36B A4B",
         "vendor": "Institute of Foundation Models",
         "score": 0,
         "slug": "k2-horizon-mova-36b-a4b"
       },
       {
-        "rank": 149,
+        "rank": 150,
         "model": "LFM3-1.7B",
         "vendor": "Liquid AI",
         "score": 0,
         "slug": "lfm3-1-7b"
       },
       {
-        "rank": 150,
+        "rank": 151,
         "model": "LFM3-VL-2B",
         "vendor": "Liquid AI",
         "score": 0,
         "slug": "lfm3-vl-2b"
       },
       {
-        "rank": 151,
+        "rank": 152,
         "model": "Mi:dm K 3.0 Pro",
         "vendor": "Korea Telecom",
         "score": 0,
         "slug": "midm-k-3-0-pro"
       },
       {
-        "rank": 152,
+        "rank": 153,
         "model": "MiniCPM5-15B-A2.5B",
         "vendor": "OpenBMB",
         "score": 0,
         "slug": "minicpm5-15b-a2-5b"
       },
       {
-        "rank": 153,
+        "rank": 154,
         "model": "Mistral Medium 3.5",
         "vendor": "Mistral",
         "score": 0,
         "slug": "mistral-medium-3-5"
       },
       {
-        "rank": 154,
+        "rank": 155,
         "model": "Mistral Small 4 (Reasoning)",
         "vendor": "Mistral",
         "score": 0,
         "slug": "mistral-small-4"
       },
       {
-        "rank": 155,
+        "rank": 156,
         "model": "Nemotron 3 Ultra 550B A55B (Reasoning)",
         "vendor": "NVIDIA",
         "score": 0,
         "slug": "nemotron-3-ultra-550b-a55b"
       },
       {
-        "rank": 156,
+        "rank": 157,
         "model": "Nemotron 3.5 Lightning",
         "vendor": "NVIDIA",
         "score": 0,
         "slug": "nemotron-3-5-lightning"
       },
       {
-        "rank": 157,
+        "rank": 158,
         "model": "Nemotron 3.5 Super VL",
         "vendor": "NVIDIA",
         "score": 0,
         "slug": "nemotron-3-5-super-vl"
       },
       {
-        "rank": 158,
+        "rank": 159,
         "model": "North Mini Code",
         "vendor": "Cohere",
         "score": 0,
         "slug": "north-mini-code"
       },
       {
-        "rank": 159,
+        "rank": 160,
         "model": "NVIDIA Nemotron 3 Nano 4B",
         "vendor": "NVIDIA",
         "score": 0,
         "slug": "nvidia-nemotron-3-nano-4b"
       },
       {
-        "rank": 160,
+        "rank": 161,
         "model": "Qwen4 35B A3B (Non-reasoning)",
         "vendor": "Alibaba",
         "score": 0,
         "slug": "qwen4-35b-a3b"
       },
       {
-        "rank": 161,
+        "rank": 162,
         "model": "Solar Pro 4",
         "vendor": "Upstage",
         "score": 0,
