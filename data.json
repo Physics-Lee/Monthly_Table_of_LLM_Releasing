@@ -13,7 +13,6 @@
     "Mistral",
     "StepFun",
     "Amazon",
-    "xAI",
     "Tencent",
     "Baidu",
     "Thinking Machines Lab",
@@ -22,6 +21,7 @@
     "Reflection",
     "NVIDIA",
     "Cohere",
+    "xAI",
     "JoyAI-JD",
     "Agnes-Sapiens",
     "Multiverse",
@@ -85,7 +85,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -94,6 +93,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -165,7 +165,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -174,6 +173,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -236,7 +236,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -245,6 +244,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -312,7 +312,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -321,6 +320,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -411,7 +411,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [
         {
@@ -425,6 +424,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -517,7 +517,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -526,6 +525,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -598,7 +598,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -607,6 +606,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -679,7 +679,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -688,6 +687,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -793,7 +793,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [
         {
@@ -807,6 +806,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [
         {
           "name": "Yanxi LLM",
@@ -907,7 +907,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -921,6 +920,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1013,7 +1013,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [
         {
           "name": "Hunyuan",
@@ -1027,6 +1026,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1114,7 +1114,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [
         {
@@ -1128,6 +1127,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1245,12 +1245,6 @@
           "url": "https://aws.amazon.com/bedrock/titan/"
         }
       ],
-      "xAI": [
-        {
-          "name": "Grok-1",
-          "url": "https://techcrunch.com/2023/11/04/xai-launches-grok-its-gpt-4-rival-built-by-xai/"
-        }
-      ],
       "Tencent": [
         {
           "name": "Hunyuan Standard",
@@ -1271,6 +1265,12 @@
         {
           "name": "Rerank v3",
           "url": "https://cohere.com/blog/rerank-3"
+        }
+      ],
+      "xAI": [
+        {
+          "name": "Grok-1",
+          "url": "https://techcrunch.com/2023/11/04/xai-launches-grok-its-gpt-4-rival-built-by-xai/"
         }
       ],
       "JoyAI-JD": [],
@@ -1386,7 +1386,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -1400,6 +1399,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1515,7 +1515,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -1524,6 +1523,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1660,7 +1660,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -1679,6 +1678,7 @@
           "url": "https://cohere.com/research/aya"
         }
       ],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -1774,16 +1774,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok-1.5",
-          "url": "https://x.ai/blog/grok-1.5"
-        },
-        {
-          "name": "Grok-1 Open Weights",
-          "url": "https://huggingface.co/xai-org/grok-1"
-        }
-      ],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -1795,6 +1785,16 @@
         {
           "name": "Command R",
           "url": "https://cohere.com/research/command-r"
+        }
+      ],
+      "xAI": [
+        {
+          "name": "Grok-1.5",
+          "url": "https://x.ai/blog/grok-1.5"
+        },
+        {
+          "name": "Grok-1 Open Weights",
+          "url": "https://huggingface.co/xai-org/grok-1"
         }
       ],
       "JoyAI-JD": [],
@@ -1913,12 +1913,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok-1.5V",
-          "url": "https://x.ai/blog/grok-1.5v"
-        }
-      ],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -1930,6 +1924,12 @@
         {
           "name": "Command R Plus",
           "url": "https://cohere.com/research/command-r"
+        }
+      ],
+      "xAI": [
+        {
+          "name": "Grok-1.5V",
+          "url": "https://x.ai/blog/grok-1.5v"
         }
       ],
       "JoyAI-JD": [],
@@ -2043,7 +2043,6 @@
           "url": "https://aws.amazon.com/bedrock/titan/"
         }
       ],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -2057,6 +2056,7 @@
           "url": "https://cohere.com/research/aya"
         }
       ],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2178,7 +2178,6 @@
         }
       ],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -2192,6 +2191,7 @@
         }
       ],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2298,7 +2298,6 @@
         }
       ],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -2307,6 +2306,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2388,12 +2388,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok-2 beta",
-          "url": "https://x.ai/news/grok-2"
-        }
-      ],
       "Tencent": [],
       "Baidu": [
         {
@@ -2412,6 +2406,12 @@
         }
       ],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok-2 beta",
+          "url": "https://x.ai/news/grok-2"
+        }
+      ],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2548,7 +2548,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -2557,6 +2556,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2639,7 +2639,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [
         {
           "name": "Hunyuan-lite",
@@ -2658,6 +2657,7 @@
           "url": "https://cohere.com/research/aya"
         }
       ],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2770,7 +2770,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -2784,6 +2783,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -2926,7 +2926,6 @@
           "url": "https://aws.amazon.com/nova/"
         }
       ],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -2940,6 +2939,7 @@
           "url": "https://cohere.com/research/command-r"
         }
       ],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3084,7 +3084,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -3098,6 +3097,7 @@
         }
       ],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3218,12 +3218,6 @@
         }
       ],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 3",
-          "url": "https://x.ai/news/grok-3"
-        }
-      ],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -3232,6 +3226,12 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok 3",
+          "url": "https://x.ai/news/grok-3"
+        }
+      ],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3347,12 +3347,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok-3 mini",
-          "url": "https://techcrunch.com/2025/03/17/xai-launches-grok-3-and-grok-3-mini/"
-        }
-      ],
       "Tencent": [],
       "Baidu": [
         {
@@ -3377,6 +3371,12 @@
         {
           "name": "Command A",
           "url": "https://cohere.com/blog/command-a"
+        }
+      ],
+      "xAI": [
+        {
+          "name": "Grok-3 mini",
+          "url": "https://techcrunch.com/2025/03/17/xai-launches-grok-3-and-grok-3-mini/"
         }
       ],
       "JoyAI-JD": [],
@@ -3519,7 +3519,6 @@
           "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-premier-complex-tasks-model-distillation/"
         }
       ],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [
         {
@@ -3537,6 +3536,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3680,7 +3680,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -3694,6 +3693,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3807,7 +3807,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [
         {
           "name": "Hunyuan-A13B",
@@ -3821,6 +3820,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -3959,12 +3959,6 @@
         }
       ],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 4",
-          "url": "https://x.ai/blog/grok-4"
-        }
-      ],
       "Tencent": [
         {
           "name": "Hunyuan-TurboS",
@@ -3991,6 +3985,12 @@
         {
           "name": "Command A Vision",
           "url": "https://cohere.com/blog/command-a-vision"
+        }
+      ],
+      "xAI": [
+        {
+          "name": "Grok 4",
+          "url": "https://x.ai/blog/grok-4"
         }
       ],
       "JoyAI-JD": [],
@@ -4119,12 +4119,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok Code Fast 1",
-          "url": "https://x.ai/news/grok-code-fast-1"
-        }
-      ],
       "Tencent": [
         {
           "name": "Hunyuan-T1",
@@ -4138,6 +4132,12 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok Code Fast 1",
+          "url": "https://x.ai/news/grok-code-fast-1"
+        }
+      ],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4250,7 +4250,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [
         {
           "name": "Hunyuan-large-role",
@@ -4269,6 +4268,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4382,7 +4382,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -4391,6 +4390,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4508,16 +4508,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 4.1",
-          "url": "https://x.ai/news/grok-4-1"
-        },
-        {
-          "name": "Grok 4.1 Fast",
-          "url": "https://x.ai/news/grok-4-1-fast"
-        }
-      ],
       "Tencent": [
         {
           "name": "HY 2.0 Think",
@@ -4549,6 +4539,16 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok 4.1",
+          "url": "https://x.ai/news/grok-4-1"
+        },
+        {
+          "name": "Grok 4.1 Fast",
+          "url": "https://x.ai/news/grok-4-1-fast"
+        }
+      ],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4668,7 +4668,6 @@
           "url": "https://aws.amazon.com/nova/"
         }
       ],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -4692,6 +4691,7 @@
         }
       ],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -4831,7 +4831,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -4840,6 +4839,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
@@ -5040,12 +5040,6 @@
         }
       ],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 4.2 Beta",
-          "url": "https://gigazine.net/gsc_news/en/20260218-grok-4-2-public-beta"
-        }
-      ],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -5054,6 +5048,12 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok 4.2 Beta",
+          "url": "https://gigazine.net/gsc_news/en/20260218-grok-4-2-public-beta"
+        }
+      ],
       "JoyAI-JD": [
         {
           "name": "JoyAI-LLM-Flash",
@@ -5232,12 +5232,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 4.2 Multi-Agent",
-          "url": "https://docs.x.ai/developers/models/grok-4.20-multi-agent-0309"
-        }
-      ],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -5264,6 +5258,12 @@
         }
       ],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok 4.2 Multi-Agent",
+          "url": "https://docs.x.ai/developers/models/grok-4.20-multi-agent-0309"
+        }
+      ],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -5441,12 +5441,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 4.3 Beta",
-          "url": "https://x.ai/news"
-        }
-      ],
       "Tencent": [
         {
           "name": "HY3-Preview",
@@ -5474,6 +5468,12 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok 4.3 Beta",
+          "url": "https://x.ai/news"
+        }
+      ],
       "JoyAI-JD": [
         {
           "name": "JoyAI-Image-Edit",
@@ -5625,12 +5625,6 @@
         }
       ],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok Build 0.1",
-          "url": "https://x.ai/news"
-        }
-      ],
       "Tencent": [],
       "Baidu": [
         {
@@ -5649,6 +5643,12 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok Build 0.1",
+          "url": "https://x.ai/news"
+        }
+      ],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [
@@ -5793,7 +5793,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -5816,6 +5815,7 @@
           "url": "https://cohere.com/blog/north-mini-code"
         }
       ],
+      "xAI": [],
       "JoyAI-JD": [
         {
           "name": "JoyAI-Echo",
@@ -5964,12 +5964,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 4.5",
-          "url": "https://x.ai/news/grok-4-5"
-        }
-      ],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [
@@ -5987,6 +5981,12 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok 4.5",
+          "url": "https://x.ai/news/grok-4-5"
+        }
+      ],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [
         {
@@ -6165,12 +6165,6 @@
       "Mistral": [],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 4.6",
-          "url": "https://x.ai/news/grok-4-6"
-        }
-      ],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -6193,6 +6187,12 @@
         }
       ],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok 4.6",
+          "url": "https://x.ai/news/grok-4-6"
+        }
+      ],
       "JoyAI-JD": [
         {
           "name": "JoyAI-Video-Edit",
@@ -6373,12 +6373,6 @@
         }
       ],
       "Amazon": [],
-      "xAI": [
-        {
-          "name": "Grok 4.7",
-          "url": "https://artificialanalysis.ai/models/grok-4-7"
-        }
-      ],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -6401,6 +6395,12 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [
+        {
+          "name": "Grok 4.7",
+          "url": "https://artificialanalysis.ai/models/grok-4-7"
+        }
+      ],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [
         {
@@ -6578,7 +6578,6 @@
       ],
       "StepFun": [],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -6601,6 +6600,7 @@
         }
       ],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
@@ -6715,7 +6715,6 @@
         }
       ],
       "Amazon": [],
-      "xAI": [],
       "Tencent": [
         {
           "name": "Hy4",
@@ -6751,6 +6750,7 @@
       "Reflection": [],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [
         {
           "name": "JoyAI-VL-Preview",
@@ -6899,7 +6899,6 @@
           "url": "https://artificialanalysis.ai/models/amazon-ergo"
         }
       ],
-      "xAI": [],
       "Tencent": [],
       "Baidu": [],
       "Thinking Machines Lab": [],
@@ -6918,6 +6917,7 @@
       ],
       "NVIDIA": [],
       "Cohere": [],
+      "xAI": [],
       "JoyAI-JD": [],
       "Agnes-Sapiens": [],
       "Multiverse": [],
